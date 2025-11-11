@@ -1,0 +1,1509 @@
+
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# " class="h-100">
+  <head>
+    <meta charset="utf-8" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4350692644120014"
+     crossorigin="anonymous"></script>
+<script>
+  (adsbygoogle = window.adsbygoogle || []).push({
+    google_ad_client: "ca-pub-4350692644120014",
+    enable_page_level_ads: true
+  });
+</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-V9Y467RB2N"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "G-V9Y467RB2N", {"groups":"default","page_placeholder":"PLACEHOLDER_page_location","allow_ad_personalization_signals":false});</script>
+<meta name="description" content="Plus de 250 personnes ont succombé à la variole du singe, également appelée monkeypox, en quatre mois dans la province de l&#039;Équateur, a annoncé ce jeudi la division provinciale de la santé." />
+<meta name="abstract" content="Plus de 250 personnes ont succombé à la variole du singe, également appelée monkeypox, en quatre mois dans la province de l&#039;Équateur, a annoncé ce jeudi la division provinciale de la santé." />
+<link rel="canonical" href="https://actualite.cd/2024/04/22/equateur-flambee-mortelle-de-variole-du-singe-avec-plus-de-250-deces" />
+<meta name="robots" content="index, follow" />
+<link rel="image_src" href="https://actualite.cd/sites/default/files/styles/800_600/public/2023-08/Sans-titre-6.jpg?itok=hmmcoK3S" />
+<meta property="og:site_name" content="Actualite.cd" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://actualite.cd/2024/04/22/equateur-flambee-mortelle-de-variole-du-singe-avec-plus-de-250-deces" />
+<meta property="og:title" content="Équateur : Flambée mortelle de variole du singe avec plus de 250 décès" />
+<meta property="og:description" content="Plus de 250 personnes ont succombé à la variole du singe, également appelée monkeypox, en quatre mois dans la province de l&#039;Équateur, a annoncé ce jeudi la division provinciale de la santé." />
+<meta property="og:image" content="https://actualite.cd/sites/default/files/styles/800_600/public/2023-08/Sans-titre-6.jpg?itok=hmmcoK3S" />
+<meta property="og:image:url" content="https://actualite.cd/sites/default/files/styles/800_600/public/2023-08/Sans-titre-6.jpg?itok=hmmcoK3S" />
+<meta property="og:image:secure_url" content="https://actualite.cd/sites/default/files/styles/800_600/public/2023-08/Sans-titre-6.jpg?itok=hmmcoK3S" />
+<meta property="og:image:width" content="800" />
+<meta property="og:image:height" content="600" />
+<meta property="og:updated_time" content="2024-04-22T07:58:44+0100" />
+<meta property="article:section" content="Santé" />
+<meta property="article:published_time" content="2024-04-22T07:55:34+0100" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@actualitecd" />
+<meta name="twitter:title" content="Équateur : Flambée mortelle de variole du singe avec plus de 250 décès" />
+<meta name="twitter:image" content="https://actualite.cd/sites/default/files/styles/800_600/public/2023-08/Sans-titre-6.jpg?itok=hmmcoK3S" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,700|PT+Serif:regular,700&amp;subset=latin&amp;display=swap" media="all" />
+<link rel="icon" href="/sites/default/files/Logo-A-2.png" type="image/png" />
+<script>window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};</script>
+
+    <title>Équateur : Flambée mortelle de variole du singe avec plus de 250 décès | Actualite.cd</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css_mRAZo0gHQHEOD2O8tbSYPFfflWLEIBcvz8TKf64gVFw.css?delta=0&amp;language=fr&amp;theme=actualitecd&amp;include=eJx1kFtywzAIRTekWm2yIA2WsIpHBhdQHe--cR5_7geP4dzhMkD2Do0cc4m1yQjtw3xvxDVAKS7Ae3w3w6TCHsAMPRHPmF00ZrPhHunyebmesanhLTFuKYNKN2z_KnknhSpc5YyufUwzWFZaPf0Sbmei43Y8DL7C4WuNCmokdqwKTsLB-oo6kX3fp-TBdnNc4giG4ViaFtCfjhhf9fGNJ7L4yMMipTf8AyYueU4" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_E8DG-1BLQJlfWqzGnDnapi6Fl5xVJe2fdh9dN6cayjA.css?delta=1&amp;language=fr&amp;theme=actualitecd&amp;include=eJx1kFtywzAIRTekWm2yIA2WsIpHBhdQHe--cR5_7geP4dzhMkD2Do0cc4m1yQjtw3xvxDVAKS7Ae3w3w6TCHsAMPRHPmF00ZrPhHunyebmesanhLTFuKYNKN2z_KnknhSpc5YyufUwzWFZaPf0Sbmei43Y8DL7C4WuNCmokdqwKTsLB-oo6kX3fp-TBdnNc4giG4ViaFtCfjhhf9fGNJ7L4yMMipTf8AyYueU4" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_YN3Qi1t9LeytJiAj332-XGXxZwUgADTpULRGeIQS7-o.css?delta=2&amp;language=fr&amp;theme=actualitecd&amp;include=eJx1kFtywzAIRTekWm2yIA2WsIpHBhdQHe--cR5_7geP4dzhMkD2Do0cc4m1yQjtw3xvxDVAKS7Ae3w3w6TCHsAMPRHPmF00ZrPhHunyebmesanhLTFuKYNKN2z_KnknhSpc5YyufUwzWFZaPf0Sbmei43Y8DL7C4WuNCmokdqwKTsLB-oo6kX3fp-TBdnNc4giG4ViaFtCfjhhf9fGNJ7L4yMMipTf8AyYueU4" />
+<link rel="stylesheet" media="all" href="/sites/default/files/asset_injector/css/style_2021-b417232941cbc5cf38d94128ce69aa0a.css?t57604" />
+
+    
+  </head>
+  <body class="fontyourface path-node page-node-type-article    bg- d-flex flex-column h-100">
+        <a href="#main-content" class="visually-hidden focusable skip-link">
+      Aller au contenu principal
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas d-flex flex-column h-100" data-off-canvas-main-canvas>
+    
+    
+    
+    
+     
+    
+    
+    
+    
+  
+    
+    
+     
+    
+  
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+     
+    
+  
+    
+  
+    
+    
+          
+  
+      <!--Start Page Header-->
+      
+    <header>
+        <div  class="header-area">
+            <div  class="main-header">
+               
+                    <div  class="header-mid d-none d-md-block">
+                        <div class="container">
+
+                                <div  class="row">
+                                                                                
+                            				<div class="col-12 col-md-3 col-lg-2 ">
+                            				    
+                            						  <div>
+    <div id="block-actualitecd-branding">
+  
+    
+  <div class="navbar-brand d-flex align-items-center">
+
+  
+  <div class="row">
+      <div class="col-12" id="tit">
+          
+            
+            
+        </div>
+      <div class="col-12" id="logos">
+                     <a href="/" title="Accueil" rel="home" class="site-logo d-block">
+        <img src="/sites/default/files/Logo-actualit%C3%A9.cd-2-595x670_0.png" alt="Accueil" />
+         </a>
+                 </div>
+      <div class="col-12" id="slog">
+                </div>
+  </div>
+</div>
+</div>
+
+  </div>
+
+                            				</div>
+                            		                                		    
+                            		                                             
+                            				<div class="col-12 col-md-9 col-lg-10">
+                            				    
+                            						  <div>
+    <div class="views-element-container col-xs-12 col-sm-9" id="block-actualitecd-views-block-bannieres-block-2">
+  
+    
+      <div><div class="js-view-dom-id-847ac5c6d207abad33f0902aa69e68b0a59abcada7196486986ec5e3d552cf85">
+  
+  
+  
+
+  
+  
+  
+
+  
+<div>
+    
+<div id="flexslider-1" class="flexslider optionset-banniere-">
+ 
+<ul class="slides">
+    
+<li>
+    <div class="views-field views-field-field-image"><div class="field-content"><a href="https://actualite.cd/" target="_blank">  <img loading="lazy" src="/sites/default/files/styles/banniere_transversale_1/public/2025-08/BANNIERE%20ACTUALITE%20SITE%20%284%29.jpg?itok=Vphvoht6" width="1200" height="200" alt="9 ans" typeof="Image" />
+
+
+</a></div></div>
+    </li>
+</ul>
+</div>
+
+</div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+
+  </div>
+
+                            				</div>
+                            		                                	</div>
+                        </div>
+            		</div> 
+                    <div class="header-bottom header-sticky">	
+                         <div class="container">
+                                <div  class="row">
+                        		                                         			<div class="col-12 col-xl-8 order-2 order-xl-1">
+                                				<div class="navbar">
+                                			
+                                        					<nav class="navbar navbar-expand-xl navbar- text-dark bg-">
+                                        						<div class=" d-flex">
+                                        							
+                                        						<button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse"
+                                        						data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                        						aria-expanded="false" aria-label="Toggle navigation">
+                                        							<span class="navbar-toggler-icon"></span>
+                                        						</button>
+                                        						<div class="collapse navbar-collapse justify-content-md-end flex-wrap" id="navbarSupportedContent">
+                                        								
+                                        								
+                                        								
+                                        							
+                                        								  <div>
+    <nav aria-labelledby="block-actualitecd-main-menu-menu" id="block-actualitecd-main-menu" class="col-xs-12 col-sm-12 col-md-12 block block-menu navigation menu--main">
+            
+  <h5 class="visually-hidden" id="block-actualitecd-main-menu-menu">Main navigation</h5>
+  
+
+        
+            <ul class="navbar-nav mr-auto">
+                        <li class="nav-item">
+          <a href="/" class="nav-item nav-link" data-drupal-link-system-path="&lt;front&gt;">Accueil</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/actualite" title="Tous les articles d&#039;Actualite.cd" class="nav-item nav-link" data-drupal-link-system-path="actualite">Actualité</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/actualite/politique" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/2">Politique</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/actualite/securite" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/3">Sécurité</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/actualite/economie" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/4">Économie</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/sport" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/1431">Sport</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/actualite/societe" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/5">Société</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/culture" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/1623">Culture</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/femme" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/1414">Femme</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/justice" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/1432">Justice</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/sant%C3%A9" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/1300">Santé</a>
+      </li>
+
+                    <li class="nav-item">
+          <a href="/category/afrique" class="nav-item nav-link" data-drupal-link-system-path="taxonomy/term/1621">Afrique</a>
+      </li>
+
+        </ul>
+  
+
+
+
+  </nav>
+
+  </div>
+			
+                                        						</div>
+                                        						</div>
+                                        					</nav>
+                                                    </div>
+                                				</div>
+                        		
+                                		                                    		    
+                                		                                                
+                                				<div class="col-12 col-xl-4 order-1 order-xl-2">
+                                				    
+                                						  <div>
+    <div class="search-block-form" data-drupal-selector="search-block-form" id="block-searchform" role="search">
+  
+    
+      <form action="/search/node" method="get" id="search-block-form" accept-charset="UTF-8">
+  <div class="js-form-item form-item js-form-type-search form-item-keys js-form-item-keys form-no-label">
+      <label for="edit-keys" class="visually-hidden">Search</label>
+        
+  <input title="Indiquer les termes à rechercher" data-drupal-selector="edit-keys" type="search" id="edit-keys" name="keys" value="" size="15" maxlength="128" class="form-search" />
+
+
+        </div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions">
+    <input data-drupal-selector="edit-submit" type="submit" id="edit-submit" value="Search" class="button js-form-submit form-submit btn btn-primary" />
+
+</div>
+
+</form>
+
+  </div>
+
+  </div>
+
+                                				</div>
+                                		                    		         </div>
+            		       </div>
+		    
+		            </div>
+		        </div>
+            </div>
+    </header>
+    <!--End Page Header-->
+    <section id="top_bar" >
+        
+            <div class="container">
+                                        
+                        <div class="row">
+                                  <div>
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+
+            		
+                        </div>
+                                        
+             </div>
+    </section>
+    
+   
+<main role="main">
+    
+     <section class="trending-area fix" >
+        <div class="container">
+            <div class="row">
+                <div class="trending-main">
+                    <div class="acme-news-ticker">
+                        <div class="acme-news-ticker-label">Breaking News</div>
+                        <div class="acme-news-ticker-box">
+                            <div class="acmeticker-wrap" style="position: relative;">
+                                                				    <div class=" col-12">
+                                          <div>
+    <div class="views-element-container" id="block-views-block-breaking-news-2023-block-1">
+  
+    
+      <div><div class="js-view-dom-id-6180f7e30274e1d8190eb5aea3e43d3278add26639663609462cf06662757128">
+  
+  
+  
+
+  
+  
+  
+
+  
+<div class="views-view-marquee marquee-direction-left">
+  <marquee direction=left behavior=scroll scrollamount=6 scrolldelay=1 onmouseover=this.stop(); onmouseout=this.start();>
+          <div class=marquee-row>
+      <div class="views-field views-field-nothing"><span class="field-content"><div id="bk-news">Sécurité: <a href="/index.php/2025/11/08/rdc-une-attaque-des-miliciens-mobondo-fait-au-moins-cinq-morts-kingakati-kinshasa" hreflang="fr">RDC : une attaque des miliciens Mobondo fait au moins cinq morts à Kingakati (Kinshasa)</a>⠀
+⠀
+ </div></span></div>
+      </div>
+          <div class=marquee-row>
+      <div class="views-field views-field-nothing"><span class="field-content"><div id="bk-news">Sécurité: <a href="/2025/11/08/neutralisation-des-fdlr-et-levee-des-mesures-defensives-par-le-rwanda-les-deux-parties" hreflang="fr">Neutralisation des FDLR et levée des mesures défensives par le Rwanda : les deux parties s’accordent sur des actions à court terme et examinent les préparatifs des opérations militaires</a>⠀
+⠀
+ </div></span></div>
+      </div>
+          <div class=marquee-row>
+      <div class="views-field views-field-nothing"><span class="field-content"><div id="bk-news">Femme: <a href="/2025/11/08/travaux-preparatoires-du-9-sommet-de-la-cirgl-31-reunion-du-comite-regional-de-lirrn" hreflang="fr">Travaux préparatoires du 9ᵉ Sommet de la CIRGL - 31ᵉ Réunion du Comité Régional de l’IRRN </a>⠀
+⠀
+ </div></span></div>
+      </div>
+          <div class=marquee-row>
+      <div class="views-field views-field-nothing"><span class="field-content"><div id="bk-news">Sécurité: <a href="/2025/11/08/accord-de-washington-la-rdc-et-le-rwanda-paraphent-le-texte-integral-du-cadre-regional" hreflang="fr">Accord de Washington: la RDC et le Rwanda paraphent le texte intégral du Cadre régional d&#039;intégration économique dont la mise en œuvre reste conditionnée à l&#039;exécution du CONOPS et de l&#039;ordre opérationnel </a>⠀
+⠀
+ </div></span></div>
+      </div>
+          <div class=marquee-row>
+      <div class="views-field views-field-nothing"><span class="field-content"><div id="bk-news">Société: <a href="/2025/11/08/rdc-introduction-de-lepreuve-orale-danglais-lexamen-detat-des-ledition-2026" hreflang="fr">RDC : introduction de l’épreuve orale d’anglais à l’Examen d’État dès l’édition 2026 </a>⠀
+⠀
+ </div></span></div>
+      </div>
+      </marquee>
+</div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+
+  </div>
+
+                                                
+                				    </div>
+                		                                      </div>
+                        </div>
+                    </div>
+                  </div>
+              </div>
+      </div>
+    </section>
+    
+    <section id="top_content" >
+        
+            <div class="container">
+                                        
+                        <div class="row">
+                                  <div>
+    <div id="block-actualitecd-page-title">
+  
+    
+      
+  <h1 class="display-4 text-center page-title">
+<span property="schema:name">Équateur : Flambée mortelle de variole du singe avec plus de 250 décès</span>
+</h1>
+
+
+  </div>
+
+  </div>
+
+            		
+                        </div>
+                                        
+             </div>
+    </section>
+    
+    <section id="content" >
+        <div class="container">
+             <div class="row">
+            
+                                        <div class=" col-12">
+                              <div>
+    <article data-history-node-id="119951" about="/2024/04/22/equateur-flambee-mortelle-de-variole-du-singe-avec-plus-de-250-deces" typeof="schema:Article">
+
+  
+      <span property="schema:name" content="Équateur : Flambée mortelle de variole du singe avec plus de 250 décès" class="hidden"></span>
+
+
+  
+  <div>
+    
+  </div>
+
+</article>
+
+  </div>
+
+        			</div>
+        						 </div>
+        </div>
+    </section>
+    
+     <!-- Start  la une section-->
+    <section class="trending-area fix" id="une">
+        
+            <div class="container">
+                <div class="trending-main">
+                        <div class="row">
+                                            		             
+                		                    		             
+                        	    <div class=" col-12 col-lg-4">
+                        				        
+                                      <div>
+    <div id="block-soundcloud-4">
+  
+    
+      
+            <div><p><iframe allow="autoplay" frameborder="no" height="450" scrolling="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/245322186&amp;color=%23ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true" width="100%"></iframe></p>
+</div>
+      
+  </div>
+
+  </div>
+
+                                            
+                        		</div>
+                				    
+                		                           
+                     </div>
+                 </div>
+             
+             </div>
+    </section>
+    
+      <!-- End  la une section-->
+      
+      <!-- Start  News Section-->
+    
+    <section  class=" recent-articles .weekly2-pading" id="actualite">
+        <div class="container" >
+            <div class="recent-wrapper" >
+             <div class="row" >
+                 
+                		       
+		       		  </div>
+		  </div>
+		 </div>
+    </section>
+    
+        <!-- End New Section-->
+        
+        <!-- Start  femme Section-->
+    
+    <section class="weekly2-news-area  weekly2-pading gray-bg" id="femme">
+        
+       <div class="container" >
+             <div class="weekly2-wrapper" >
+                 <div class="row " >
+        
+                              				    <div class=" col-12 col-lg-9">
+        				        <div class="section-tittle mb-30">
+                                    <h3>Femme</h3>
+                                </div>
+        				        
+                              <div>
+    <div class="views-element-container" id="block-views-block-accueil-femme-2023-block-1">
+  
+    
+      <div><div class="js-view-dom-id-998ae902b2d24af489ad14e8f3e759e85ac24a390e0bc63c65a70b1b29ec3ed2">
+  
+  
+  
+
+  
+  
+  
+
+  <div id="views-bootstrap-accueil-femme-2023-block-1"  class="grid views-view-grid">
+  <div class="row">
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+                                <div class="weekly2-img">
+                                      <a href="/2025/11/08/travaux-preparatoires-du-9-sommet-de-la-cirgl-31-reunion-du-comite-regional-de-lirrn" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/206a6953-7424-4d42-bad3-5204ee1189d9.jpeg?itok=LraS-slo" width="800" height="600" alt="Foto " typeof="Image" />
+
+</a>
+
+                                </div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-08T08:24:58+01:00">08 novembre 2025</time>
+</span>
+                                    
+                                    <h4><a href="/2025/11/08/travaux-preparatoires-du-9-sommet-de-la-cirgl-31-reunion-du-comite-regional-de-lirrn" hreflang="fr">Travaux préparatoires du 9ᵉ Sommet de la CIRGL - 31ᵉ Réunion du Comité Régional de l’IRRN </a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+                                <div class="weekly2-img">
+                                      <a href="/2025/11/07/kinshasa-une-seance-de-sensibilisation-pour-renforcer-les-capacites-des-femmes" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/Transforme%20sensibilisation.jpg?itok=TFuJ4r6-" width="800" height="600" alt="Foto" typeof="Image" />
+
+</a>
+
+                                </div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-07T17:32:37+01:00">07 novembre 2025</time>
+</span>
+                                    
+                                    <h4><a href="/2025/11/07/kinshasa-une-seance-de-sensibilisation-pour-renforcer-les-capacites-des-femmes" hreflang="fr">Kinshasa : une séance de sensibilisation pour renforcer les capacités des femmes entrepreneures aux risques sociaux et environnementaux </a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+                                <div class="weekly2-img">
+                                      <a href="/2025/11/07/kinshasa-des-conditions-sanitaires-precaires-lecole-perturbent-la-scolarite-des-filles" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2024-05/El%C3%A8ves%20Filles%20finalistes%20EXETAT%20%283%29.jpeg?itok=SwgyHu71" width="800" height="600" alt="Photo d&#039;illustration" typeof="Image" />
+
+</a>
+
+                                </div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-07T17:03:47+01:00">07 novembre 2025</time>
+</span>
+                                    
+                                    <h4><a href="/2025/11/07/kinshasa-des-conditions-sanitaires-precaires-lecole-perturbent-la-scolarite-des-filles" hreflang="fr">Kinshasa : des conditions sanitaires précaires à l’école perturbent la scolarité des filles</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+                                <div class="weekly2-img">
+                                      <a href="/2025/11/07/rdc-therese-kayikwamba-wagner-saisit-la-justice-apres-les-attaques-en-ligne-contre-sa" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-06/FB_IMG_1749248601190.jpg?itok=syEI3-iR" width="800" height="600" alt="Photo Droits Tiers" typeof="Image" />
+
+</a>
+
+                                </div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-07T09:44:40+01:00">07 novembre 2025</time>
+</span>
+                                    
+                                    <h4><a href="/2025/11/07/rdc-therese-kayikwamba-wagner-saisit-la-justice-apres-les-attaques-en-ligne-contre-sa" hreflang="fr">RDC : Thérèse Kayikwamba Wagner saisit la justice après les attaques en ligne contre sa personne</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+                                <div class="weekly2-img">
+                                      <a href="/2025/11/05/kinshasa-lancement-du-projet-voix-et-leadership-des-femmes-renouvelees-pour-renforcer" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/Lancement%20du%20projet%20%C2%AB%20Voix%20et%20Leadership%20des%20Femmes%20Renouvel%C3%A9es%20%C2%BB.jpg?itok=28ve1sUZ" width="800" height="600" alt="Foto" typeof="Image" />
+
+</a>
+
+                                </div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-05T17:08:07+01:00">05 novembre 2025</time>
+</span>
+                                    
+                                    <h4><a href="/2025/11/05/kinshasa-lancement-du-projet-voix-et-leadership-des-femmes-renouvelees-pour-renforcer" hreflang="fr">Kinshasa : lancement du projet “Voix et Leadership des Femmes Renouvelées” pour renforcer l’émancipation féminine</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+                                <div class="weekly2-img">
+                                      <a href="/2025/11/05/kinshasa-la-rencontre-de-rachel-mulowayi-gagnante-de-ledition-2025-du-concours" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/Rachel%20Mulowayi%20Tuamba%2C%20gagnate%20du%20concours%20Eloquence%20360.jpg?itok=7NpMs9K-" width="800" height="600" alt="Foto" typeof="Image" />
+
+</a>
+
+                                </div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-05T14:45:32+01:00">05 novembre 2025</time>
+</span>
+                                    
+                                    <h4><a href="/2025/11/05/kinshasa-la-rencontre-de-rachel-mulowayi-gagnante-de-ledition-2025-du-concours" hreflang="fr">Kinshasa : à la rencontre de Rachel Mulowayi, gagnante de l’édition 2025 du concours d’éloquence interuniversitaire E360</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+      </div>
+</div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+
+  </div>
+
+        				    </div>
+        				    
+        		               		       
+        		               				    <div class=" col-12 col-lg-3">
+        				        
+                              <div>
+    <div class="views-element-container" id="block-views-block-accueil-caricature-2023-block-1">
+  
+    
+      <div><div class="js-view-dom-id-31536c79b837564662222a6bc5b7d70938af04eb8ac876cf3fc879ac5e8865b1">
+  
+  
+  
+
+  
+  
+  
+
+      <div class="col-xs-12 col-sm-12 views-row"><div class="views-field views-field-field-image-media"><div class="field-content">  <a href="/2025/11/06/caricature-quand-le-boulevard-triomphal-devient-meconnaissable-sous-la-pluie" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/la_une/public/2025-11/Kash%20Triomphal%20inond%C3%A9.jpeg?itok=cvY81Fsv" width="671" height="545" alt="Caricature Kash/ACTUALITE.CD" typeof="foaf:Image" />
+
+</a>
+</div></div><div class="views-field views-field-title floating-title"><span class="field-content"><a href="/2025/11/06/caricature-quand-le-boulevard-triomphal-devient-meconnaissable-sous-la-pluie" hreflang="fr">Caricature : quand le boulevard Triomphal devient méconnaissable sous la pluie</a></span></div></div>
+    <div class="col-xs-12 col-sm-12 views-row"><div class="views-field views-field-field-image-media"><div class="field-content">  <a href="/2025/11/03/caricature-suspension-des-partis-politiques-dopposition-une-mesure-controversee" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/la_une/public/2025-11/Kash%20suspension%20partis%20opposition.jpeg?itok=p7vbyDBD" width="671" height="545" alt="Caricature Kash/ACTUALITE.CD" typeof="foaf:Image" />
+
+</a>
+</div></div><div class="views-field views-field-title floating-title"><span class="field-content"><a href="/2025/11/03/caricature-suspension-des-partis-politiques-dopposition-une-mesure-controversee" hreflang="fr">Caricature : suspension des partis politiques d&#039;opposition, une mesure controversée</a></span></div></div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+
+  </div>
+
+                            
+        				    </div>
+        				    
+        		       		           </div>
+		          
+		 </div>
+		</div>
+		 
+    </section>
+    
+    <!-- Start  femme Section-->
+    
+    <!-- Start  politique Section-->
+    
+    <section class="recent-articles .weekly2-pading" id="politique">
+        
+       <div class="container" >
+                    <div class="recent-wrapper" >
+                        <div class="row" >
+                
+                                        		               		    </div>
+		        </div>
+	    </div>
+    </section>
+    
+    <!-- End  politique Section-->
+    
+    <!-- Start  securité Section-->
+    
+    <section class="recent-articles .weekly2-pading " id="securite">
+        
+       <div class="container" >
+           
+           <div class=" recent-wrapper" >
+             <div class="row" >
+        
+                		       
+		       		  </div>
+		          
+		 </div>
+		</div>
+		 
+    </section>
+    
+    <!-- End  Sécurité Section-->
+    
+    <!-- Start  Economie Section-->
+    
+    
+    <section class="weekly2-news-area  weekly2-pading gray-bg" id="economie">
+        
+       <div class="container" >
+            <div class="weekly2-wrapper" >
+                <div class="row" >
+                        		       
+    		       		  </div>
+		 </div>
+		</div>
+    </section>
+    <!-- End  economie Section-->
+    
+    <!-- Start  sport Section-->
+    
+    <section class="recent-articles gray-bg .weekly2-pading" id="sport">
+                <div class="container">
+                    <div class="recent-wrapper">
+                                		            
+        		    </div>
+        		</div>
+    </section> 
+    <!-- End  sport Section-->
+    <!-- Start  société culture Section-->
+    
+    <section class="weekly2-news-area weekly2-pading " id="societe_culture">
+        
+       <div class="container" >
+           <div class=" weekly2-wrapper" >
+             <div class="row" >
+                		       
+		       		  </div>
+		 </div>
+		</div>
+    </section>
+    <!-- End  société et culture  Section-->
+    <!-- Start  afrique  Section-->
+    <section class="recent-articles " id="Afrique">
+                <div class="container">
+                    <div class="recent-wrapper">
+                                		            
+        		    </div>
+        		</div>
+		 
+    </section> 
+    
+    <section class="blog_area single-post-area " id="article">
+                <div class="container">
+                        <div class="row">
+                                                          				<div class=" col-12 col-lg-8 posts-list">
+                                            <div class="single-post">
+                                                  <div>
+    <div class="views-element-container" id="block-views-block-page-de-noeud-2023-block-1">
+  
+    
+      <div><div class="js-view-dom-id-1cd0782dc100b2a98bec45acb7334b2cf49fd88a1bd5c6c5bd9c64f6ec5da9db">
+  
+  
+  
+
+  
+  
+  
+
+      <div class="views-row"><div class="views-field views-field-addtoany-share"><span class="field-content"><span class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://actualite.cd/2024/04/22/equateur-flambee-mortelle-de-variole-du-singe-avec-plus-de-250-deces" data-a2a-title="Équateur : Flambée mortelle de variole du singe avec plus de 250 décès"><a class="a2a_button_facebook"></a><a class="a2a_button_twitter"></a><a class="a2a_button_google_plus"></a><a class="a2a_button_linkedin"></a><a class="a2a_button_email"></a><a class="a2a_button_facebook_messenger"></a><a class="a2a_button_whatsapp"></a><a class="a2a_dd addtoany_share" href="https://www.addtoany.com/share#url=https%3A%2F%2Factualite.cd%2F2024%2F04%2F22%2Fequateur-flambee-mortelle-de-variole-du-singe-avec-plus-de-250-deces&amp;title=%C3%89quateur%20%3A%20Flamb%C3%A9e%20mortelle%20de%20variole%20du%20singe%20avec%20plus%20de%20250%20d%C3%A9c%C3%A8s"></a></span>
+</span></div><div class="views-field views-field-field-url-video-dailymotion"><div class="field-content"></div></div><div class="views-field views-field-nothing"><span class="field-content"><div class="posts-list">
+   <div class="single-post">
+      <div class="feature-img"> <div id="img-lgd">  <img loading="lazy" src="/sites/default/files/styles/800_600/public/2023-08/Sans-titre-6.jpg?itok=hmmcoK3S" width="800" height="600" alt="Monkeypox" typeof="Image" />
+
+
+ <div id="legende-i">Monkeypox</div></div> </div>
+      <div class="blog_details">
+         <h2></h2>
+         <ul class="blog-info-link mt-3 mb-4">
+            <li><i class="fa fa-user"><a href="/category/sant%C3%A9" hreflang="fr">Santé</a></i></li>
+            <li><div id="p-date"><time datetime="2024-04-22T07:55:34+01:00">Lundi 22 avril 2024 - 07:55</time>
+ </div></li>
+         </ul>
+                     <div class="excert"> </div>
+                  </div>
+               </div>
+</div></span></div><div class="views-field views-field-body"><div class="field-content"><p>Plus de 250 personnes ont succombé à la variole du singe, également appelée monkeypox, en quatre mois dans la province de l'Équateur, a annoncé ce jeudi la division provinciale de la santé. Sur plus de 2 500 cas notifiés, la zone de santé de Lotumbe est la plus touchée, comptant à elle seule plus de 2 120 cas.</p>
+
+<p>Cette maladie contagieuse et mortelle a touché 17 des 18 zones de santé gérées par la division provinciale de la santé de l'Équateur. La zone de santé de Mbandaka enregistre également une augmentation inquiétante du nombre de cas, avec plus de 60 infections et plusieurs décès, dont celui de l'infirmier titulaire de Lingunda, originaire de la zone fluviale de Bomongo.</p>
+
+<p>En réponse à la crise, le gouverneur de la province, Boloko Bolumbu Bobo, a officiellement déclaré une épidémie de monkeypox samedi dernier. Il a exhorté la population à respecter les mesures d'hygiène de base, notamment le lavage des mains au savon et à éviter de toucher ou de consommer des animaux trouvés morts dans la forêt.</p>
+
+<p>La gestion médicale de l'épidémie est compliquée par un manque de médicaments appropriés, ce qui rend la prise en charge des malades difficile. Les autorités locales encouragent la population à signaler immédiatement tout symptôme tel que la fièvre, les maux de tête et les éruptions cutanées aux centres de santé les plus proches.</p>
+
+<p>Face à cette situation alarmante, des organisations de la société civile appellent à une intervention rapide du ministère national de la Santé, de l'Hygiène et de la Prévention, ainsi qu'à un appui technique des partenaires internationaux du secteur de la santé.</p>
+
+<p><strong>Peter Gbiako Ngbala</strong></p>
+
+<p>&nbsp;</p></div></div><div class="views-field views-field-field-documents"><div class="field-content"></div></div><div class="views-field views-field-field-url-soundcloud"><div class="field-content"></div></div><div class="views-field views-field-field-video-youtube"><div class="field-content"></div></div></div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+<div class="views-element-container" id="block-views-block-page-de-noeud-2023-block-3">
+  
+      <h2>Dans la même catégorie</h2>
+    
+      <div><div class="js-view-dom-id-6f22555da7a0971c3fa903fe9f823ee31329c60fed8c8d3b39ea009a17ddbf89">
+  
+  
+  
+
+  
+  
+  
+
+  <div id="views-bootstrap-page-de-noeud-2023-block-3"  class="grid views-view-grid">
+  <div class="row">
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+
+                                <div class="weekly2-img">  <a href="/2025/11/07/bbl-et-injections-kinshasa-certaines-limites-medicales-ne-doivent-jamais-etre-franchies" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/BBL4.jpeg?itok=5zm-bxy-" width="800" height="600" alt="Dossier BBL" typeof="Image" />
+
+</a>
+</div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-07T09:00:33+01:00">07 novembre 2025</time>
+</span>
+                                    <h4><a href="/2025/11/07/bbl-et-injections-kinshasa-certaines-limites-medicales-ne-doivent-jamais-etre-franchies" hreflang="fr">BBL et injections à Kinshasa : “Certaines limites médicales ne doivent jamais être franchies” (Médecin)</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+
+                                <div class="weekly2-img">  <a href="/2025/11/06/le-gouvernement-annonce-le-debut-de-la-vaccination-combinee-contre-la-rougeole-et-la" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2023-02/Rougeole%20Lomami2.png?itok=A_RdBBaT" width="800" height="600" alt="MSF prend en charge les enfants touchés par l&#039;épidémie de la rougeole à Mulumba" typeof="Image" />
+
+</a>
+</div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-06T16:51:16+01:00">06 novembre 2025</time>
+</span>
+                                    <h4><a href="/2025/11/06/le-gouvernement-annonce-le-debut-de-la-vaccination-combinee-contre-la-rougeole-et-la" hreflang="fr">Le gouvernement annonce le début de la vaccination combinée contre la rougeole et la rubéole en fin novembre dans 7 provinces</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+
+                                <div class="weekly2-img">  <a href="/2025/11/06/rdc-le-gouvernement-elabore-un-plan-de-resilience-de-17-millions-usd-pour-lapres-ebola" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2021-05/Ebola%20vaccin1_0.jpg?itok=nxqmYjwk" width="800" height="600" alt="Vaccination contre Ebola. Photo d&#039;illustration." typeof="Image" />
+
+</a>
+</div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-06T11:01:13+01:00">06 novembre 2025</time>
+</span>
+                                    <h4><a href="/2025/11/06/rdc-le-gouvernement-elabore-un-plan-de-resilience-de-17-millions-usd-pour-lapres-ebola" hreflang="fr">RDC : le gouvernement élabore un plan de résilience de 17 millions USD pour l&#039;après Ebola au Kasaï</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+
+                                <div class="weekly2-img">  <a href="/2025/11/06/baisse-sensible-des-cas-de-poliomyelite-en-rdc-98-de-reduction-entre-2022-et-2025" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2022-05/Une%20vaccinatrice%20donnant%20le%20vaccin%20oral%20polio%20bivalent%20a%20un%20enfant%20-%20dans%20la%20zone%20de%20sante%20de%20Kasa-vubu%2C%20a%20Kinshasa.jpg?itok=BRT8dIOO" width="800" height="600" alt="Illustration" typeof="Image" />
+
+</a>
+</div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-06T07:56:46+01:00">06 novembre 2025</time>
+</span>
+                                    <h4><a href="/2025/11/06/baisse-sensible-des-cas-de-poliomyelite-en-rdc-98-de-reduction-entre-2022-et-2025" hreflang="fr">Baisse sensible des cas de poliomyélite en RDC, 98% de réduction entre 2022 et 2025</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+
+                                <div class="weekly2-img">  <a href="/2025/11/05/walikale-difficultes-de-prise-en-charge-medicale-des-retournes-dans-le-groupement-ikobo" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-02/Walikale%20sur%20la%20carte.png?itok=-YP1DobI" width="800" height="600" alt="Walikale sur la carte" typeof="Image" />
+
+</a>
+</div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-05T13:41:36+01:00">05 novembre 2025</time>
+</span>
+                                    <h4><a href="/2025/11/05/walikale-difficultes-de-prise-en-charge-medicale-des-retournes-dans-le-groupement-ikobo" hreflang="fr">Walikale : difficultés de prise en charge médicale des retournés dans le groupement Ikobo faute de médicaments dans les structures sanitaires</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+          <div  class="col-md-4">
+        <div class="views-field views-field-nothing"><span class="field-content"><div class="weekly2-single slick-slide slick-cloned">
+
+                                <div class="weekly2-img">  <a href="/2025/11/04/kwilu-les-agents-et-cadres-du-secteur-de-la-sante-en-sit-pour-exiger-le-complement-de" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2022-02/KWILU.jpg?itok=wr2wPLxk" width="800" height="600" alt="Illustration" typeof="Image" />
+
+</a>
+</div>
+                                <div class="weekly2-caption">
+                                    <span class="color1"><time datetime="2025-11-04T16:02:00+01:00">04 novembre 2025</time>
+</span>
+                                    <h4><a href="/2025/11/04/kwilu-les-agents-et-cadres-du-secteur-de-la-sante-en-sit-pour-exiger-le-complement-de" hreflang="fr">Kwilu : les agents et cadres du secteur de la santé en sit-in pour exiger le complément de salaire</a></h4>
+                                </div>
+                            </div></span></div>
+      </div>
+      </div>
+</div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+
+  </div>
+
+                                            </div>
+                        				</div>
+                        				    
+                        		               		   
+                        		                           				<div class=" col-12 col-lg-4 posts-list">
+                                            <div class="blog_right_sidebar">
+                                                
+                                                  <div>
+    <div class="views-element-container" id="block-views-block-page-de-noeud-2023-block-4">
+  
+    
+      <div><div class="js-view-dom-id-3eb3649e8d350f916d3ed4042c9b691c9193bc8ed823612f706999ac30bdfde8">
+  
+  
+  
+
+  
+  
+  
+
+      <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/index.php/2025/11/08/rdc-une-attaque-des-miliciens-mobondo-fait-au-moins-cinq-morts-kingakati-kinshasa" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2023-06/milicien%20avec%20Armes.jpg?itok=l5kWuxls" width="800" height="600" alt="Photo d&#039;illustration" typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/index.php/category/actualite/securite" hreflang="fr">Sécurité</a></span>
+                                <h4><a href="/index.php/2025/11/08/rdc-une-attaque-des-miliciens-mobondo-fait-au-moins-cinq-morts-kingakati-kinshasa" hreflang="fr">RDC : une attaque des miliciens Mobondo fait au moins cinq morts à Kingakati (Kinshasa)</a></h4>
+                            </div>
+                        </div></span></div></div>
+    <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/2025/11/08/neutralisation-des-fdlr-et-levee-des-mesures-defensives-par-le-rwanda-les-deux-parties" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2020-04/FDLR.jpg?itok=XLoRIDtE" width="800" height="600" alt="FDLR" typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/category/actualite/securite" hreflang="fr">Sécurité</a></span>
+                                <h4><a href="/2025/11/08/neutralisation-des-fdlr-et-levee-des-mesures-defensives-par-le-rwanda-les-deux-parties" hreflang="fr">Neutralisation des FDLR et levée des mesures défensives par le Rwanda : les deux parties s’accordent sur des actions à court terme et examinent les préparatifs des opérations militaires</a></h4>
+                            </div>
+                        </div></span></div></div>
+    <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/2025/11/08/travaux-preparatoires-du-9-sommet-de-la-cirgl-31-reunion-du-comite-regional-de-lirrn" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/206a6953-7424-4d42-bad3-5204ee1189d9.jpeg?itok=LraS-slo" width="800" height="600" alt="Foto " typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/category/femme" hreflang="fr">Femme</a></span>
+                                <h4><a href="/2025/11/08/travaux-preparatoires-du-9-sommet-de-la-cirgl-31-reunion-du-comite-regional-de-lirrn" hreflang="fr">Travaux préparatoires du 9ᵉ Sommet de la CIRGL - 31ᵉ Réunion du Comité Régional de l’IRRN </a></h4>
+                            </div>
+                        </div></span></div></div>
+    <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/2025/11/08/accord-de-washington-la-rdc-et-le-rwanda-paraphent-le-texte-integral-du-cadre-regional" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/4dea47ee-8304-46d5-8fd0-6434b1562228.jpeg?itok=b-4ml-vC" width="800" height="600" alt="Foto " typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/category/actualite/securite" hreflang="fr">Sécurité</a></span>
+                                <h4><a href="/2025/11/08/accord-de-washington-la-rdc-et-le-rwanda-paraphent-le-texte-integral-du-cadre-regional" hreflang="fr">Accord de Washington: la RDC et le Rwanda paraphent le texte intégral du Cadre régional d&#039;intégration économique dont la mise en œuvre reste conditionnée à l&#039;exécution du CONOPS et de l&#039;ordre opérationnel </a></h4>
+                            </div>
+                        </div></span></div></div>
+    <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/2025/11/08/rdc-introduction-de-lepreuve-orale-danglais-lexamen-detat-des-ledition-2026" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2024-06/El%C3%A8ves%20Exetat%202024.jpeg?itok=DOA_h6Fk" width="800" height="600" alt="Exetat 2024" typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/category/actualite/societe" hreflang="fr">Société</a></span>
+                                <h4><a href="/2025/11/08/rdc-introduction-de-lepreuve-orale-danglais-lexamen-detat-des-ledition-2026" hreflang="fr">RDC : introduction de l’épreuve orale d’anglais à l’Examen d’État dès l’édition 2026 </a></h4>
+                            </div>
+                        </div></span></div></div>
+    <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/2025/11/07/rdc-chine-jinhua-daniel-mukoko-samba-rassure-les-investisseurs-chinois-et-plaide-pour-un" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/IMG-20251107-WA0127.jpg?itok=Ngzl_p7d" width="800" height="600" alt="Daniel Mukoko" typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/category/actualite/economie" hreflang="fr">Économie</a></span>
+                                <h4><a href="/2025/11/07/rdc-chine-jinhua-daniel-mukoko-samba-rassure-les-investisseurs-chinois-et-plaide-pour-un" hreflang="fr">RDC-Chine: A JinHua, Daniel Mukoko Samba rassure les investisseurs chinois et plaide pour un modèle économique fondé sur la prospérité partagée</a></h4>
+                            </div>
+                        </div></span></div></div>
+    <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/2025/11/07/depuis-le-bresil-tshisekedi-evoque-la-signature-prochaine-dun-accord-de-paix" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-06/kagame.jpeg?itok=lKz3bEvT" width="800" height="600" alt="Kagame et Tshisekedi autour de l&#039;Emir du Qatar à Doha" typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/category/actualite/politique" hreflang="fr">Politique</a></span>
+                                <h4><a href="/2025/11/07/depuis-le-bresil-tshisekedi-evoque-la-signature-prochaine-dun-accord-de-paix" hreflang="fr">Depuis le Brésil, Tshisekedi évoque la signature prochaine d’un accord de paix</a></h4>
+                            </div>
+                        </div></span></div></div>
+    <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/2025/11/07/rdc-felix-tshisekedi-est-mal-compris-par-ses-collaborateurs-censes-laider-et-le-proteger" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2024-08/IMG_9513.jpeg?itok=CxnADgga" width="800" height="600" alt="Photo" typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/category/actualite/politique" hreflang="fr">Politique</a></span>
+                                <h4><a href="/2025/11/07/rdc-felix-tshisekedi-est-mal-compris-par-ses-collaborateurs-censes-laider-et-le-proteger" hreflang="fr">RDC : Félix Tshisekedi « est mal compris par ses collaborateurs censés l’aider et le protéger », dit Constant Mutamba depuis son lieu de détention</a></h4>
+                            </div>
+                        </div></span></div></div>
+    <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/2025/11/07/eaux-polluees-lubumbashi-la-cdm-ecope-de-trois-mois-de-fermeture-pour-des-graves" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/Les-mines-en-RDC.jpg?itok=eGipNo6j" width="800" height="600" alt="Photo d&#039;illustration" typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/category/actualite/societe" hreflang="fr">Société</a></span>
+                                <h4><a href="/2025/11/07/eaux-polluees-lubumbashi-la-cdm-ecope-de-trois-mois-de-fermeture-pour-des-graves" hreflang="fr">Eaux polluées à Lubumbashi : la CDM écope de trois mois de fermeture pour des graves défaillances dans la gestion des déchets industriels</a></h4>
+                            </div>
+                        </div></span></div></div>
+    <div class="views-row"><div class="views-field views-field-nothing"><span class="field-content"><div class="row trand-right-single d-flex">
+                            <div class="col-4 trand-right-img">
+                                  <a href="/2025/11/07/kinshasa-une-seance-de-sensibilisation-pour-renforcer-les-capacites-des-femmes" hreflang="fr"><img loading="lazy" src="/sites/default/files/styles/800_600/public/2025-11/Transforme%20sensibilisation.jpg?itok=TFuJ4r6-" width="800" height="600" alt="Foto" typeof="Image" />
+
+</a>
+
+                            </div>
+                            <div class="col-6 trand-right-cap">
+                                <span class="color1"><a href="/category/femme" hreflang="fr">Femme</a></span>
+                                <h4><a href="/2025/11/07/kinshasa-une-seance-de-sensibilisation-pour-renforcer-les-capacites-des-femmes" hreflang="fr">Kinshasa : une séance de sensibilisation pour renforcer les capacités des femmes entrepreneures aux risques sociaux et environnementaux </a></h4>
+                            </div>
+                        </div></span></div></div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+<div class="views-element-container" id="block-views-block-bannieres-block-1-4">
+  
+    
+      <div><div class="js-view-dom-id-59be2450d1c245901c73327fee2029643b017ff748429013eb693f8da6d86f0e">
+  
+  
+  
+
+  
+  
+  
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+<div id="block-soundcloud-3">
+  
+    
+      
+            <div><p><iframe allow="autoplay" frameborder="no" height="450" scrolling="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/245322186&amp;color=%23ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true" width="100%"></iframe></p>
+</div>
+      
+  </div>
+
+  </div>
+
+                                            </div>
+                        				</div>
+                        				    
+                        		                   		   
+            		   </div>
+        		</div>
+    </section> 
+    
+    <section class="blog_area  " id="taxonomy">
+                <div class="container">
+                        <div class="row">
+                                                          				<div class=" col-12 col-lg-8 mb-5 mb-lg-0">
+                                            <div class="blog_left_sidebar">
+                                                
+                                            </div>
+                        				</div>
+                        				    
+                        		               		   
+                        		                   		   
+            		   </div>
+        		</div>
+    </section> 
+    <!-- End  afrique   Section-->
+    <!-- Start  sub content  Section-->
+    
+    <section id="sub_content">
+	    <div class="container">
+	         <div class="row ">
+	        
+            		  
+		    </div>
+		</div>
+	</section>
+	
+	<!-- Start  page-footer Section-->
+	 
+    <footer>
+        
+        <div class="footer-area footer-padding fix">
+    	    <div class="container">
+    	        <div class="row ">
+    	            
+    	                				<div class=" col-12">
+                                  <div>
+    <div id="block-mainnavigation">
+  
+    
+      
+<ul id="superfish-main" class="menu sf-menu sf-main sf-horizontal sf-style-none" role="menu" aria-label="Menu">
+  
+
+  
+  <li id="main-standardfront-page" class="sf-depth-1 sf-no-children sf-first" role="none">
+    
+          <a href="/" class="sf-depth-1" role="menuitem">Accueil</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-content1582a10d-dd00-4bf3-8784-ff74c9c284ed" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/actualite" title="Tous les articles d&#039;Actualite.cd" class="sf-depth-1" role="menuitem">Actualité</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-contente3317b4f-84c3-4b04-811c-2d49512d2303" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/actualite/politique" class="sf-depth-1" role="menuitem">Politique</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-contentf2d9128d-8f80-472d-abcb-775b7f17d841" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/actualite/securite" class="sf-depth-1" role="menuitem">Sécurité</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-content1b7ec2da-09e1-40a4-8cb4-716c6fb5db93" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/actualite/economie" class="sf-depth-1" role="menuitem">Économie</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-content82c5554e-e290-46c9-8e86-14cbe607ad2d" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/sport" class="sf-depth-1" role="menuitem">Sport</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-content7db499f2-6ed2-4db1-9f7c-b229aabc5ef5" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/actualite/societe" class="sf-depth-1" role="menuitem">Société</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-content653e5679-969d-4d1e-b504-233ab6241e91" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/culture" class="sf-depth-1" role="menuitem">Culture</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-contentde13e1dd-0824-499e-8059-e3e3feaddfe9" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/femme" class="sf-depth-1" role="menuitem">Femme</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-contentb4cd486a-3b34-43b5-a95e-217c6f0bb002" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/justice" class="sf-depth-1" role="menuitem">Justice</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-content2b176548-89ad-4f72-b0f7-64feea737486" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/sant%C3%A9" class="sf-depth-1" role="menuitem">Santé</a>
+    
+    
+    
+    
+      </li>
+
+
+  
+  <li id="main-menu-link-content501c88a0-2fb7-41b8-8b1e-a1f97bde2f9a" class="sf-depth-1 sf-no-children" role="none">
+    
+          <a href="/category/afrique" class="sf-depth-1" role="menuitem">Afrique</a>
+    
+    
+    
+    
+      </li>
+
+
+</ul>
+
+  </div>
+
+  </div>
+
+    				</div>
+    		            	            
+                        				<div class=" col-12 col-lg-3">
+                                  <div>
+    <div id="block-actualitecd-adresse">
+  
+    
+      
+            <div><p><strong>ACTUALITE.CD</strong> est un média du Groupe Next Corp.</p>
+
+<p>Spécialisé en informations politiques, sécuritaires et économiques, <strong>ACTUALITE.CD</strong> a été créé le 4 aout 2016.</p>
+
+<p><strong>ACTUALITE.CD – Next Corp.</strong><br>
+32 A, Avenue Tombalbaye. Kinshasa/Gombe<br>
+Tél: +243999136373</p>
+
+<table border="0" cellpadding="10" cellspacing="3" height="84" width="250">
+	<tbody>
+		<tr>
+			<td class="rtecenter"><a href="https://facebook.com/actualitecd" target="_blank"><img alt id="b_logo" src="/sites/default/files/2023-08/facebook-128_0.png" style="width: 40px; height: 40px;"></a></td>
+			<td class="rtecenter"><a href="https://twitter.com/actualitecd" target="_blank"><img alt id="b_logo" src="/sites/default/files/2023-08/twitter-128.png" style="width: 40px; height: 40px;"></a></td>
+			<td class="rtecenter"><a href="https://www.linkedin.com/company/actualite.cd/" target="_blank"><img alt id="b_logo" src="/sites/default/files/2023-08/linkedin-128.png" style="width: 40px; height: 40px;"></a></td>
+			<td class="rtecenter"><a href="https://www.dailymotion.com/actualitecd" target="_blank"><img alt id="b_logo" src="/sites/default/files/2021-09/t_dailymotion-logo.png" style="width: 40px; height: 40px;"></a></td>
+		</tr>
+	</tbody>
+</table>
+</div>
+      
+  </div>
+
+  </div>
+
+    				</div>
+    		            		        
+    		            				<div class=" col-12 col-lg-3">
+                                  <div>
+    <div id="block-actualitecd-presentation">
+  
+    
+      
+            <div><p><strong>Directeur de publication</strong></p><p>Stanis Bujakera</p><p><strong>Directeur de publication adjoint</strong></p><p>Patrick Maki</p><p><strong>Régie commerciale</strong></p><p>Miss BANGALA</p><p>sales@actualite.cd</p><p>+243996846268</p><p><strong>Production Multimédia</strong></p><p>Olivier Muamba</p><p>Lucien Adipenza L.</p><p>Will Cleas Nlenvo</p><p><strong>Caricature</strong></p><p>Kash</p></div>
+      
+  </div>
+
+  </div>
+
+    				</div>
+    		            		        
+    		            				<div class=" col-12 col-lg-3">
+                                  <div>
+    <div id="block-actualitecd-presentation2">
+  
+    
+      
+            <div><p><strong>Rédaction centrale</strong></p><p>Patrick Maki</p><p>Prisca Lokale</p><p>Japhet Toko</p><p>Stanys Bujakera</p><p>Michel Tobo</p><p>Kuzamba Mbuangu</p><p>Samyr Lukombo</p><p>Berith Yakitenge</p><p>Clément Muamba</p><p>Grâce Guka</p><p>Bruno Nsaka</p><p>Fiston Mokili</p><p>Cléopâtre Iluku</p><p>Nancy Clémence Tshimueneka</p></div>
+      
+  </div>
+
+  </div>
+
+    				</div>
+    		            		        
+    		            				<div class=" col-12 col-lg-3">
+                                  <div>
+    <div id="block-actualitecd-presentation3">
+  
+    
+      
+            <div><p><strong>Grand Katanga</strong></p><p>José Mukendi</p><p>Timothée Prince Odia</p><p><strong>Région des Grands-Lacs</strong></p><p>Justin Mwamba</p><p>Jonathan Kombi</p><p>Yvonne Kapinga</p><p>Claude Sengenya</p><p>Freddy Upar</p><p>Lubunga Lavoix</p><p>Chadrack Londe</p><p><strong>Espace Kasai</strong></p><p>Michel Cyala</p><p><strong>Tshopo</strong></p><p>Gaston Mukendi</p><p><strong>Kongo central</strong></p><p>Ange Lumpuvika</p><p><strong>Grand Bandundu</strong></p><p>Jonathan Mesa</p><p><strong>Grand Equateur</strong></p><p>Peter Gbiako</p><p>&nbsp;</p></div>
+      
+  </div>
+
+  </div>
+
+    				</div>
+    		            		        
+    		             				<div class=" col-12">
+                                  <div>
+    <div id="block-actualitecd-copyright" class="col-xs-12 col-sm-12">
+  
+    
+      
+            <div><p>Copyright © Actualite.cd . All rights reserved - NextCorp.</p>
+
+<p style="font-size:0.7em">Site web développé et maintenu par Agence <a href="https://www.gontcho.com" target="_blank">G&amp;G</a></p>
+</div>
+      
+  </div>
+<div class="views-element-container" id="block-views-block-pubs-javascripts-block-1">
+  
+    
+      <div><div class="js-view-dom-id-a5ea9f21584249cd4c76bf841b0a7f446f436caa315d62cf460e1f26847315f3">
+  
+  
+  
+
+  
+  
+  
+
+      <div class="views-row"><article data-history-node-id="133771" about="/node/133771">
+
+  
+      <h2>
+      <a href="/node/133771" rel="bookmark">
+<span>1xBet Octobre 2025</span>
+</a>
+    </h2>
+    
+
+  
+  <div>
+    
+            <div><div id='zone_1857835834' ></div>
+<script>
+    (function(w,d,o,g,r,a,m){
+        var cid='zone_1857835834';
+        w[r]=w[r]||function(){(w[r+'l']=w[r+'l']||[]).push(arguments)};
+        function e(b,w,r){if((w[r+'h']=b.pop())&&!w.ABN){
+            var a=d.createElement(o),p=d.getElementsByTagName(o)[0];a.async=1;
+            a.src='https://cdn.'+w[r+'h']+'/libs/e.js';a.onerror=function(){e(g,w,r)};
+            p.parentNode.insertBefore(a,p)}}e(g,w,r);
+        w[r](cid,{id:1857835834,domain:w[r+'h']});
+    })(window,document,'script',['ftd.agency'],'ABNS');
+</script></div>
+      
+  </div>
+
+</article>
+</div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+  </div>
+
+  </div>
+
+    				</div>
+    		            		    </div>
+    		</div>
+    	</div>
+    </footer>
+    
+    <!-- End  page-footer Section-->
+    
+</main>
+
+	
+    
+
+	
+
+	
+    
+    
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/119951","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"fr"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"google_analytics":{"account":"G-V9Y467RB2N","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip"},"superfish":{"superfish-main":{"id":"superfish-main","sf":{"animation":{"opacity":"show","height":"show"},"speed":"fast","autoArrows":true,"dropShadows":true},"plugins":{"smallscreen":{"cloneParent":0,"mode":"window_width","expandText":"D\u00e9plier","collapseText":"Replier"},"supposition":true,"supersubs":true}}},"ajaxTrustedUrl":{"\/search\/node":true},"flexslider":{"optionsets":{"banniere_":{"animation":"slide","animationSpeed":600,"direction":"horizontal","slideshow":true,"easing":"swing","smoothHeight":true,"reverse":false,"slideshowSpeed":7000,"animationLoop":true,"randomize":false,"startAt":0,"itemWidth":0,"itemMargin":0,"minItems":0,"maxItems":0,"move":0,"directionNav":true,"controlNav":false,"thumbCaptions":false,"thumbCaptionsBoth":false,"keyboard":true,"multipleKeyboard":false,"mousewheel":false,"touch":true,"prevText":"","nextText":"","namespace":"flex-","selector":".slides \u003E li","sync":"","asNavFor":"","initDelay":0,"useCSS":true,"video":false,"pausePlay":false,"pauseText":"Pause","playText":"Play","pauseOnAction":true,"pauseOnHover":true,"controlsContainer":"","manualControls":""}},"instances":{"flexslider-1":"banniere_"}},"user":{"uid":0,"permissionsHash":"3721a3e4964fd1248af775b6ad6845be3234641c2220b79425c6ab9f38a6cd8b"}}</script>
+<script src="/sites/default/files/js/js_mBQAkKmnRz-amX6D3NPhYDbGDp_Yhj9I2K4hhlVGhnI.js?scope=footer&amp;delta=0&amp;language=fr&amp;theme=actualitecd&amp;include=eJxtjkEOg0AIRS80dVY9j8EZVAwFA9jU29dZ2EUzu5f_EnhQ4gCmwFLzpBoeBvvzsXmCWkNBznzDMJtKJHDHGEk2LKGWNx8MoQJzxziClTXNjB9nqmiZJHAxCFJJi-rCOIIAn0HF8_-Q_NjRZvI1_6i3jau-0drpq6_n_XX1eTFE6ftGfkzdj83u6tSavzcAeZQ"></script>
+<script src="https://static.addtoany.com/menu/page.js" defer></script>
+<script src="/sites/default/files/js/js_RctES-flpCJKpPzUVGo6YEjapJ0PYyCnPcWd21Lq2zs.js?scope=footer&amp;delta=2&amp;language=fr&amp;theme=actualitecd&amp;include=eJxtjkEOg0AIRS80dVY9j8EZVAwFA9jU29dZ2EUzu5f_EnhQ4gCmwFLzpBoeBvvzsXmCWkNBznzDMJtKJHDHGEk2LKGWNx8MoQJzxziClTXNjB9nqmiZJHAxCFJJi-rCOIIAn0HF8_-Q_NjRZvI1_6i3jau-0drpq6_n_XX1eTFE6ftGfkzdj83u6tSavzcAeZQ"></script>
+
+  </body>
+</html>

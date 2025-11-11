@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<!--[if IE 7]>
+<html class="ie ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html class="ie ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 7) | !(IE 8)  ]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Avian influenza never found in Australia, emphasises CA - Beef Central</title>
+   <link rel="profile" href="https://gmpg.org/xfn/11">
+   <link rel="pingback" href="https://www.beefcentral.com/xmlrpc.php">
+   <link href="https://fonts.googleapis.com/css?family=Lato:400,700,900" rel="stylesheet">
+   <script async="async" src="https://www.googletagservices.com/tag/js/gpt.js"></script>
+   <script type="text/javascript" async="async" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5323104b07df2cac"></script>
+   <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v26.1.1 - https://yoast.com/wordpress/plugins/seo/ -->
+	<link rel="canonical" href="https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Avian influenza never found in Australia, emphasises CA - Beef Central" />
+	<meta property="og:description" content="The grassfed cattle industry&#039;s peak body has emphasised the fact that avian influenza, which is currently impacting US dairy cattle, has never been found in Australian wild birds, poultry or livestock...Read More" />
+	<meta property="og:url" content="https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/" />
+	<meta property="og:site_name" content="Beef Central" />
+	<meta property="article:published_time" content="2024-04-18T05:42:35+00:00" />
+	<meta property="article:modified_time" content="2024-04-18T05:57:53+00:00" />
+	<meta property="og:image" content="https://www.beefcentral.com/wp-content/uploads/2022/04/Cattle-Australia-logo-cropped.png" />
+	<meta name="author" content="Beef Central" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Beef Central" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="3 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/#article","isPartOf":{"@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/"},"author":{"name":"Beef Central","@id":"https://www.beefcentral.com/#/schema/person/f350e60f7b44e608b08951a39c375842"},"headline":"Avian influenza never found in Australia, emphasises CA","datePublished":"2024-04-18T05:42:35+00:00","dateModified":"2024-04-18T05:57:53+00:00","mainEntityOfPage":{"@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/"},"wordCount":583,"publisher":{"@id":"https://www.beefcentral.com/#organization"},"image":{"@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/#primaryimage"},"thumbnailUrl":"https://www.beefcentral.com/wp-content/uploads/2022/04/Cattle-Australia-logo-cropped.png","articleSection":["News"],"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/","url":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/","name":"Avian influenza never found in Australia, emphasises CA - Beef Central","isPartOf":{"@id":"https://www.beefcentral.com/#website"},"primaryImageOfPage":{"@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/#primaryimage"},"image":{"@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/#primaryimage"},"thumbnailUrl":"https://www.beefcentral.com/wp-content/uploads/2022/04/Cattle-Australia-logo-cropped.png","datePublished":"2024-04-18T05:42:35+00:00","dateModified":"2024-04-18T05:57:53+00:00","breadcrumb":{"@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/#primaryimage","url":"https://www.beefcentral.com/wp-content/uploads/2022/04/Cattle-Australia-logo-cropped.png","contentUrl":"https://www.beefcentral.com/wp-content/uploads/2022/04/Cattle-Australia-logo-cropped.png","width":610,"height":359},{"@type":"BreadcrumbList","@id":"https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.beefcentral.com/"},{"@type":"ListItem","position":2,"name":"Avian influenza never found in Australia, emphasises CA"}]},{"@type":"WebSite","@id":"https://www.beefcentral.com/#website","url":"https://www.beefcentral.com/","name":"Beef Central","description":"Beef Cattle News Australia","publisher":{"@id":"https://www.beefcentral.com/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.beefcentral.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://www.beefcentral.com/#organization","name":"Beef Central","url":"https://www.beefcentral.com/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://www.beefcentral.com/#/schema/logo/image/","url":"https://www.beefcentral.com/wp-content/uploads/2019/08/logo.png","contentUrl":"https://www.beefcentral.com/wp-content/uploads/2019/08/logo.png","width":210,"height":125,"caption":"Beef Central"},"image":{"@id":"https://www.beefcentral.com/#/schema/logo/image/"}},{"@type":"Person","@id":"https://www.beefcentral.com/#/schema/person/f350e60f7b44e608b08951a39c375842","name":"Beef Central","url":"https://www.beefcentral.com/author/beefcentral/"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//maxcdn.bootstrapcdn.com' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel="alternate" type="application/rss+xml" title="Beef Central &raquo; Avian influenza never found in Australia, emphasises CA Comments Feed" href="https://www.beefcentral.com/news/avian-influenza-never-found-in-australia-emphasises-ca/feed/" />
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.beefcentral.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.3"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.beefcentral.com/wp-includes/css/dist/block-library/style.min.css?ver=6.8.3' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://www.beefcentral.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.2' type='text/css' media='all' />
+<link rel='stylesheet' id='fancybox-for-wp-css' href='https://www.beefcentral.com/wp-content/plugins/fancybox-for-wordpress/assets/css/fancybox.css?ver=1.3.4' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='//maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='default-css' href='https://www.beefcentral.com/wp-content/themes/base/style.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='beef-css-css' href='https://www.beefcentral.com/wp-content/themes/base/beef.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-pagenavi-css' href='https://www.beefcentral.com/wp-content/plugins/wp-pagenavi/pagenavi-css.css?ver=2.70' type='text/css' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://www.beefcentral.com/wp-includes/css/dashicons.min.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='acf-global-css' href='https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/build/css/acf-global.min.css?ver=6.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='acf-input-css' href='https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/build/css/acf-input.min.css?ver=6.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='acf-pro-input-css' href='https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/build/css/pro/acf-pro-input.min.css?ver=6.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='select2-css' href='https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/inc/select2/4/select2.min.css?ver=4.0.13' type='text/css' media='all' />
+<link rel='stylesheet' id='acf-datepicker-css' href='https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/inc/datepicker/jquery-ui.min.css?ver=1.11.4' type='text/css' media='all' />
+<link rel='stylesheet' id='acf-timepicker-css' href='https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/inc/timepicker/jquery-ui-timepicker-addon.min.css?ver=1.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-color-picker-css' href='https://www.beefcentral.com/wp-admin/css/color-picker.min.css?ver=6.8.3' type='text/css' media='all' />
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/fancybox-for-wordpress/assets/js/purify.min.js?ver=1.3.4" id="purify-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/fancybox-for-wordpress/assets/js/jquery.fancybox.js?ver=1.3.4" id="fancybox-for-wp-js"></script>
+<script type="text/javascript" src="//maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js?ver=6.8.3" id="bootstrap-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/themes/base/js/highcharts.js?ver=6.8.3" id="highcharts-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/themes/base/js/jquery.cycle2.min.js?ver=6.8.3" id="cycle2-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/themes/base/js/jquery.cycle2.carousel.min.js?ver=6.8.3" id="carousel-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/themes/base/js/jquery.waypoints.min.js?ver=6.8.3" id="waypoints-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/themes/base/js/jquery.twbsPagination.js?ver=6.8.3" id="pagination-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/themes/base/js/custom.js?time=1762593871&amp;ver=6.8.3" id="custom-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.13.3" id="jquery-ui-mouse-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/ui/sortable.min.js?ver=1.13.3" id="jquery-ui-sortable-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/ui/resizable.min.js?ver=1.13.3" id="jquery-ui-resizable-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/build/js/acf.min.js?ver=6.6.1" id="acf-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381" id="wp-dom-ready-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/dist/a11y.min.js?ver=3156534cc54473497e14" id="wp-a11y-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/build/js/acf-input.min.js?ver=6.6.1" id="acf-input-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/build/js/pro/acf-pro-input.min.js?ver=6.6.1" id="acf-pro-input-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/build/js/pro/acf-pro-ui-options-page.min.js?ver=6.6.1" id="acf-pro-ui-options-page-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/inc/select2/4/select2.full.min.js?ver=4.0.13" id="select2-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.13.3" id="jquery-ui-datepicker-js"></script>
+<script type="text/javascript" id="jquery-ui-datepicker-js-after">
+/* <![CDATA[ */
+jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Previous","dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"dateFormat":"dd\/mm\/yy","firstDay":1,"isRTL":false});});
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/inc/timepicker/jquery-ui-timepicker-addon.min.js?ver=1.6.1" id="acf-timepicker-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.13.3" id="jquery-ui-draggable-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.13.3" id="jquery-ui-slider-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2" id="jquery-touch-punch-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-admin/js/iris.min.js?ver=1.0.7" id="iris-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-admin/js/color-picker.min.js?ver=6.8.3" id="wp-color-picker-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/advanced-custom-fields-pro/assets/inc/color-picker-alpha/wp-color-picker-alpha.js?ver=3.0.0" id="acf-color-picker-alpha-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/google-analyticator/external-tracking.min.js?ver=6.5.7" id="ga-external-tracking-js"></script>
+<link rel="https://api.w.org/" href="https://www.beefcentral.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.beefcentral.com/wp-json/wp/v2/posts/231515" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.beefcentral.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.3" />
+<link rel='shortlink' href='https://www.beefcentral.com/?p=231515' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.beefcentral.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.beefcentral.com%2Fnews%2Favian-influenza-never-found-in-australia-emphasises-ca%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.beefcentral.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.beefcentral.com%2Fnews%2Favian-influenza-never-found-in-australia-emphasises-ca%2F&#038;format=xml" />
+
+<!-- Fancybox for WordPress v3.3.7 -->
+<style type="text/css">
+	.fancybox-slide--image .fancybox-content{background-color: #FFFFFF}div.fancybox-caption{display:none !important;}
+	
+	img.fancybox-image{border-width:10px;border-color:#FFFFFF;border-style:solid;}
+	div.fancybox-bg{background-color:rgba(102,102,102,0.3);opacity:1 !important;}div.fancybox-content{border-color:#FFFFFF}
+	div#fancybox-title{background-color:#FFFFFF}
+	div.fancybox-content{background-color:#FFFFFF}
+	div#fancybox-title-inside{color:#333333}
+	
+	
+	
+	div.fancybox-caption p.caption-title{display:inline-block}
+	div.fancybox-caption p.caption-title{font-size:14px}
+	div.fancybox-caption p.caption-title{color:#333333}
+	div.fancybox-caption {color:#333333}div.fancybox-caption p.caption-title {background:#fff; width:auto;padding:10px 30px;}div.fancybox-content p.caption-title{color:#333333;margin: 0;padding: 5px 0;}
+</style><script type="text/javascript">
+	jQuery(function () {
+
+		var mobileOnly = false;
+		
+		if (mobileOnly) {
+			return;
+		}
+
+		jQuery.fn.getTitle = function () { // Copy the title of every IMG tag and add it to its parent A so that fancybox can show titles
+			var arr = jQuery("a[data-fancybox]");jQuery.each(arr, function() {var title = jQuery(this).children("img").attr("title") || '';var figCaptionHtml = jQuery(this).next("figcaption").html() || '';var processedCaption = figCaptionHtml;if (figCaptionHtml.length && typeof DOMPurify === 'function') {processedCaption = DOMPurify.sanitize(figCaptionHtml, {USE_PROFILES: {html: true}});} else if (figCaptionHtml.length) {processedCaption = jQuery("<div>").text(figCaptionHtml).html();}var newTitle = title;if (processedCaption.length) {newTitle = title.length ? title + " " + processedCaption : processedCaption;}if (newTitle.length) {jQuery(this).attr("title", newTitle);}});		}
+
+		// Supported file extensions
+
+				var thumbnails = jQuery("a:has(img)").not(".nolightbox").not('.envira-gallery-link').not('.ngg-simplelightbox').filter(function () {
+			return /\.(jpe?g|png|gif|mp4|webp|bmp)(\?[^/]*)*$/i.test(jQuery(this).attr('href'))
+		});
+		
+
+		// Add data-type iframe for links that are not images or videos.
+		var iframeLinks = jQuery('.fancyboxforwp').filter(function () {
+			return !/\.(jpe?g|png|gif|mp4|webp|bmp|pdf)(\?[^/]*)*$/i.test(jQuery(this).attr('href'))
+		}).filter(function () {
+			return !/vimeo|youtube/i.test(jQuery(this).attr('href'))
+		});
+		iframeLinks.attr({"data-type": "iframe"}).getTitle();
+
+				// Gallery All
+		thumbnails.addClass("fancyboxforwp").attr("data-fancybox", "gallery").getTitle();
+		iframeLinks.attr({"data-fancybox": "gallery"}).getTitle();
+
+		// Gallery type NONE
+		
+		// Call fancybox and apply it on any link with a rel atribute that starts with "fancybox", with the options set on the admin panel
+		jQuery("a.fancyboxforwp").fancyboxforwp({
+			loop: false,
+			smallBtn: false,
+			zoomOpacity: "auto",
+			animationEffect: "fade",
+			animationDuration: 500,
+			transitionEffect: "fade",
+			transitionDuration: "300",
+			overlayShow: true,
+			overlayOpacity: "0.3",
+			titleShow: true,
+			titlePosition: "inside",
+			keyboard: true,
+			showCloseButton: false,
+			arrows: true,
+			clickContent:false,
+			clickSlide: "close",
+			mobile: {
+				clickContent: function (current, event) {
+					return current.type === "image" ? "toggleControls" : false;
+				},
+				clickSlide: function (current, event) {
+					return current.type === "image" ? "close" : "close";
+				},
+			},
+			wheel: false,
+			toolbar: true,
+			preventCaptionOverlap: true,
+			onInit: function() { },			onDeactivate
+	: function() { },		beforeClose: function() { },			afterShow: function(instance) { jQuery( ".fancybox-image" ).on("click", function( ){ ( instance.isScaledDown() ) ? instance.scaleToActual() : instance.scaleToFit() }) },				afterClose: function() { },					caption : function( instance, item ) {var title = "";if("undefined" != typeof jQuery(this).context ){var title = jQuery(this).context.title;} else { var title = ("undefined" != typeof jQuery(this).attr("title")) ? jQuery(this).attr("title") : false;}var caption = jQuery(this).data('caption') || '';if ( item.type === 'image' && title.length ) {caption = (caption.length ? caption + '<br />' : '') + '<p class="caption-title">'+jQuery("<div>").text(title).html()+'</p>' ;}if (typeof DOMPurify === "function" && caption.length) { return DOMPurify.sanitize(caption, {USE_PROFILES: {html: true}}); } else { return jQuery("<div>").text(caption).html(); }},
+		afterLoad : function( instance, current ) {var captionContent = current.opts.caption || '';var sanitizedCaptionString = '';if (typeof DOMPurify === 'function' && captionContent.length) {sanitizedCaptionString = DOMPurify.sanitize(captionContent, {USE_PROFILES: {html: true}});} else if (captionContent.length) { sanitizedCaptionString = jQuery("<div>").text(captionContent).html();}if (sanitizedCaptionString.length) { current.$content.append(jQuery('<div class=\"fancybox-custom-caption inside-caption\" style=\" position: absolute;left:0;right:0;color:#000;margin:0 auto;bottom:0;text-align:center;background-color:#FFFFFF \"></div>').html(sanitizedCaptionString)); }},
+			})
+		;
+
+			})
+</script>
+<!-- END Fancybox for WordPress -->
+<meta name="generator" content="Site Kit by Google 1.163.0" /><!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=AW-403557262"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-403557262'); </script><!-- Google Analytics Tracking by Google Analyticator 6.5.7 -->
+<script type="text/javascript">
+    var analyticsFileTypes = [];
+    var analyticsSnippet = 'enabled';
+    var analyticsEventTracking = 'enabled';
+</script>
+<script type="text/javascript">
+	var _gaq = _gaq || [];
+  
+	_gaq.push(['_setAccount', 'G-23T6JVKZ6T']);
+    _gaq.push(['_addDevId', 'i9k95']); // Google Analyticator App ID with Google
+	_gaq.push(['_trackPageview']);
+
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		                ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		                var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+</script>
+   <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+<script>
+  window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function() {
+    googletag.defineSlot('/30307760/BFC_News_Bottom_728x90', [728, 90], 'div-gpt-ad-1468999572382-0').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_Header_Leaderboard_728x90', [728, 90], 'div-gpt-ad-1468999572382-1').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_Left_Wing_ATF', [[125, 700], [300, 600]], 'div-gpt-ad-1545346126165-0').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_Right_Wing_ATF', [[125, 700], [300, 600]], 'div-gpt-ad-1545346188300-0').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_RSB_300x250_P1_ATF', [[300, 600], [300, 250]], 'div-gpt-ad-1545346041072-0').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_RSB_300x250_P2_ATF', [300, 250], 'div-gpt-ad-1468999572382-5').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_RSB_300x250_P3', [300, 250], 'div-gpt-ad-1468999572382-6').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_RSB_300x250_P4', [300, 250], 'div-gpt-ad-1468999572382-7').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_RSB_300x250_P5', [300, 250], 'div-gpt-ad-1468999572382-8').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_RSB_300x250_P6', [[300, 100], [300, 250]], 'div-gpt-ad-1468999572382-9').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_RSB_300x250_P7', [[300, 100], [300, 250]], 'div-gpt-ad-1468999572382-10').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_RSB_300x250_P8', [[300, 100], [300, 250]], 'div-gpt-ad-1468999572382-11').addService(googletag.pubads());
+    googletag.defineSlot('/30307760/BFC_News_Top_500x90_ATF', [[468, 60], [728, 90], [500, 90]], 'div-gpt-ad-1676263474113-0').addService(googletag.pubads());
+	googletag.defineSlot('/30307760/BC-News-House-300x100_Pos1', [300, 100], 'div-gpt-ad-1716867661983-0').addService(googletag.pubads());
+	  googletag.defineSlot('/30307760/BC-News-House-300x100_Pos2', [300, 100], 'div-gpt-ad-1716867693979-0').addService(googletag.pubads());
+    googletag.pubads().enableSingleRequest();
+    googletag.pubads().collapseEmptyDivs();
+    googletag.enableServices();
+  });
+</script>   <meta name="facebook-domain-verification" content="zzl8evana1l8ap4dm22muiuql6hftb" />
+   <!-- News Feeds -->
+   <link rel="alternate" type="application/rss+xml" title="RSS 2.0" href="https://www.beefcentral.com/feed/" />
+   <link rel="alternate" type="text/xml" title="RSS .92" href="https://www.beefcentral.com/feed/rss/" />
+   <link rel="alternate" type="application/atom+xml" title="Atom 0.3" href="https://www.beefcentral.com/feed/atom/" />
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.matchHeight/0.7.2/jquery.matchHeight-min.js" integrity="sha512-/bOVV1DV1AQXcypckRwsR9ThoCj7FqTV2/0Bm79bL3YSyLkVideFLE3MIZkq1u5t28ke1c0n31WYCOrO01dsUg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  
+   <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-23T6JVKZ6T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-23T6JVKZ6T');
+</script>
+  <script type="text/javascript">
+    (function() {
+        function async_load(script_url){
+            var protocol = ('https:' == document.location.protocol ? 'https://' : 'http://');
+            var s = document.createElement('script'); s.src = protocol + script_url;
+            var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x);
+        }
+        bm_website_code = '31B9F898E47A47CE';
+        jQuery(document).ready(function(){async_load('asset.pagefair.com/measure.min.js')});
+        jQuery(document).ready(function(){async_load('asset.pagefair.net/ads.min.js')});
+    })();
+    </script>
+    <!-- Facebook Pixel Code -->
+	<script>
+	!function(f,b,e,v,n,t,s)
+	{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+	n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+	if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+	n.queue=[];t=b.createElement(e);t.async=!0;
+	t.src=v;s=b.getElementsByTagName(e)[0];
+	s.parentNode.insertBefore(t,s)}(window,document,'script',
+	'https://connect.facebook.net/en_US/fbevents.js');
+	 fbq('init', '533072627463227'); 
+	fbq('track', 'PageView');
+	</script>
+	<noscript>
+	 <img height="1" width="1" 
+	src="https://www.facebook.com/tr?id=533072627463227&ev=PageView
+	&noscript=1"/>
+	</noscript>
+	<!-- End Facebook Pixel Code -->
+  
+  
+
+
+
+</head>
+<body class="wp-singular post-template-default single single-post postid-231515 single-format-standard wp-theme-base">
+
+<header id="header" class="header ">
+<div class="container">
+   <div class="row">
+      <div class="col-md-5 logo">
+         <a href="https://www.beefcentral.com">
+                        <img src="https://www.beefcentral.com/wp-content/themes/base/images/logo.png" alt="Beef Central">
+                     </a>
+      </div>
+            <div class="col-md-7">
+         <div id="top-ad" class="pull-right">
+              <!-- /30307760/BFC_News_Top_500x90_ATF -->
+<div id='div-gpt-ad-1676263474113-0' style='min-width: 468px; min-height: 60px;'>
+  <script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1676263474113-0'); });
+  </script>
+</div>         </div>
+      </div>
+         </div>
+</div>
+<div id="top-bar">
+   <div class="container">
+      <div class="top-bar-container">
+         <div class="top-bar-left">
+            <nav id="nav-main" class="nav-main" role="navigation">
+               <a href="https://www.beefcentral.com"><i class="fa fa-home"></i></a> <a href="#" class="toggle-menu"><i class="fa fa-bars"></i> MENU</a>
+            </nav>
+         </div>
+         <div class="top-bar-middle date">Saturday 8 November 2025</div>
+         <div class="top-bar-right search">
+            <span id="btn-decrease" style="font-size: 12px;">A</span> <span id="btn-orig" style="font-size: 16px;">A</span> <span id="btn-increase" style="font-size: 18px;">A</span>
+            <span id="search"><form action="/" method="get">Search <input type="text" name="s" id="search" value="" /><input type="submit" class="btn fa-input" value="&#XF002;"></form></span>
+         </div>
+      </div>
+   </div>
+</div>
+</header>
+<div id="navigation">
+   <div id="nav-switcher">
+      <div id="nav-close">
+         <a href="#" class="nav-close"><i class="fa fa-times"></i></a>
+      </div>
+      <div id="nav-search">
+          <form action="/" method="get">
+              <input type="text" name="s" value="" placeholder="Search" /><input type="submit" class="btn fa-input" value="&#XF002;"> 
+           </form>
+      </div>
+      <a href="#" class="section selected">Section</a> <a href="#" class="network">Network</a>
+   </div>
+   <div id="nav-switcher-area">
+      <div id="section">
+         <div class="menu-primary-container"><ul id="menu-primary" class="menu"><li id="menu-item-138" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children menu-item-138"><a href="https://www.beefcentral.com/news/">News</a>
+<ul class="sub-menu">
+	<li id="menu-item-340" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-340"><a href="https://www.beefcentral.com/news/the-week-in-beef-podcast/">The Week in Beef &#8211; Podcast</a></li>
+	<li id="menu-item-657" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-657"><a href="https://www.beefcentral.com/news/multimedia/">Multimedia</a></li>
+	<li id="menu-item-341" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-341"><a href="https://www.beefcentral.com/news/community-and-lifestyle/">Community &#038; Lifestyle</a>
+	<ul class="sub-menu">
+		<li id="menu-item-389" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-389"><a href="https://www.beefcentral.com/news/community-and-lifestyle/beef-recipes/">Beef Recipes</a></li>
+		<li id="menu-item-388" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-388"><a href="https://www.beefcentral.com/news/community-and-lifestyle/beef-nutrition/">Beef Nutrition</a></li>
+	</ul>
+</li>
+	<li id="menu-item-656" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-656"><a href="https://www.beefcentral.com/news/letters-to-the-editor/">Letters to the Editor</a></li>
+	<li id="menu-item-658" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-658"><a href="https://www.beefcentral.com/news/opinion/">Opinion</a></li>
+</ul>
+</li>
+<li id="menu-item-239986" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-239986"><a href="https://www.beefcentral.com/features/top-25/top-25-livestock-transporters-2025/">Top 25 Livestock Transporters 2025</a></li>
+<li id="menu-item-142" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-142"><a href="https://www.beefcentral.com/features/">Features</a>
+<ul class="sub-menu">
+	<li id="menu-item-215417" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-215417"><a href="https://www.beefcentral.com/features/top-25-lot-feeders-2023/">Top 25 Lot Feeders &#8211; 2023</a></li>
+	<li id="menu-item-84177" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-84177"><a href="https://www.beefcentral.com/features/top-25/">Top 25 Features</a>
+	<ul class="sub-menu">
+		<li id="menu-item-94583" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-94583"><a href="https://www.beefcentral.com/features/top-25/lot-feeders/">Top 25 Lot Feeders &#8211; 2015</a></li>
+		<li id="menu-item-407" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-407"><a href="https://www.beefcentral.com/features/top-25/livestock-transporters/">Top 25 Livestock Transporters</a></li>
+	</ul>
+</li>
+	<li id="menu-item-189313" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-189313"><a href="https://www.beefcentral.com/news/beef-2021/">Beef 2021</a>
+	<ul class="sub-menu">
+		<li id="menu-item-185141" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-185141"><a href="https://www.beefcentral.com/news/beef-2021-preview/">Beef 2021 Preview</a></li>
+	</ul>
+</li>
+	<li id="menu-item-221852" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-221852"><a href="https://www.beefcentral.com/beefex/">BeefEx</a>
+	<ul class="sub-menu">
+		<li id="menu-item-150296" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-150296"><a href="https://www.beefcentral.com/features/beefex-2018/">BeefEx 2018</a></li>
+		<li id="menu-item-123659" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-123659"><a href="https://www.beefcentral.com/features/beefex-2016/">BeefEx 2016</a></li>
+		<li id="menu-item-90239" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-90239"><a href="https://www.beefcentral.com/features/beefex-2014/">BeefEx 2014</a></li>
+	</ul>
+</li>
+	<li id="menu-item-221853" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-221853"><a href="https://www.beefcentral.com/lotfeeding/beefworx/">BeefWorx</a>
+	<ul class="sub-menu">
+		<li id="menu-item-107440" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-107440"><a href="https://www.beefcentral.com/features/beefworks-2015-report/">BeefWorks 2015 Report</a></li>
+	</ul>
+</li>
+	<li id="menu-item-232311" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-232311"><a href="https://www.beefcentral.com/beef-2024-report/">Beef 2024 Report</a></li>
+	<li id="menu-item-229404" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-229404"><a href="https://www.beefcentral.com/beef-2024-preview/">Beef 2024 Preview</a></li>
+	<li id="menu-item-145004" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-145004"><a href="https://www.beefcentral.com/beef-2018-review/">Beef 2018 Report</a></li>
+	<li id="menu-item-403" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-403"><a href="https://www.beefcentral.com/features/beef-2015/">Beef 2015 Preview</a></li>
+	<li id="menu-item-98980" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-98980"><a href="https://www.beefcentral.com/features/beef-2015-report/">Beef 2015 Report</a></li>
+	<li id="menu-item-661" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-661"><a href="https://www.beefcentral.com/features/beef-2012/">Beef 2012</a></li>
+	<li id="menu-item-84505" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-84505"><a href="https://www.beefcentral.com/features/webinars/">Webinars</a></li>
+</ul>
+</li>
+<li id="menu-item-187701" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-187701"><a href="https://www.beefcentral.com/weekly-grill/">The Weekly Grill &#8211; Podcast</a></li>
+<li id="menu-item-206395" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-206395"><a href="https://www.beefcentral.com/carbon/">AgCarbon Central</a></li>
+<li id="menu-item-67" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-67"><a href="https://www.beefcentral.com/markets/">Markets</a>
+<ul class="sub-menu">
+	<li id="menu-item-224594" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-224594"><a href="https://www.beefcentral.com/cattle-listings/">Cattle Listings and Orders</a></li>
+	<li id="menu-item-224595" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-224595"><a href="https://www.beefcentral.com/cattle-listings/application-form/">Cattle Listings and Orders &#8211; Booking Form</a></li>
+</ul>
+</li>
+<li id="menu-item-500" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-500"><a href="https://www.beefcentral.com/property/">AgProperty Central</a>
+<ul class="sub-menu">
+	<li id="menu-item-104478" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-104478"><a href="https://www.beefcentral.com/property/weekly-property-reports/">Weekly Property Reports</a></li>
+	<li id="menu-item-104583" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-104583"><a href="https://www.beefcentral.com/property-sales/results/">Recent Property Sales Results</a></li>
+	<li id="menu-item-104582" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-104582"><a href="https://www.beefcentral.com/property-sales/for-sale/">Upcoming Properties For Sale</a></li>
+</ul>
+</li>
+<li id="menu-item-206601" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-206601"><a href="https://www.beefcentral.com/sponsored/">Sponsored Content</a></li>
+<li id="menu-item-156228" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-156228"><a href="https://www.beefcentral.com/recruitment/">AgJobs Central</a>
+<ul class="sub-menu">
+	<li id="menu-item-659" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-659"><a href="https://www.beefcentral.com/news/recruitment-news/">Recruitment</a></li>
+</ul>
+</li>
+<li id="menu-item-119630" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-119630"><a href="https://www.beefcentral.com/genetics/">Genetics</a>
+<ul class="sub-menu">
+	<li id="menu-item-120163" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-120163"><a href="https://www.beefcentral.com/upcoming-bull-sales/">Upcoming Bull Sales</a></li>
+	<li id="menu-item-120162" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-120162"><a href="https://www.beefcentral.com/recently-completed-bull-sales/">Recently Completed Bull Sales</a></li>
+</ul>
+</li>
+<li id="menu-item-70" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-70"><a href="https://www.beefcentral.com/production/">Production</a>
+<ul class="sub-menu">
+	<li id="menu-item-125159" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-125159"><a href="https://www.beefcentral.com/news/technology/">Technology</a></li>
+	<li id="menu-item-443" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-443"><a href="https://www.beefcentral.com/production/research-and-development/">Research &amp; Development</a></li>
+	<li id="menu-item-441" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-441"><a href="https://www.beefcentral.com/production/nutrition-and-animal-health/">Nutrition / Animal Health</a></li>
+	<li id="menu-item-444" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-444"><a href="https://www.beefcentral.com/production/stock-handling-and-animal-welfare/">Stock Handling &amp; Animal Welfare</a></li>
+	<li id="menu-item-94771" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-94771"><a href="https://www.beefcentral.com/production/wild-dog-and-pest-control/">Wild Dog and Pest Control</a></li>
+	<li id="menu-item-440" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-440"><a href="https://www.beefcentral.com/production/grazing-land-management/">Grazing Land Management</a></li>
+	<li id="menu-item-442" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-442"><a href="https://www.beefcentral.com/production/pastures-and-cropping/">Pastures &amp; Cropping</a></li>
+</ul>
+</li>
+<li id="menu-item-106484" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-106484"><a href="https://www.beefcentral.com/weather/">Weather</a>
+<ul class="sub-menu">
+	<li id="menu-item-224367" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-224367"><a href="https://www.beefcentral.com/weather/national-feed-base/">National Feedbase Summary</a></li>
+</ul>
+</li>
+<li id="menu-item-66" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-66"><a href="https://www.beefcentral.com/lotfeeding/">Lotfeeding</a>
+<ul class="sub-menu">
+	<li id="menu-item-229512" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-229512"><a href="https://www.beefcentral.com/top-25-lotfeeders-list-2023/">Top 25 Lotfeeders List – 2023</a></li>
+	<li id="menu-item-125176" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-125176"><a href="https://www.beefcentral.com/news/technology/">Technology</a></li>
+	<li id="menu-item-150295" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-150295"><a href="https://www.beefcentral.com/features/beefex-2018/">BeefEx 2018</a></li>
+	<li id="menu-item-123559" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-123559"><a href="https://www.beefcentral.com/features/beefex-2016/">BeefEx 2016</a></li>
+	<li id="menu-item-107439" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-107439"><a href="https://www.beefcentral.com/features/beefworks-2015-report/">BeefWorks 2015 Report</a></li>
+	<li id="menu-item-84408" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-84408"><a href="https://www.beefcentral.com/lotfeeding/quarterly-surveys/">Quarterly Surveys</a></li>
+	<li id="menu-item-84404" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-84404"><a href="https://www.beefcentral.com/lotfeeding/animal-health/">Animal Health</a></li>
+	<li id="menu-item-84407" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-84407"><a href="https://www.beefcentral.com/lotfeeding/nutrition/">Nutrition</a></li>
+	<li id="menu-item-90243" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-90243"><a href="https://www.beefcentral.com/features/beefex-2014/">BeefEx</a></li>
+</ul>
+</li>
+<li id="menu-item-65" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-65"><a href="https://www.beefcentral.com/live-export/">Live Export</a>
+<ul class="sub-menu">
+	<li id="menu-item-84400" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-84400"><a href="https://www.beefcentral.com/live-export/indonesia/">Indonesia</a></li>
+	<li id="menu-item-84594" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-84594"><a href="https://www.beefcentral.com/live-export/se-asia-report/">SE Asia Report</a></li>
+</ul>
+</li>
+<li id="menu-item-69" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-69"><a href="https://www.beefcentral.com/processing/">Processing</a></li>
+<li id="menu-item-71" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-71"><a href="https://www.beefcentral.com/trade/">Trade</a>
+<ul class="sub-menu">
+	<li id="menu-item-744" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-744"><a href="https://www.beefcentral.com/trade/domestic/">Domestic</a></li>
+	<li id="menu-item-745" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-745"><a href="https://www.beefcentral.com/trade/export/">Export</a></li>
+	<li id="menu-item-747" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-747"><a href="https://www.beefcentral.com/trade/retail/">Retail</a></li>
+	<li id="menu-item-746" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-746"><a href="https://www.beefcentral.com/trade/food-service/">Food Service</a></li>
+</ul>
+</li>
+<li id="menu-item-146711" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-146711"><a href="https://www.beefcentral.com/ag-tech/">Ag Tech</a></li>
+<li id="menu-item-193758" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-193758"><a href="https://www.beefcentral.com/board-games/">Board Games</a>
+<ul class="sub-menu">
+	<li id="menu-item-193757" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-193757"><a href="https://www.beefcentral.com/board-games/the-great-aussie-cattle-quiz/">The Great Aussie Cattle Quiz</a></li>
+	<li id="menu-item-193759" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-193759"><a href="https://www.beefcentral.com/board-games/cattle-baron/">Cattle Baron</a></li>
+</ul>
+</li>
+<li id="menu-item-228909" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-228909"><a href="https://www.beefcentral.com/agcourse-central/">AgCourse Central</a></li>
+</ul></div>      </div>
+      <div id="network">
+         <div class="menu-our-websites-header-footer-container"><ul id="menu-our-websites-header-footer" class="menu"><li id="menu-item-121665" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-121665"><a href="https://www.graincentral.com">Grain Central</a></li>
+<li id="menu-item-86408" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-86408"><a href="https://www.sheepcentral.com">Sheep Central</a></li>
+<li id="menu-item-206387" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-206387"><a href="https://www.beefcentral.com/carbon/">AgCarbon Central</a></li>
+<li id="menu-item-105389" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-105389"><a href="https://www.beefcentral.com/property/">AgProperty Central</a></li>
+<li id="menu-item-114" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-114"><a href="/recruitment/">AgJobs Central</a></li>
+<li id="menu-item-165737" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-165737"><a href="https://www.agtechcentral.com">Ag Tech Central</a></li>
+<li id="menu-item-156583" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-156583"><a href="/about-us">About Us</a></li>
+</ul></div>      </div>
+   </div>
+</div>
+<div class="container">
+  <div class="wings">
+    <div class="adwing-left">
+      <div class="sticky_wing">
+         <!-- /30307760/BFC_News_Left_Wing_ATF -->
+<div id='div-gpt-ad-1545346126165-0'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1545346126165-0'); });
+</script>
+</div>      </div>
+    </div>
+    <div class="adwing-right">
+      <div class="sticky_wing">
+        <!-- /30307760/BFC_News_Right_Wing_ATF -->
+<div id='div-gpt-ad-1545346188300-0'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1545346188300-0'); });
+</script>
+</div>      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container category-news">
+    <div id="content-area">
+        <div class="row">
+            <div class="col-md-12">
+                <h1 class="archive-title">News</h1>
+            </div>
+                        <div class="col-md-12 middle-ad">
+                <!-- /30307760/BFC_News_Header_Leaderboard_728x90 -->
+<div id='div-gpt-ad-1468999572382-1' style='height:90px; width:728px;'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1468999572382-1'); });
+</script>
+</div>            </div>
+                        <div class="columns">
+                <div class="left-col">
+                                        <h1>Avian influenza never found in Australia, emphasises CA</h1>
+                    
+                                        <div class="author">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="posted">Beef Central 18/04/2024</div> 
+                            </div>
+                            <div class="col-md-6 social-buttons" style="padding: 3px;">
+                                <!-- Social Icons -->                
+                                <!-- Go to www.addthis.com/dashboard to customize your tools --> 
+                                  <script type="text/javascript" src="https://platform-api.sharethis.com/js/sharethis.js#property=6434bf733337a000130c3678&product=inline-share-buttons&source=platform" async="async"></script>
+                                  <div class="sharethis-inline-share-buttons"></div>
+                            </div>
+                        </div>
+                    </div>
+                      
+                                        
+                    <div class="article-content">
+                    <div class="elementor-element elementor-element-a296a01 e-flex e-con-boxed e-con e-parent" data-id="a296a01" data-element_type="container" data-settings="{&quot;jet_parallax_layout_list&quot;:[]}" data-core-v316-plus="true">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-9b5657c elementor-widget elementor-widget-text-editor" data-id="9b5657c" data-element_type="widget" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<p>THE grassfed cattle industry&#8217;s peak body has emphasised the fact that avian influenza, which is currently impacting US dairy cattle, has never been found in Australian wild birds, poultry or livestock.</p>
+<p><a href="https://www.beefcentral.com/wp-content/uploads/2022/04/Cattle-Australia-logo-cropped.png"><img fetchpriority="high" decoding="async" class="alignleft wp-image-201788" src="https://www.beefcentral.com/wp-content/uploads/2022/04/Cattle-Australia-logo-cropped.png" alt="" width="400" height="235" srcset="https://www.beefcentral.com/wp-content/uploads/2022/04/Cattle-Australia-logo-cropped.png 610w, https://www.beefcentral.com/wp-content/uploads/2022/04/Cattle-Australia-logo-cropped-400x235.png 400w" sizes="(max-width: 400px) 100vw, 400px" /></a>Cattle Australia put out a press release today to provide an update on the virus in the United States, which has drawn plenty of discussion in recent weeks. Beef Central has also been reporting on the spread of H5N1 (bird flu) and the impacts it has had on the US market (see <a href="https://www.beefcentral.com/news/bird-flu-jumps-species-in-latest-us-episode/#:~:text=REPORTS%20of%20humans%20contracting%20Avian,from%20one%20species%20to%20another.">here</a> and <a href="https://www.beefcentral.com/news/species-jumping-bird-flu-found-in-cattle-and-now-humans-spooks-us-cattle-futures-market/">here</a>) where we have also made the point that it has never been detected in Australia.</p>
+<p>The virus H5 Highly Pathogenic Avian Influenza (HPAI), commonly known as avian influenza or bird flu, has been detected in some dairy herds in the United States, in what is the first detection of the virus in cattle overseas.</p>
+<p>H5 HPAI viruses are known to be present in wild birds in the US and we understand infection may have first been introduced to the affected herds through the wild bird population. While cases among humans in direct contact with animals infected with the virus is possible, the existing risk to the public in those countries experiencing an outbreak remains low as the currently circulating strains do not easily transmit between humans.</p>
+<p>As Australia’s peak representative body for the grass-fed cattle industry, Cattle Australia is actively tracking this issue as it evolves and as more information from the US becomes available.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-86fee1e e-flex e-con-boxed e-con e-parent" data-id="86fee1e" data-element_type="container" data-settings="{&quot;jet_parallax_layout_list&quot;:[]}" data-core-v316-plus="true">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-f381ccc elementor-widget elementor-widget-heading" data-id="f381ccc" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h4 class="elementor-heading-title elementor-size-default">Current situation in the US</h4>
+</div>
+</div>
+<div class="elementor-element elementor-element-508c004 elementor-widget elementor-widget-text-editor" data-id="508c004" data-element_type="widget" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<p>H5 HPAI viruses are known to be present in wild birds in the US. It is understood that infection may have been introduced to one or more affected herds from wild birds, however spread to new areas by movements of dairy cattle cannot be ruled out, and this is currently under active investigation by US authorities. Within affected herds, milking equipment or farm workers may be contributing to transmission.</p>
+<p>According to information provided by the USDA’s Animal and Plant Health Inspection Service cattle infected with HPAI show mild signs of illness, such as decreased milk production, reduced appetite, lethargy, fever and/or dehydration. Little to no mortality has been reported and Cattle Australia understands that infected animals are recovering.</p>
+<p>The USDA is encouraging US producers and veterinarians to minimise dairy cattle movement and uphold good biosecurity. They are not anticipating the need to depopulate affected dairy herds. The USDA and the Food and Drug Administration is also reporting that there is currently no concern about the safety of milk supply.</p>
+<p>As of 1 April 2024, The United States Centers for Disease Control and Prevention released a statement about a human case, where the presenting patient had been exposed to dairy cattle in Texas that were presumed infected with H5 HPAI. This person had mild symptoms, including conjunctivitis, and is recovering.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-0e0957b e-flex e-con-boxed e-con e-parent" data-id="0e0957b" data-element_type="container" data-settings="{&quot;jet_parallax_layout_list&quot;:[]}" data-core-v316-plus="true">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-a41d4cd elementor-widget elementor-widget-heading" data-id="a41d4cd" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-widget-container">
+<h4 class="elementor-heading-title elementor-size-default">Background on H5 HPAI</h4>
+</div>
+</div>
+<div class="elementor-element elementor-element-7e2b17a elementor-widget elementor-widget-text-editor" data-id="7e2b17a" data-element_type="widget" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<p>Since first being detected in 1996, H5 HPAI viruses have spread to wild birds and poultry in all continents, except Australia. They can have significant animal health and welfare implications for poultry and wild birds, and some variants have caused sporadic infections in mammals.<br />
+A wide range of mammals across the world have been infected by HPAI, including marine mammals (e.g. seals and dolphins) and terrestrial mammals such as bears, pigs, goats, mink, cats and dogs. Typically, they become infected after exposure to infectious material from infected wild birds.</p>
+<p><em>Source: Cattle Australia</em></p>
+</div>
+</div>
+</div>
+</div>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<div class="elementor-element elementor-element-0e0957b e-flex e-con-boxed e-con e-parent" data-id="0e0957b" data-element_type="container" data-settings="{&quot;jet_parallax_layout_list&quot;:[]}" data-core-v316-plus="true">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-7e2b17a elementor-widget elementor-widget-text-editor" data-id="7e2b17a" data-element_type="widget" data-widget_type="text-editor.default">
+<div class="elementor-widget-container">
+<p>&nbsp;</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-9db69e6 e-flex e-con-boxed e-con e-parent" data-id="9db69e6" data-element_type="container" data-settings="{&quot;jet_parallax_layout_list&quot;:[]}" data-core-v316-plus="true">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-d7c0746 elementor-widget elementor-widget-heading" data-id="d7c0746" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-widget-container"></div>
+</div>
+</div>
+</div>
+                                        </div>
+                    <a name="comments"></a>
+                                    </div>
+                                <div class="right-col ads-sidebar-all">
+                    
+
+<div id="desktop_ad_1" class="desktop-ad">
+	<div id="dfp_medium_rectangle_ad_1" class="ad-container">
+		<!-- /30307760/BFC_News_RSB_300x250_P1_ATF -->
+<div id='div-gpt-ad-1545346041072-0'>
+<script>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1545346041072-0'); });
+</script>
+</div>	</div>
+</div>
+
+
+
+<div id="desktop_ad_grid" class="desktop-ad">
+    <!--
+	<div id="grid_pricing" class="ad-container">
+		<a href="/weekly-grid-prices"><img src="https://www.beefcentral.com/wp-content/themes/base/images/weeklygridprices.jpg" width="301" height="101"/></a>
+	</div>
+-->
+<!--
+    <div id="grid_pricing" class="ad-container">
+		<a href="/carbon"><img src="https://www.beefcentral.com/wp-content/themes/base/images/agcarbon.gif" width="301" height="101"/></a>
+		<a href="https://www.beefcentral.com/features/top-25-lot-feeders-2023/"><img src="https://www.beefcentral.com/wp-content/themes/base/images/lot.gif"></a>
+		<a href="https://www.beefcentral.com/beef-2024-report"><img src="https://www.beefcentral.com/wp-content/themes/base/images/beef2024ad.gif"></a>
+</div> -->
+    <!--
+    <div id="grid_pricing" class="ad-container">
+		<a href="/board-games/the-great-aussie-cattle-quiz"><img src="https://www.beefcentral.com/wp-content/themes/base/images/cattlequiz.gif" width="301" height="101"/></a>
+	</div>
+    <div id="grid_pricing" class="ad-container">
+		<a href="/weekly-grill/"><img src="https://www.beefcentral.com/wp-content/themes/base/images/weeklygrill.gif" width="301" height="101"/></a>
+	</div>-->
+	<!--
+    <div id="grid_pricing" class="ad-container">
+		<a href="/recruitment/"><img src="https://www.beefcentral.com/wp-content/themes/base/images/jobs.gif" width="301" height="101"/></a>
+	</div>
+-->
+</div>
+
+<div id="dfp_slider_ad">
+	<div class="ad-container">
+		<!-- /30307760/BC-News-House-300x100_Pos1 -->
+<div id='div-gpt-ad-1716867661983-0' style='min-width: 300px; min-height: 100px;'>
+  <script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1716867661983-0'); });
+  </script>
+</div>
+<!-- /30307760/BC-News-House-300x100_Pos2 -->
+<div id='div-gpt-ad-1716867693979-0' style='min-width: 300px; min-height: 100px;'>
+  <script>
+    googletag.cmd.push(function() { googletag.display('div-gpt-ad-1716867693979-0'); });
+  </script>
+</div>	</div>
+</div>
+
+
+	<div id="desktop_ad_2" class="desktop-ad">
+		<div id="dfp_medium_rectangle_ad_2" class="ad-container">
+			<!-- /30307760/BFC_News_RSB_300x250_P2_ATF -->
+<div id='div-gpt-ad-1468999572382-5' style='height:250px; width:300px;'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1468999572382-5'); });
+</script>
+</div>		</div>
+	</div>
+	<div id="desktop_ad_3" class="desktop-ad">
+		<div id="dfp_medium_rectangle_ad_3" class="ad-container">
+			<!-- /30307760/BFC_News_RSB_300x250_P3 -->
+<div id='div-gpt-ad-1468999572382-6' style='height:250px; width:300px;'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1468999572382-6'); });
+</script>
+</div>		</div>
+	</div>
+	<div id="desktop_ad_4" class="desktop-ad">
+		<div id="dfp_medium_rectangle_ad_4" class="ad-container">
+			<!-- /30307760/BFC_News_RSB_300x250_P4 -->
+<div id='div-gpt-ad-1468999572382-7' style='height:250px; width:300px;'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1468999572382-7'); });
+</script>
+</div>		</div>
+	</div>
+
+                    <div id="desktop_ad_5" class="desktop-ad">
+	<div id="dfp_medium_rectangle_ad_5" class="ad-container">
+		<!-- /30307760/BFC_News_RSB_300x250_P5 -->
+<div id='div-gpt-ad-1468999572382-8' style='height:250px; width:300px;'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1468999572382-8'); });
+</script>
+</div>	</div>
+</div>
+
+<div class="sticky">
+
+	<div id="desktop_ad_6" class="desktop-ad">
+		<div id="dfp_medium_rectangle_ad_6" class="ad-container">
+			<!-- /30307760/BFC_News_RSB_300x250_P6 -->
+<div id='div-gpt-ad-1468999572382-9'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1468999572382-9'); });
+</script>
+</div>		</div>
+	</div>
+
+	<div id="desktop_ad_7" class="desktop-ad">
+		<div id="dfp_medium_rectangle_ad_7" class="ad-container">
+			<!-- /30307760/BFC_News_RSB_300x250_P7 -->
+<div id='div-gpt-ad-1468999572382-10'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1468999572382-10'); });
+</script>
+</div>		</div>
+	</div>
+
+	<div id="desktop_ad_8" class="desktop-ad">
+		<div id="dfp_medium_rectangle_ad_8" class="ad-container">
+			<!-- /30307760/BFC_News_RSB_300x250_P8 -->
+<div id='div-gpt-ad-1468999572382-11'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1468999572382-11'); });
+</script>
+</div>		</div>
+	</div>
+
+	<div id="desktop_ad_9" class="desktop-ad">
+		<div id="dfp_medium_rectangle_ad_8" class="ad-container">
+					</div>
+	</div>
+	
+</div>
+
+<div id="email-headlines">
+	<div class="headline">Get <span>Beef Central's</span> news headlines emailed to you -</div>
+	<div class="free">FREE!</div>
+	<div class="signup">Sign Up Now</div>
+	<div class="newsletter">
+	<div><form class="js-cm-form" id="subForm" action="https://www.createsend.com/t/subscribeerror?description=" method="post" data-id="5B5E7037DA78A748374AD499497E309E5D9B9F3BB4309EBE07E36F6D16657CCBF9E1BC100A14FAF664F5AE6A8DD237DC0BA993A92A7B5F0ACD74FEC05EDE8368"><div><div><label>Name </label><input aria-label="Name" id="fieldName" maxlength="200" name="cm-name"></div><div><label>Email </label><input autocomplete="Email" aria-label="Email" class="js-cm-email-input qa-input-email" id="fieldEmail" maxlength="200" name="cm-muyurd-muyurd" required="" type="email"></div></div><button type="submit">Subscribe</button></form></div><script type="text/javascript" src="https://js.createsend1.com/javascript/copypastesubscribeformlogic.js"></script>
+	</div>
+</div>
+                </div>
+                            </div>
+        </div>
+    </div>
+        <div class="col-md-12 bottom-ad">
+        <!-- /30307760/BFC_News_Bottom_728x90 -->
+<div id='div-gpt-ad-1468999572382-0' style='height:90px; width:728px;'>
+<script type='text/javascript'>
+googletag.cmd.push(function() { googletag.display('div-gpt-ad-1468999572382-0'); });
+</script>
+</div>    </div>
+    </div>
+<footer>
+<div id="social-bar">
+    <div class="container">
+        <a href="https://twitter.com/beef_central" target="_blank"><img src="https://www.beefcentral.com/wp-content/themes/base/images/twitter.png" alt="Twitter"></a>
+        <a href="https://www.facebook.com/Beef-Central-214156295308442" target="_blank"><img src="https://www.beefcentral.com/wp-content/themes/base/images/fb.png" alt="Facebook"></a>
+        <a href="/contact-us" target="_blank"><img src="https://www.beefcentral.com/wp-content/themes/base/images/email.png" alt="Email"></a>
+        <span class="date">Saturday 8 November 2025</span>    
+    </div>
+</div>
+<div id="footer">
+    <div class="container">
+			<div class="scroll">
+				<a href="#">Scroll To Top <i class="fa fa-chevron-up"></i></a>
+			</div>
+				        <div class="col-md-2 col-sm-6 footer-links">
+	        	<h4>Our Network</h4>
+	            <div class="menu-our-websites-header-footer-container"><ul id="menu-our-websites-header-footer-1" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-121665"><a href="https://www.graincentral.com">Grain Central</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-86408"><a href="https://www.sheepcentral.com">Sheep Central</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-206387"><a href="https://www.beefcentral.com/carbon/">AgCarbon Central</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-105389"><a href="https://www.beefcentral.com/property/">AgProperty Central</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-114"><a href="/recruitment/">AgJobs Central</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-165737"><a href="https://www.agtechcentral.com">Ag Tech Central</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-156583"><a href="/about-us">About Us</a></li>
+</ul></div>	        </div>
+	        <div class="col-md-2 col-sm-6 footer-links">
+	       		<h4>Sections</h4>
+	            <div class="menu-sections-footer-container"><ul id="menu-sections-footer" class="menu"><li id="menu-item-139" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-139"><a href="https://www.beefcentral.com/news/">News</a></li>
+<li id="menu-item-141" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-141"><a href="https://www.beefcentral.com/features/">Features</a></li>
+<li id="menu-item-206396" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-206396"><a href="https://www.beefcentral.com/carbon/">Carbon</a></li>
+<li id="menu-item-109" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-109"><a href="https://www.beefcentral.com/markets/">Markets</a></li>
+<li id="menu-item-206602" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-206602"><a href="https://www.beefcentral.com/sponsored/">Sponsored Content</a></li>
+<li id="menu-item-111" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-111"><a href="https://www.beefcentral.com/production/">Production</a></li>
+<li id="menu-item-108" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-108"><a href="https://www.beefcentral.com/lotfeeding/">Lotfeeding</a></li>
+<li id="menu-item-107" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-107"><a href="https://www.beefcentral.com/live-export/">Live Export</a></li>
+<li id="menu-item-110" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-110"><a href="https://www.beefcentral.com/processing/">Processing</a></li>
+<li id="menu-item-112" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-112"><a href="https://www.beefcentral.com/trade/">Trade</a></li>
+<li id="menu-item-85391" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-85391"><a href="https://www.beefcentral.com/property/">Property</a></li>
+<li id="menu-item-201140" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-201140"><a href="https://www.beefcentral.com/genetics/">Genetics</a></li>
+</ul></div>	        </div>
+	        <div class="col-md-2 col-sm-6 footer-links">
+	        	<h4>Advertising</h4>
+	            <div class="menu-advertising-footer-container"><ul id="menu-advertising-footer" class="menu"><li id="menu-item-95" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95"><a href="https://www.beefcentral.com/advertise-with-us/">Advertise With Us</a></li>
+<li id="menu-item-96" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-96"><a href="https://www.beefcentral.com/media-kit/">Media Kit</a></li>
+</ul></div>	        </div>       
+	        <div class="col-md-2 col-sm-6 footer-links">
+	        	<h4>Connect</h4>
+	            <div class="menu-connect-footer-container"><ul id="menu-connect-footer" class="menu"><li id="menu-item-98" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-98"><a href="https://www.beefcentral.com/daily-newsletter/">Receive our free email newsletter</a></li>
+<li id="menu-item-206141" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-206141"><a href="https://twitter.com/beef_central">Twitter</a></li>
+<li id="menu-item-100" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-100"><a href="https://www.beefcentral.com/rss-feeds/">RSS Feeds</a></li>
+<li id="menu-item-99" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-99"><a href="https://www.beefcentral.com/feedback/">Feedback</a></li>
+</ul></div>	        </div>
+	        <div class="col-md-2 col-sm-6 footer-links">
+	        	<h4>Beef Central</h4>
+	            <div class="menu-beef-central-footer-container"><ul id="menu-beef-central-footer" class="menu"><li id="menu-item-102" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-102"><a href="https://www.beefcentral.com/about-us/">About Us</a></li>
+<li id="menu-item-106" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-106"><a href="https://www.beefcentral.com/contact-us/">Contact Us</a></li>
+<li id="menu-item-88317" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-88317"><a href="https://www.beefcentral.com/comment-policy/">Comment Policy</a></li>
+<li id="menu-item-104" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-104"><a href="https://www.beefcentral.com/site-map/">Site Map</a></li>
+<li id="menu-item-103" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-103"><a href="https://www.beefcentral.com/privacy-policy/">Privacy Policy</a></li>
+<li id="menu-item-105" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-105"><a href="https://www.beefcentral.com/terms-of-use/">Terms of Use</a></li>
+</ul></div>	        </div>
+	        <div class="col-md-2 col-sm-6 footer-logo">
+	            	                <img src="https://www.beefcentral.com/wp-content/themes/base/images/footer-logo.png" Alt="Beef Central">
+	            	        </div>
+    	    </div>
+</div>
+<div id="copyright">
+    <div class="container">
+		&copy; 2025 Nascon Media Pty Ltd. 
+		<div class="websiteby">Website by <a href="http://www.generator.com.au" target="_blank">Generator</a></div>
+    </div>
+</div>
+</footer>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/base\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.2" id="swv-js"></script>
+<script type="text/javascript" id="contact-form-7-js-before">
+/* <![CDATA[ */
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/www.beefcentral.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.2" id="contact-form-7-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/comment-reply.min.js?ver=6.8.3" id="comment-reply-js" async="async" data-wp-strategy="async"></script>
+<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?render=6Ld_f5YUAAAAAKqUBcLOyQuMwB_96-_-Pwu-39ga&amp;ver=3.0" id="google-recaptcha-js"></script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0" id="wp-polyfill-js"></script>
+<script type="text/javascript" id="wpcf7-recaptcha-js-before">
+/* <![CDATA[ */
+var wpcf7_recaptcha = {
+    "sitekey": "6Ld_f5YUAAAAAKqUBcLOyQuMwB_96-_-Pwu-39ga",
+    "actions": {
+        "homepage": "homepage",
+        "contactform": "contactform"
+    }
+};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.beefcentral.com/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=6.1.2" id="wpcf7-recaptcha-js"></script>
+<script>
+acf.data = {"select2L10n":{"matches_1":"One result is available, press enter to select it.","matches_n":"%d results are available, use up and down arrow keys to navigate.","matches_0":"No matches found","input_too_short_1":"Please enter 1 or more characters","input_too_short_n":"Please enter %d or more characters","input_too_long_1":"Please delete 1 character","input_too_long_n":"Please delete %d characters","selection_too_long_1":"You can only select 1 item","selection_too_long_n":"You can only select %d items","load_more":"Loading more results&hellip;","searching":"Searching&hellip;","load_fail":"Loading failed"},"google_map_api":"https:\/\/maps.googleapis.com\/maps\/api\/js?libraries=places&ver=3&callback=Function.prototype&language=en_US","datePickerL10n":{"closeText":"Done","currentText":"Today","nextText":"Next","prevText":"Prev","weekHeader":"Wk","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesMin":["S","M","T","W","T","F","S"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]},"dateTimePickerL10n":{"timeOnlyTitle":"Choose Time","timeText":"Time","hourText":"Hour","minuteText":"Minute","secondText":"Second","millisecText":"Millisecond","microsecText":"Microsecond","timezoneText":"Time Zone","currentText":"Now","closeText":"Done","selectText":"Select","amNames":["AM","A"],"pmNames":["PM","P"]},"colorPickerL10n":{"hex_string":"Hex String","rgba_string":"RGBA String"},"iconPickerA11yStrings":{"noResultsForSearchTerm":"No results found for that search term","newResultsFoundForSearchTerm":"The available icons matching your search query have been updated in the icon picker below."},"iconPickeri10n":{"dashicons-admin-appearance":"Appearance Icon","dashicons-admin-collapse":"Collapse Icon","dashicons-admin-comments":"Comments Icon","dashicons-admin-customizer":"Customizer Icon","dashicons-admin-generic":"Generic Icon","dashicons-admin-home":"Home Icon","dashicons-admin-links":"Links Icon","dashicons-admin-media":"Media Icon","dashicons-admin-multisite":"Multisite Icon","dashicons-admin-network":"Network Icon","dashicons-admin-page":"Page Icon","dashicons-admin-plugins":"Plugins Icon","dashicons-admin-post":"Post Icon","dashicons-admin-settings":"Settings Icon","dashicons-admin-site":"Site Icon","dashicons-admin-site-alt":"Site (alt) Icon","dashicons-admin-site-alt2":"Site (alt2) Icon","dashicons-admin-site-alt3":"Site (alt3) Icon","dashicons-admin-tools":"Tools Icon","dashicons-admin-users":"Users Icon","dashicons-airplane":"Airplane Icon","dashicons-album":"Album Icon","dashicons-align-center":"Align Center Icon","dashicons-align-full-width":"Align Full Width Icon","dashicons-align-left":"Align Left Icon","dashicons-align-none":"Align None Icon","dashicons-align-pull-left":"Align Pull Left Icon","dashicons-align-pull-right":"Align Pull Right Icon","dashicons-align-right":"Align Right Icon","dashicons-align-wide":"Align Wide Icon","dashicons-amazon":"Amazon Icon","dashicons-analytics":"Analytics Icon","dashicons-archive":"Archive Icon","dashicons-arrow-down":"Arrow Down Icon","dashicons-arrow-down-alt":"Arrow Down (alt) Icon","dashicons-arrow-down-alt2":"Arrow Down (alt2) Icon","dashicons-arrow-left":"Arrow Left Icon","dashicons-arrow-left-alt":"Arrow Left (alt) Icon","dashicons-arrow-left-alt2":"Arrow Left (alt2) Icon","dashicons-arrow-right":"Arrow Right Icon","dashicons-arrow-right-alt":"Arrow Right (alt) Icon","dashicons-arrow-right-alt2":"Arrow Right (alt2) Icon","dashicons-arrow-up":"Arrow Up Icon","dashicons-arrow-up-alt":"Arrow Up (alt) Icon","dashicons-arrow-up-alt2":"Arrow Up (alt2) Icon","dashicons-art":"Art Icon","dashicons-awards":"Awards Icon","dashicons-backup":"Backup Icon","dashicons-bank":"Bank Icon","dashicons-beer":"Beer Icon","dashicons-bell":"Bell Icon","dashicons-block-default":"Block Default Icon","dashicons-book":"Book Icon","dashicons-book-alt":"Book (alt) Icon","dashicons-buddicons-activity":"Activity Icon","dashicons-buddicons-bbpress-logo":"bbPress Icon","dashicons-buddicons-buddypress-logo":"BuddyPress Icon","dashicons-buddicons-community":"Community Icon","dashicons-buddicons-forums":"Forums Icon","dashicons-buddicons-friends":"Friends Icon","dashicons-buddicons-groups":"Groups Icon","dashicons-buddicons-pm":"PM Icon","dashicons-buddicons-replies":"Replies Icon","dashicons-buddicons-topics":"Topics Icon","dashicons-buddicons-tracking":"Tracking Icon","dashicons-building":"Building Icon","dashicons-businessman":"Businessman Icon","dashicons-businessperson":"Businessperson Icon","dashicons-businesswoman":"Businesswoman Icon","dashicons-button":"Button Icon","dashicons-calculator":"Calculator Icon","dashicons-calendar":"Calendar Icon","dashicons-calendar-alt":"Calendar (alt) Icon","dashicons-camera":"Camera Icon","dashicons-camera-alt":"Camera (alt) Icon","dashicons-car":"Car Icon","dashicons-carrot":"Carrot Icon","dashicons-cart":"Cart Icon","dashicons-category":"Category Icon","dashicons-chart-area":"Chart Area Icon","dashicons-chart-bar":"Chart Bar Icon","dashicons-chart-line":"Chart Line Icon","dashicons-chart-pie":"Chart Pie Icon","dashicons-clipboard":"Clipboard Icon","dashicons-clock":"Clock Icon","dashicons-cloud":"Cloud Icon","dashicons-cloud-saved":"Cloud Saved Icon","dashicons-cloud-upload":"Cloud Upload Icon","dashicons-code-standards":"Code Standards Icon","dashicons-coffee":"Coffee Icon","dashicons-color-picker":"Color Picker Icon","dashicons-columns":"Columns Icon","dashicons-controls-back":"Back Icon","dashicons-controls-forward":"Forward Icon","dashicons-controls-pause":"Pause Icon","dashicons-controls-play":"Play Icon","dashicons-controls-repeat":"Repeat Icon","dashicons-controls-skipback":"Skip Back Icon","dashicons-controls-skipforward":"Skip Forward Icon","dashicons-controls-volumeoff":"Volume Off Icon","dashicons-controls-volumeon":"Volume On Icon","dashicons-cover-image":"Cover Image Icon","dashicons-dashboard":"Dashboard Icon","dashicons-database":"Database Icon","dashicons-database-add":"Database Add Icon","dashicons-database-export":"Database Export Icon","dashicons-database-import":"Database Import Icon","dashicons-database-remove":"Database Remove Icon","dashicons-database-view":"Database View Icon","dashicons-desktop":"Desktop Icon","dashicons-dismiss":"Dismiss Icon","dashicons-download":"Download Icon","dashicons-drumstick":"Drumstick Icon","dashicons-edit":"Edit Icon","dashicons-edit-large":"Edit Large Icon","dashicons-edit-page":"Edit Page Icon","dashicons-editor-aligncenter":"Align Center Icon","dashicons-editor-alignleft":"Align Left Icon","dashicons-editor-alignright":"Align Right Icon","dashicons-editor-bold":"Bold Icon","dashicons-editor-break":"Break Icon","dashicons-editor-code":"Code Icon","dashicons-editor-contract":"Contract Icon","dashicons-editor-customchar":"Custom Character Icon","dashicons-editor-expand":"Expand Icon","dashicons-editor-help":"Help Icon","dashicons-editor-indent":"Indent Icon","dashicons-editor-insertmore":"Insert More Icon","dashicons-editor-italic":"Italic Icon","dashicons-editor-justify":"Justify Icon","dashicons-editor-kitchensink":"Kitchen Sink Icon","dashicons-editor-ltr":"LTR Icon","dashicons-editor-ol":"Ordered List Icon","dashicons-editor-ol-rtl":"Ordered List RTL Icon","dashicons-editor-outdent":"Outdent Icon","dashicons-editor-paragraph":"Paragraph Icon","dashicons-editor-paste-text":"Paste Text Icon","dashicons-editor-paste-word":"Paste Word Icon","dashicons-editor-quote":"Quote Icon","dashicons-editor-removeformatting":"Remove Formatting Icon","dashicons-editor-rtl":"RTL Icon","dashicons-editor-spellcheck":"Spellcheck Icon","dashicons-editor-strikethrough":"Strikethrough Icon","dashicons-editor-table":"Table Icon","dashicons-editor-textcolor":"Text Color Icon","dashicons-editor-ul":"Unordered List Icon","dashicons-editor-underline":"Underline Icon","dashicons-editor-unlink":"Unlink Icon","dashicons-editor-video":"Video Icon","dashicons-ellipsis":"Ellipsis Icon","dashicons-email":"Email Icon","dashicons-email-alt":"Email (alt) Icon","dashicons-email-alt2":"Email (alt2) Icon","dashicons-embed-audio":"Embed Audio Icon","dashicons-embed-generic":"Embed Generic Icon","dashicons-embed-photo":"Embed Photo Icon","dashicons-embed-post":"Embed Post Icon","dashicons-embed-video":"Embed Video Icon","dashicons-excerpt-view":"Excerpt View Icon","dashicons-exit":"Exit Icon","dashicons-external":"External Icon","dashicons-facebook":"Facebook Icon","dashicons-facebook-alt":"Facebook (alt) Icon","dashicons-feedback":"Feedback Icon","dashicons-filter":"Filter Icon","dashicons-flag":"Flag Icon","dashicons-food":"Food Icon","dashicons-format-aside":"Aside Icon","dashicons-format-audio":"Audio Icon","dashicons-format-chat":"Chat Icon","dashicons-format-gallery":"Gallery Icon","dashicons-format-image":"Image Icon","dashicons-format-quote":"Quote Icon","dashicons-format-status":"Status Icon","dashicons-format-video":"Video Icon","dashicons-forms":"Forms Icon","dashicons-fullscreen-alt":"Fullscreen (alt) Icon","dashicons-fullscreen-exit-alt":"Fullscreen Exit (alt) Icon","dashicons-games":"Games Icon","dashicons-google":"Google Icon","dashicons-grid-view":"Grid View Icon","dashicons-groups":"Groups Icon","dashicons-hammer":"Hammer Icon","dashicons-heading":"Heading Icon","dashicons-heart":"Heart Icon","dashicons-hidden":"Hidden Icon","dashicons-hourglass":"Hourglass Icon","dashicons-html":"HTML Icon","dashicons-id":"ID Icon","dashicons-id-alt":"ID (alt) Icon","dashicons-image-crop":"Crop Icon","dashicons-image-filter":"Filter Icon","dashicons-image-flip-horizontal":"Flip Horizontal Icon","dashicons-image-flip-vertical":"Flip Vertical Icon","dashicons-image-rotate":"Rotate Icon","dashicons-image-rotate-left":"Rotate Left Icon","dashicons-image-rotate-right":"Rotate Right Icon","dashicons-images-alt":"Images (alt) Icon","dashicons-images-alt2":"Images (alt2) Icon","dashicons-index-card":"Index Card Icon","dashicons-info":"Info Icon","dashicons-info-outline":"Info Outline Icon","dashicons-insert":"Insert Icon","dashicons-insert-after":"Insert After Icon","dashicons-insert-before":"Insert Before Icon","dashicons-instagram":"Instagram Icon","dashicons-laptop":"Laptop Icon","dashicons-layout":"Layout Icon","dashicons-leftright":"Left Right Icon","dashicons-lightbulb":"Lightbulb Icon","dashicons-linkedin":"LinkedIn Icon","dashicons-list-view":"List View Icon","dashicons-location":"Location Icon","dashicons-location-alt":"Location (alt) Icon","dashicons-lock":"Lock Icon","dashicons-marker":"Marker Icon","dashicons-media-archive":"Archive Icon","dashicons-media-audio":"Audio Icon","dashicons-media-code":"Code Icon","dashicons-media-default":"Default Icon","dashicons-media-document":"Document Icon","dashicons-media-interactive":"Interactive Icon","dashicons-media-spreadsheet":"Spreadsheet Icon","dashicons-media-text":"Text Icon","dashicons-media-video":"Video Icon","dashicons-megaphone":"Megaphone Icon","dashicons-menu":"Menu Icon","dashicons-menu-alt":"Menu (alt) Icon","dashicons-menu-alt2":"Menu (alt2) Icon","dashicons-menu-alt3":"Menu (alt3) Icon","dashicons-microphone":"Microphone Icon","dashicons-migrate":"Migrate Icon","dashicons-minus":"Minus Icon","dashicons-money":"Money Icon","dashicons-money-alt":"Money (alt) Icon","dashicons-move":"Move Icon","dashicons-nametag":"Nametag Icon","dashicons-networking":"Networking Icon","dashicons-no":"No Icon","dashicons-no-alt":"No (alt) Icon","dashicons-open-folder":"Open Folder Icon","dashicons-palmtree":"Palm Tree Icon","dashicons-paperclip":"Paperclip Icon","dashicons-pdf":"PDF Icon","dashicons-performance":"Performance Icon","dashicons-pets":"Pets Icon","dashicons-phone":"Phone Icon","dashicons-pinterest":"Pinterest Icon","dashicons-playlist-audio":"Playlist Audio Icon","dashicons-playlist-video":"Playlist Video Icon","dashicons-plugins-checked":"Plugins Checked Icon","dashicons-plus":"Plus Icon","dashicons-plus-alt":"Plus (alt) Icon","dashicons-plus-alt2":"Plus (alt2) Icon","dashicons-podio":"Podio Icon","dashicons-portfolio":"Portfolio Icon","dashicons-post-status":"Post Status Icon","dashicons-pressthis":"Pressthis Icon","dashicons-printer":"Printer Icon","dashicons-privacy":"Privacy Icon","dashicons-products":"Products Icon","dashicons-randomize":"Randomize Icon","dashicons-reddit":"Reddit Icon","dashicons-redo":"Redo Icon","dashicons-remove":"Remove Icon","dashicons-rest-api":"REST API Icon","dashicons-rss":"RSS Icon","dashicons-saved":"Saved Icon","dashicons-schedule":"Schedule Icon","dashicons-screenoptions":"Screen Options Icon","dashicons-search":"Search Icon","dashicons-share":"Share Icon","dashicons-share-alt":"Share (alt) Icon","dashicons-share-alt2":"Share (alt2) Icon","dashicons-shield":"Shield Icon","dashicons-shield-alt":"Shield (alt) Icon","dashicons-shortcode":"Shortcode Icon","dashicons-slides":"Slides Icon","dashicons-smartphone":"Smartphone Icon","dashicons-smiley":"Smiley Icon","dashicons-sort":"Sort Icon","dashicons-sos":"Sos Icon","dashicons-spotify":"Spotify Icon","dashicons-star-empty":"Star Empty Icon","dashicons-star-filled":"Star Filled Icon","dashicons-star-half":"Star Half Icon","dashicons-sticky":"Sticky Icon","dashicons-store":"Store Icon","dashicons-superhero":"Superhero Icon","dashicons-superhero-alt":"Superhero (alt) Icon","dashicons-table-col-after":"Table Col After Icon","dashicons-table-col-before":"Table Col Before Icon","dashicons-table-col-delete":"Table Col Delete Icon","dashicons-table-row-after":"Table Row After Icon","dashicons-table-row-before":"Table Row Before Icon","dashicons-table-row-delete":"Table Row Delete Icon","dashicons-tablet":"Tablet Icon","dashicons-tag":"Tag Icon","dashicons-tagcloud":"Tagcloud Icon","dashicons-testimonial":"Testimonial Icon","dashicons-text":"Text Icon","dashicons-text-page":"Text Page Icon","dashicons-thumbs-down":"Thumbs Down Icon","dashicons-thumbs-up":"Thumbs Up Icon","dashicons-tickets":"Tickets Icon","dashicons-tickets-alt":"Tickets (alt) Icon","dashicons-tide":"Tide Icon","dashicons-translation":"Translation Icon","dashicons-trash":"Trash Icon","dashicons-twitch":"Twitch Icon","dashicons-twitter":"Twitter Icon","dashicons-twitter-alt":"Twitter (alt) Icon","dashicons-undo":"Undo Icon","dashicons-universal-access":"Universal Access Icon","dashicons-universal-access-alt":"Universal Access (alt) Icon","dashicons-unlock":"Unlock Icon","dashicons-update":"Update Icon","dashicons-update-alt":"Update (alt) Icon","dashicons-upload":"Upload Icon","dashicons-vault":"Vault Icon","dashicons-video-alt":"Video (alt) Icon","dashicons-video-alt2":"Video (alt2) Icon","dashicons-video-alt3":"Video (alt3) Icon","dashicons-visibility":"Visibility Icon","dashicons-warning":"Warning Icon","dashicons-welcome-add-page":"Add Page Icon","dashicons-welcome-comments":"Comments Icon","dashicons-welcome-learn-more":"Learn More Icon","dashicons-welcome-view-site":"View Site Icon","dashicons-welcome-widgets-menus":"Widgets Menus Icon","dashicons-welcome-write-blog":"Write Blog Icon","dashicons-whatsapp":"WhatsApp Icon","dashicons-wordpress":"WordPress Icon","dashicons-wordpress-alt":"WordPress (alt) Icon","dashicons-xing":"Xing Icon","dashicons-yes":"Yes Icon","dashicons-yes-alt":"Yes (alt) Icon","dashicons-youtube":"YouTube Icon"},"mimeTypeIcon":"https:\/\/www.beefcentral.com\/wp-includes\/images\/media\/default.png","mimeTypes":{"jpg|jpeg|jpe":"image\/jpeg","gif":"image\/gif","png":"image\/png","bmp":"image\/bmp","tiff|tif":"image\/tiff","webp":"image\/webp","avif":"image\/avif","ico":"image\/x-icon","heic":"image\/heic","heif":"image\/heif","heics":"image\/heic-sequence","heifs":"image\/heif-sequence","asf|asx":"video\/x-ms-asf","wmv":"video\/x-ms-wmv","wmx":"video\/x-ms-wmx","wm":"video\/x-ms-wm","avi":"video\/avi","divx":"video\/divx","flv":"video\/x-flv","mov|qt":"video\/quicktime","mpeg|mpg|mpe":"video\/mpeg","mp4|m4v":"video\/mp4","ogv":"video\/ogg","webm":"video\/webm","mkv":"video\/x-matroska","3gp|3gpp":"video\/3gpp","3g2|3gp2":"video\/3gpp2","txt|asc|c|cc|h|srt":"text\/plain","csv":"text\/csv","tsv":"text\/tab-separated-values","ics":"text\/calendar","rtx":"text\/richtext","css":"text\/css","vtt":"text\/vtt","dfxp":"application\/ttaf+xml","mp3|m4a|m4b":"audio\/mpeg","aac":"audio\/aac","ra|ram":"audio\/x-realaudio","wav|x-wav":"audio\/wav","ogg|oga":"audio\/ogg","flac":"audio\/flac","mid|midi":"audio\/midi","wma":"audio\/x-ms-wma","wax":"audio\/x-ms-wax","mka":"audio\/x-matroska","rtf":"application\/rtf","pdf":"application\/pdf","class":"application\/java","tar":"application\/x-tar","zip":"application\/zip","gz|gzip":"application\/x-gzip","rar":"application\/rar","7z":"application\/x-7z-compressed","psd":"application\/octet-stream","xcf":"application\/octet-stream","doc":"application\/msword","pot|pps|ppt":"application\/vnd.ms-powerpoint","wri":"application\/vnd.ms-write","xla|xls|xlt|xlw":"application\/vnd.ms-excel","mdb":"application\/vnd.ms-access","mpp":"application\/vnd.ms-project","docx":"application\/vnd.openxmlformats-officedocument.wordprocessingml.document","docm":"application\/vnd.ms-word.document.macroEnabled.12","dotx":"application\/vnd.openxmlformats-officedocument.wordprocessingml.template","dotm":"application\/vnd.ms-word.template.macroEnabled.12","xlsx":"application\/vnd.openxmlformats-officedocument.spreadsheetml.sheet","xlsm":"application\/vnd.ms-excel.sheet.macroEnabled.12","xlsb":"application\/vnd.ms-excel.sheet.binary.macroEnabled.12","xltx":"application\/vnd.openxmlformats-officedocument.spreadsheetml.template","xltm":"application\/vnd.ms-excel.template.macroEnabled.12","xlam":"application\/vnd.ms-excel.addin.macroEnabled.12","pptx":"application\/vnd.openxmlformats-officedocument.presentationml.presentation","pptm":"application\/vnd.ms-powerpoint.presentation.macroEnabled.12","ppsx":"application\/vnd.openxmlformats-officedocument.presentationml.slideshow","ppsm":"application\/vnd.ms-powerpoint.slideshow.macroEnabled.12","potx":"application\/vnd.openxmlformats-officedocument.presentationml.template","potm":"application\/vnd.ms-powerpoint.template.macroEnabled.12","ppam":"application\/vnd.ms-powerpoint.addin.macroEnabled.12","sldx":"application\/vnd.openxmlformats-officedocument.presentationml.slide","sldm":"application\/vnd.ms-powerpoint.slide.macroEnabled.12","onetoc|onetoc2|onetmp|onepkg":"application\/onenote","oxps":"application\/oxps","xps":"application\/vnd.ms-xpsdocument","odt":"application\/vnd.oasis.opendocument.text","odp":"application\/vnd.oasis.opendocument.presentation","ods":"application\/vnd.oasis.opendocument.spreadsheet","odg":"application\/vnd.oasis.opendocument.graphics","odc":"application\/vnd.oasis.opendocument.chart","odb":"application\/vnd.oasis.opendocument.database","odf":"application\/vnd.oasis.opendocument.formula","wp|wpd":"application\/wordperfect","key":"application\/vnd.apple.keynote","numbers":"application\/vnd.apple.numbers","pages":"application\/vnd.apple.pages"},"admin_url":"https:\/\/www.beefcentral.com\/wp-admin\/","ajaxurl":"https:\/\/www.beefcentral.com\/wp-admin\/admin-ajax.php","nonce":"0a737eaa41","acf_version":"6.6.1","wp_version":"6.8.3","browser":"","locale":"en_US","rtl":false,"screen":null,"post_id":null,"validation":null,"editor":"classic","is_pro":true,"debug":false,"StrictMode":false};
+</script>
+<script>
+acf.doAction( 'prepare' );
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99b4048cd95e5bce',t:'MTc2MjU5Mzg3MA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar" prefix="og: https://ogp.me/ns#" class="no-js">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<script>(function(html){html.classList.remove('no-js')})(document.documentElement);</script>
+	<style>
+	body {
+		--site-color: #8531a2;
+		--site-color-rgb: 133,49,162;
+
+		--site-color-lighter-1: #9e5bb5;
+		--site-color-lighter-2: #aa6fbe;
+		--site-color-lighter-3: #b684c8;
+		--site-color-lighter-m: #f3ebf6;
+		
+		--site-color-darker-1: #6b2882;
+		--site-color-darker-2: #5e2372;
+		--site-color-darker-3: #501e62;
+		--site-color-darker-m: #0e0511;
+
+		--dark-bg-color: #00073f;
+		--dark-bg-color-rgb: 0,7,63;
+
+		--body-bg-color: #edeef3;
+					--body-bg-color: #edeef3;
+		--body-bg-color-rgb: 237,238,243;
+				}
+	</style>
+		<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+<!-- تحسين مُحركات البحث بواسطة رانك ماث برو (Rank Math PRO)-  https://s.rankmath.com/home -->
+<title>sports-leb - نهتم بالشأن الرياضي في الوطن العربي ومتابعة الأخبار الرياضية لحظة بلحظة</title>
+<meta name="description" content="نهتم بالشأن الرياضي في الوطن العربي ومتابعة الأخبار الرياضية لحظة بلحظة"/>
+<meta name="robots" content="follow, index"/>
+<link rel="canonical" href="https://ar.sports-leb.com/" />
+<link rel="next" href="https://ar.sports-leb.com/page/2/" />
+<meta property="og:locale" content="ar_AR" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="sports-leb - نهتم بالشأن الرياضي في الوطن العربي ومتابعة الأخبار الرياضية لحظة بلحظة" />
+<meta property="og:description" content="نهتم بالشأن الرياضي في الوطن العربي ومتابعة الأخبار الرياضية لحظة بلحظة" />
+<meta property="og:url" content="https://ar.sports-leb.com/" />
+<meta property="og:site_name" content="sports-leb" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="sports-leb - نهتم بالشأن الرياضي في الوطن العربي ومتابعة الأخبار الرياضية لحظة بلحظة" />
+<meta name="twitter:description" content="نهتم بالشأن الرياضي في الوطن العربي ومتابعة الأخبار الرياضية لحظة بلحظة" />
+<script type="application/ld+json" class="rank-math-schema-pro">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://ar.sports-leb.com/#person","name":"sports-leb"},{"@type":"WebSite","@id":"https://ar.sports-leb.com/#website","url":"https://ar.sports-leb.com","name":"sports-leb","publisher":{"@id":"https://ar.sports-leb.com/#person"},"inLanguage":"ar","potentialAction":{"@type":"SearchAction","target":"https://ar.sports-leb.com/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"CollectionPage","@id":"https://ar.sports-leb.com/#webpage","url":"https://ar.sports-leb.com/","name":"sports-leb - \u0646\u0647\u062a\u0645 \u0628\u0627\u0644\u0634\u0623\u0646 \u0627\u0644\u0631\u064a\u0627\u0636\u064a \u0641\u064a \u0627\u0644\u0648\u0637\u0646 \u0627\u0644\u0639\u0631\u0628\u064a \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0627\u0644\u0631\u064a\u0627\u0636\u064a\u0629 \u0644\u062d\u0638\u0629 \u0628\u0644\u062d\u0638\u0629","about":{"@id":"https://ar.sports-leb.com/#person"},"isPartOf":{"@id":"https://ar.sports-leb.com/#website"},"inLanguage":"ar"}]}</script>
+<!-- /إضافة تحسين محركات البحث لووردبريس Rank Math -->
+
+<link rel="alternate" type="application/rss+xml" title="sports-leb &laquo; الخلاصة" href="https://ar.sports-leb.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="sports-leb &laquo; خلاصة التعليقات" href="https://ar.sports-leb.com/comments/feed/" />
+
+<style id='classic-theme-styles-inline-css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='un-bs-icons-css' href='https://ar.sports-leb.com/wp-content/themes/ultranews/assets/css/bootstrap-icons.min.css' media='all' />
+<link rel='stylesheet' id='un-bs-css' href='https://ar.sports-leb.com/wp-content/themes/ultranews/assets/css/bootstrap.rtl.min.css' media='all' />
+<link rel='stylesheet' id='un-css' href='https://ar.sports-leb.com/wp-content/themes/ultranews/style.css?ver=50' media='all' />
+<link rel="https://api.w.org/" href="https://ar.sports-leb.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://ar.sports-leb.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.3" />
+<!-- LaraPush Push Notification Integration by Plugin -->
+<script src="https://cdn.larapush.com/scripts/popup-4.0.0.min.js"></script>
+<script>
+    var additionalJsCode = "function LoadLaraPush(){ if (typeof LaraPush === \"function\") {new LaraPush(JSON.parse(atob('eyJmaXJlYmFzZUNvbmZpZyI6eyJwcm9qZWN0SWQiOiJzcG9ydHMtZDg2NjMiLCJtZXNzYWdpbmdTZW5kZXJJZCI6IjY4MDE2MjMzNDY3NiIsImFwcElkIjoiMTo2ODAxNjIzMzQ2NzY6d2ViOjhjN2RkMzI1NmQwYWY0ZmFlNWE4NDEiLCJhcGlLZXkiOiJBSXphU3lBT0lTcUptNGFHV01Xb25NMUVBN3pRSW9xUXB2QWNVMWcifSwiZG9tYWluIjoiYXIuc3BvcnRzLWxlYi5jb20iLCJzaXRlX3VybCI6Imh0dHBzOlwvXC9hci5zcG9ydHMtbGViLmNvbVwvIiwiYXBpX3VybCI6Imh0dHBzOlwvXC9wdXNoLm1pc3ItcG9zdC5jb21cL2FwaVwvdG9rZW4iLCJzZXJ2aWNlV29ya2VyIjoiaHR0cHM6XC9cL2FyLnNwb3J0cy1sZWIuY29tXC9maXJlYmFzZS1tZXNzYWdpbmctc3cuanMiLCJ2YXBpZF9wdWJsaWNfa2V5IjoiQkRuQVM4WWJkZVpJWGpXcmJaaU16QXNkVzA2TWFvdDd3N00tcWZRX3MwT3RGOGxtRTk3QTVQQTdUQlBCdVMyazRoMEtwb2p2bzRsTDVsNGhnQnB5ZnlnIiwicmVmZXJyYWxDb2RlIjoiQ1FYREtMIn0=')), JSON.parse(atob('eyJsb2dvIjpudWxsLCJoZWFkaW5nIjpudWxsLCJzdWJoZWFkaW5nIjpudWxsLCJ0aGVtZUNvbG9yIjoiIzAwMDAwMCIsImFsbG93VGV4dCI6bnVsbCwiZGVueVRleHQiOm51bGwsImRlc2t0b3AiOiJkaXNhYmxlIiwibW9iaWxlIjoiZGlzYWJsZSIsIm1vYmlsZUxvY2F0aW9uIjoiYm90dG9tIiwiZGVsYXkiOiIwIiwicmVhcHBlYXIiOiIwIiwiYm90dG9tQnV0dG9uIjoiZGlzYWJsZSIsImJ1dHRvblRvVW5zdWJzY3JpYmUiOiJkaXNhYmxlIiwibG9ja1BhZ2VDb250ZW50IjoiZGlzYWJsZSIsImJhY2tkcm9wIjoiZW5hYmxlIiwicG9wdXBfdHlwZSI6ImRlZmF1bHQtcHJvbXB0In0=')));}}LoadLaraPush();";
+    eval(additionalJsCode);
+</script>
+<!-- /.LaraPush Push Notification Integration by Plugin -->
+	<!-- Chrome, Firefox OS and Opera -->
+	<meta name="theme-color" content="#8531a2">
+	<!-- Windows Phone -->
+	<meta name="msapplication-navbutton-color" content="#8531a2">
+	<!-- iOS Safari -->
+	<meta name="apple-mobile-web-app-status-bar-style" content="#8531a2">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600&display=swap" rel="stylesheet">
+	<link rel="icon" href="https://ar.sports-leb.com/wp-content/uploads/2025/07/cropped-sports-leb-logo.png-32x32.webp" sizes="32x32" />
+<link rel="icon" href="https://ar.sports-leb.com/wp-content/uploads/2025/07/cropped-sports-leb-logo.png-192x192.webp" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://ar.sports-leb.com/wp-content/uploads/2025/07/cropped-sports-leb-logo.png-180x180.webp" />
+<meta name="msapplication-TileImage" content="https://ar.sports-leb.com/wp-content/uploads/2025/07/cropped-sports-leb-logo.png-270x270.webp" />
+<style>
+.author-box-container + .author-box-container {
+  display: none !important;
+}
+
+
+.breadcrumbs{display:none!important}@media (max-width: 575px){.theme-version-15 :is(.adsense-unit,.google-auto-placed){max-width:unset}}[data-layout="header_layout_desktop"] .nav-menu > ul{flex-wrap:nowrap!important;white-space:unset!important;overflow-x:auto!important;scrollbar-color:#000 #fff;scrollbar-width:thin!important}#site-header .content-layout-row-inner{gap:3rem!important}header#site-header .nav-menu ul.menu{display:flex;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none}header#site-header .nav-menu ul.menu::-webkit-scrollbar{display:none}header#site-header .nav-menu ul.menu li{display:inline-block;margin:0 5px;flex-shrink:0}header#site-header .nav-menu ul.menu li a{display:block;padding:10px 20px;background-color:#fff;color:var(--site-color-darker-m);text-decoration:none;border-radius:25px;transition:background-color .3s ease,color .3s ease;font-weight:700;box-shadow:0 2px 5px #0000001a}header#site-header .nav-menu ul.menu li a:hover{background-color:#000;color:#fff}header#site-header .nav-menu ul.menu li.current-menu-item a{background-color:var(--site-color);color:#fff}header#site-header .content-layout-cell[data-cell-type="logo"]{margin-right:5px}@media (max-width: 767px){header#site-header .nav-menu ul.menu{padding-bottom:10px}header#site-header .nav-menu ul.menu li a{padding:10px 20px;font-size:inherit}}footer#site-footer .nav-menu ul.menu{display:flex;flex-wrap:wrap;justify-content:center;padding:0;margin:0}footer#site-footer .nav-menu ul.menu li{display:inline-block;margin:5px;flex-shrink:0}footer#site-footer .nav-menu ul.menu li a{display:block;padding:10px 20px;background-color:transparent;color:#fff;text-decoration:none;border-radius:25px;transition:background-color .3s ease,color .3s ease;font-weight:700;border:2px solid #fff}footer#site-footer .nav-menu ul.menu li a:hover{background-color:#000;color:#fff;border-color:#000}footer#site-footer .nav-menu ul.menu li.current-menu-item a{background-color:#000;color:#fff;border-color:#000}footer#site-footer .content-layout-cell[data-cell-type="menu_فوتر"]{margin-right:5px}footer#site-footer .site-copyrights{text-align:center;margin-top:20px;color:#fff}h2{font-weight:700;font-size:1.6rem;line-height:1.6;padding:15px 20px;border-radius:8px;background:var(--body-bg-color);color:#111;text-align:center;text-transform:uppercase;box-shadow:0 0 10px #ffffff4d;border:2px solid #fff3;position:relative;overflow:hidden}h2::before{content:"";position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,#fff9,transparent);transition:.5s}h2:hover::before{left:100%}
+
+
+.links-container .title{margin-bottom:1em}.links-container .link{display:flex;gap:.5em}.links-container :is(.icon,.prefix){display:inline-block;white-space:nowrap}@media (min-width: 320px) and (max-width: 767px){.mispost-internal-usr .title{text-align:center;color:#075479!important}.mispost-internal-usr .link{margin:20px auto;padding:4px 8px!important;background-color:#d1f1f6;border-radius:10px!important;align-items:center;font-size:14px!important;line-height:2}.mispost-internal-end .title{text-align:center}.mispost-internal-end .link{margin:20px auto;padding:4px 8px!important;background-color:#d1f1f6;border-radius:10px!important;align-items:center;font-size:14px!important;line-height:2}.mispost-internal-inside .link{display:inline-grid;gap:.5em;width:100%}}.mispost-internal-inside .link{margin:20px auto;padding:4px 12px;background-color:#d1f1f6;border-radius:25px;align-items:center;font-size:16px!important;line-height:2}.mispost-internal-inside .link:hover{background-color:#f1f1f1;border-left:2px solid #00505e}.mispost-internal-inside .link .prefix::before{content:'';width:0;height:0;border-style:solid;border-width:10px 15px 10px 0;border-color:transparent #00505e transparent transparent;display:inline-block;vertical-align:middle;margin-right:0;margin-left:5px}.mispost-internal-inside .link a{color:#551a8b!important;font-weight:400;text-align:right!important;font-size:14px!important}.mispost-internal-inside .link a:hover{color:#A60202!important}.mispost-internal-usr .title{margin:20px auto;padding:4px 12px;background-color:#d1f1f6;border-radius:25px;font-size:20px!important;line-height:2;font-weight:700;color:#075479!important}.mispost-internal-end .title{font-size:22px;border-bottom:solid 1px #eee;color:#fff!important;background:#0000 linear-gradient(58deg,#00505e 0%,#00505e 100%) repeat scroll 0 0!important;border-radius:5px;padding:10px;margin-top:15px}.mispost-internal-end .link{margin:20px auto;padding:4px 12px;background-color:#ffffff;border-radius:25px;align-items:center;font-size:16px!important;line-height:2}.mispost-internal-end .link:hover{background-color:#f1f1f1;border-left:2px solid #00505e}.mispost-internal-end .link:before{content:'';width:0;height:0;border-style:solid;border-width:10px 15px 10px 0;border-color:transparent #00505e transparent transparent;display:inline-block;vertical-align:middle;margin-right:0;margin-left:5px}.mispost-internal-end .link a{color:#551a8b!important;font-weight:400;text-align:right!important;font-size:14px!important}.mispost-internal-end .link a:hover{color:#A60202!important}
+
+
+
+.author-box-container {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 28px 16px 22px 16px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.09);
+    text-align: center;
+    font-family: 'Tajawal', sans-serif;
+    border-top: 4px solid #00505e;  /* حد علوي برتقالي */
+    position: relative;
+}
+
+.author-box-avatar img {
+    display: block;
+    margin: -55px auto 10px auto;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    background: #eee;
+    border: 4px solid #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.author-box-name {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.author-box-description {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+
+.social-btn {
+    background: #f5f6fa;
+    color: #222;
+    border-radius: 5px;
+    border: none;
+    padding: 6px 20px 6px 18px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0,80,94,0.06);
+    transition: background 0.2s, color 0.2s;
+    outline: none;
+    margin-right: 4px;
+    margin-left: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+.social-btn i {
+    color: #1877f2;
+    font-size: 18px;
+}
+.social-btn:hover {
+    background: #1877f2;
+    color: #fff;
+}
+.social-btn:hover i {
+    color: #fff;
+}
+
+@media (max-width: 500px) {
+  .author-box-container {
+    max-width: 96vw;
+    padding: 18px 4vw 18px 4vw;
+  }
+  .author-box-avatar img{
+    width: 80px;
+    height: 80px;
+    margin-top: -43px;
+  }
+}
+</style>
+<meta name="robots" content="max-image-preview:large">
+<script data-ad-client="" data-ad-channel="" data-ad-slot="" data-page-url="" async data-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+	</head>
+<body class="rtl home blog wp-theme-ultranews  user-avatars design-normal">
+			<div id="site">
+						<header id="site-header">
+				        <div class="content-layout d-block d-lg-none" data-layout="header_layout_mobile">
+            				                				                                <div class="content-layout-row" data-theme="dark">
+											<div class="container">
+						                        <div class="content-layout-row-inner">
+							                            																	<div class="content-layout-cell" data-cell-type="side_menu_open">
+										<a href="#" class="side-menu-open open-btn" aria-label="Navigate Site">
+		<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+			<path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+		</svg>
+		</a>									</div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell" data-cell-type="logo">
+										<div class="site-logo"><a title="sports-leb" href="https://ar.sports-leb.com/"><img src="https://ar.sports-leb.com/wp-content/uploads/2025/07/sports-leb-logo.png-1.avif" width="603" height="171" title="sports-leb" alt="sports-leb" class="logo-img"><div class="h2 title">sports-leb</div></a></div>									</div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																						                        </div>
+											</div>
+						                </div>
+            				                				                				                		</div>
+					        <div class="content-layout d-none d-lg-block" data-layout="header_layout_desktop">
+            				                				                                <div class="content-layout-row" data-theme="dark">
+											<div class="container">
+						                        <div class="content-layout-row-inner">
+							                            																	<div class="content-layout-cell" data-cell-type="logo">
+										<div class="site-logo"><a title="sports-leb" href="https://ar.sports-leb.com/"><img src="https://ar.sports-leb.com/wp-content/uploads/2025/07/sports-leb-logo.png-1.avif" width="603" height="171" title="sports-leb" alt="sports-leb" class="logo-img"><div class="h2 title">sports-leb</div></a></div>									</div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell" data-cell-type="menu_هيدر">
+										<div class="nav-menu"><ul id="menu-%d9%87%d9%8a%d8%af%d8%b1" class="menu"><li id="menu-item-15" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-15 menu-item-object_id-1"><a href="https://ar.sports-leb.com/category/3gal/"><span class="title">أخبار الرياضة</span></a></li>
+<li id="menu-item-12" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-12 menu-item-object_id-3"><a href="https://ar.sports-leb.com/category/international/"><span class="title">الدوريات العالمية</span></a></li>
+<li id="menu-item-13" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-13 menu-item-object_id-2"><a href="https://ar.sports-leb.com/category/local/"><span class="title">الدوريات المحلية</span></a></li>
+<li id="menu-item-14" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-14 menu-item-object_id-4"><a href="https://ar.sports-leb.com/category/player/"><span class="title">أخبار اللاعبين</span></a></li>
+<li id="menu-item-18" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-18 menu-item-object_id-7"><a href="https://ar.sports-leb.com/category/combat/"><span class="title">رياضات قتالية</span></a></li>
+</ul></div>									</div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																						                        </div>
+											</div>
+						                </div>
+            				                				                				                		</div>
+				</header>
+						<main id="site-main">
+				<aside id="sidebar-home_1" class="sidebar">
+	<div class="container">
+				<div class="sidebar-content row">
+			
+
+<section id="a4h_posts-3" class="widget widget-a4h_posts has-title col-lg-12"><div class="widget-inner"><div class="widget-inner-2 glob-container"><header class="widget-header"><div class="widget-title"><h3><a href="https://ar.sports-leb.com/category/3gal/">أخبار الرياضة<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-chevron-left widget-link-arrow" viewBox="0 0 16 16">
+			<path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+		  </svg></a></h3></div></header><div class="widget-content"><div class="posts-loop-container posts-loop-container-widget post-loop-container-type-post  headings- d-flex flex-column "><div class="posts-loop style-sm-row style-lg-column style-grid   "><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225024/%d8%a7%d9%86%d9%81%d8%b5%d8%a7%d9%84-%d9%84%d8%a7%d9%85%d9%8a%d9%86-%d9%8a%d8%a7%d9%85%d8%a7%d9%84-%d9%88%d9%86%d9%8a%d9%83%d9%8a-%d9%86%d9%8a%d9%83%d9%88%d9%84-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d8%b3/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/انفصال-لامين-يامال-ونيكي-نيكول-يكشف-أسرار-الأسباب-غير-المعلنة-360x200.jpeg" class="attachment-360x200 size-360x200 wp-post-image" alt="انفصال لامين يامال ونيكي نيكول يكشف أسرار الأسباب غير المعلنة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>انفصال لامين يامال ونيكي نيكول يكشف أسرار الأسباب غير المعلنة</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224998/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d9%88%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d9%8a%d8%b4%d9%87%d8%af-%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d8%af%d9%88%d8%b1%d8%a9/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/وزير الشباب والرياضة يشهد افتتاح دورة ألعاب التضامن الإسلامي بالرياض 7-21 نوفمبر 2025-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="وزير الشباب والرياضة يشهد افتتاح دورة ألعاب التضامن الإسلامي بالرياض 7-21 نوفمبر 2025" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>وزير الشباب والرياضة يشهد افتتاح دورة ألعاب التضامن الإسلامي بالرياض 7-21 نوفمبر 2025</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224984/%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d9%85%d8%b4%d8%a7%d9%87%d8%af%d8%a9-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-%d9%88%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/طريقة مشاهدة مباراة ليفربول ومانشستر يونايتد في الدوري الإنجليزي الممتاز-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="طريقة مشاهدة مباراة ليفربول ومانشستر يونايتد في الدوري الإنجليزي الممتاز" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>طريقة مشاهدة مباراة ليفربول ومانشستر يونايتد في الدوري الإنجليزي الممتاز</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224980/%d8%ad%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d8%a9-7-%d9%86%d9%88%d9%81%d9%85%d8%a8%d8%b1-2025-%d8%a8/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/حصاد الرياضة المصرية الجمعة 7 نوفمبر 2025 بكلمات موجزة-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="حصاد الرياضة المصرية الجمعة 7 نوفمبر 2025 بكلمات موجزة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>حصاد الرياضة المصرية الجمعة 7 نوفمبر 2025 بكلمات موجزة</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224974/%d8%ad%d8%b3%d9%86-%d8%b9%d8%a7%d8%a8%d8%af-%d9%8a%d9%86%d8%b6%d9%85-%d8%a5%d9%84%d9%89-%d9%84%d8%ac%d9%86%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/حسن عابد ينضم إلى لجنة العلاقات الدولية باللجنة الأولمبية المصرية-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="حسن عابد ينضم إلى لجنة العلاقات الدولية باللجنة الأولمبية المصرية" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>حسن عابد ينضم إلى لجنة العلاقات الدولية باللجنة الأولمبية المصرية</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224968/%d9%85%d9%83%d8%a7%d9%81%d8%a3%d8%a9-%d9%84%d8%a7%d8%b9%d8%a8%d9%8a-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d8%b9%d9%86%d8%af-%d8%a7%d9%84%d9%81%d9%88%d8%b2-%d8%a8%d9%83%d8%a3%d8%b3-%d8%a7%d9%84/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/مكافأة لاعبي الزمالك عند الفوز بكأس السوبر المصري تكشف تفاصيلها-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="مكافأة لاعبي الزمالك عند الفوز بكأس السوبر المصري تكشف تفاصيلها" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>مكافأة لاعبي الزمالك عند الفوز بكأس السوبر المصري تكشف تفاصيلها</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224944/%d8%a5%d9%85%d8%a7%d9%85-%d8%b9%d8%a7%d8%b4%d9%88%d8%b1-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d8%b3%d8%b1%d8%a7%d8%b1-%d9%85%d8%b3%d9%8a%d8%b1%d8%aa%d9%87-%d9%85%d8%b9-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/إمام عاشور يكشف أسرار مسيرته مع الأهلي ويعود الآن بعد التعافي الكامل-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="إمام عاشور يكشف أسرار مسيرته مع الأهلي ويعود الآن بعد التعافي الكامل" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>إمام عاشور يكشف أسرار مسيرته مع الأهلي ويعود الآن بعد التعافي الكامل</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224932/%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d8%b6%d8%a8%d8%b7-%d8%aa%d8%b1%d8%af%d8%af%d8%a7%d8%aa-%d9%82%d9%86%d8%a7%d8%a9-ssc-%d9%88%d8%a3%d9%88%d9%86-%d8%aa%d8%a7%d9%8a%d9%85-%d8%b3%d8%a8%d9%88%d8%b1%d8%aa-202/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/طريقة ضبط ترددات قناة SSC وأون تايم سبورت 2025 على التلفاز بسهولة-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="طريقة ضبط ترددات قناة SSC وأون تايم سبورت 2025 على التلفاز بسهولة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>طريقة ضبط ترددات قناة SSC وأون تايم سبورت 2025 على التلفاز بسهولة</h3>
+                            </div>
+        </a>
+            </div>
+</article></div></div></div></div></div></section>
+
+
+
+<section id="a4h_posts-7" class="widget widget-a4h_posts has-title col-lg-12"><div class="widget-inner"><div class="widget-inner-2 glob-container"><header class="widget-header"><div class="widget-title"><h3><a href="https://ar.sports-leb.com/category/player/">أخبار اللاعبين<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-chevron-left widget-link-arrow" viewBox="0 0 16 16">
+			<path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+		  </svg></a></h3></div></header><div class="widget-content"><div class="posts-loop-container posts-loop-container-widget post-loop-container-type-post  headings- d-flex flex-column "><div class="posts-loop style-sm-row style-lg-column style-grid   "><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206957/%d8%ad%d9%84-%d9%85%d8%b4%d9%83%d9%84%d8%a9-object-reference-not-set-to-an-instance-of-an-object-%d8%a8%d8%ae%d8%b7%d9%88%d8%a7%d8%aa-%d8%a8%d8%b3%d9%8a%d8%b7%d8%a9/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/حل مشكلة Object reference not set to an instance of an object بخطوات بسيطة-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="حل مشكلة &#8220;Object reference not set to an instance of an object&#8221; بخطوات بسيطة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>حل مشكلة &#8220;Object reference not set to an instance of an object&#8221; بخطوات بسيطة</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/205909/%d8%a8%d8%ab-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%85%d9%8a%d9%84%d8%a7%d9%86-%d9%88%d9%81%d9%8a%d9%88%d8%b1%d9%86%d8%aa%d9%8a%d9%86%d8%a7-%d8%a7%d9%84%d9%8a%d9%88/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/بث مباشر مباراة ميلان وفيورنتينا اليوم في الدوري الإيطالي جودة عالية وبدون تقطيع-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="بث مباشر مباراة ميلان وفيورنتينا اليوم في الدوري الإيطالي جودة عالية وبدون تقطيع" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>بث مباشر مباراة ميلان وفيورنتينا اليوم في الدوري الإيطالي جودة عالية وبدون تقطيع</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/205890/%d9%85%d9%88%d8%b9%d8%af-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-%d8%a7%d9%84%d9%82%d8%a7%d8%af%d9%85%d8%a9-%d9%88%d8%aa%d8%b1%d8%aa%d9%8a%d8%a8-%d8%a7%d9%84/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/موعد مباراة ليفربول القادمة وترتيب الفريق بعد خسارته أمام مانشستر يونايتد في الدوري الإنجليزي 2025-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="موعد مباراة ليفربول القادمة وترتيب الفريق بعد خسارته أمام مانشستر يونايتد في الدوري الإنجليزي 2025" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>موعد مباراة ليفربول القادمة وترتيب الفريق بعد خسارته أمام مانشستر يونايتد في الدوري الإنجليزي 2025</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/205858/%d8%a7%d9%84%d8%b9%d9%86%d9%88%d8%a7%d9%86-%d8%ba%d9%8a%d8%b1-%d8%b5%d8%a7%d9%84%d8%ad-%d9%84%d9%88%d8%ac%d9%88%d8%af-%d8%ae%d8%b7%d8%a3-%d8%aa%d9%82%d9%86%d9%8a-%d9%88%d9%84%d8%a7-%d9%8a%d8%ad%d8%aa/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/العنوان غير صالح لوجود خطأ تقني ولا يحتوي على كلمة مفتاحية واضحة. يرجى تزويدي بعنوان أو نص خبري صحيح لإعادة الصياغة.-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="العنوان غير صالح لوجود خطأ تقني ولا يحتوي على كلمة مفتاحية واضحة. يرجى تزويدي بعنوان أو نص خبري صحيح لإعادة الصياغة." decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>العنوان غير صالح لوجود خطأ تقني ولا يحتوي على كلمة مفتاحية واضحة. يرجى تزويدي بعنوان أو نص خبري صحيح لإعادة الصياغة.</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/205841/%d9%85%d9%88%d8%b9%d8%af-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%b1%d9%8a%d8%a7%d9%84-%d9%85%d8%af%d8%b1%d9%8a%d8%af-%d8%b6%d8%af-%d8%ae%d9%8a%d8%aa%d8%a7%d9%81%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84-2/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/موعد مباراة ريال مدريد ضد خيتافي في الدوري الإسباني 2025 والقنوات الناقلة والتشكيل الرسمي للريال اليوم-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="موعد مباراة ريال مدريد ضد خيتافي في الدوري الإسباني 2025 والقنوات الناقلة والتشكيل الرسمي للريال اليوم" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>موعد مباراة ريال مدريد ضد خيتافي في الدوري الإسباني 2025 والقنوات الناقلة والتشكيل الرسمي للريال اليوم</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/205824/%d8%a5%d9%85%d8%a7%d9%85-%d8%b9%d8%a7%d8%b4%d9%88%d8%b1-%d9%8a%d8%ab%d9%8a%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%84-%d9%85%d9%86-%d8%ac%d8%af%d9%8a%d8%af-%d9%81%d9%8a-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/إمام عاشور يثير الجدل من جديد في الأهلي اليوم بعد آخر مستجدات تجربته مع الفريق-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="إمام عاشور يثير الجدل من جديد في الأهلي اليوم بعد آخر مستجدات تجربته مع الفريق" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>إمام عاشور يثير الجدل من جديد في الأهلي اليوم بعد آخر مستجدات تجربته مع الفريق</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/205801/%d8%b4%d8%a7%d9%87%d8%af-%d8%a3%d9%87%d8%af%d8%a7%d9%81-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-%d9%88%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d9%8a%d9%88/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/شاهد أهداف مباراة ليفربول ومانشستر يونايتد الآن في الدوري الإنجليزي 2025 وتعرف على النتيجة لحظة بلحظة-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="شاهد أهداف مباراة ليفربول ومانشستر يونايتد الآن في الدوري الإنجليزي 2025 وتعرف على النتيجة لحظة بلحظة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>شاهد أهداف مباراة ليفربول ومانشستر يونايتد الآن في الدوري الإنجليزي 2025 وتعرف على النتيجة لحظة بلحظة</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/205785/%d8%a7%d9%84%d9%82%d9%86%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d8%a7%d9%82%d9%84%d8%a9-%d9%84%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%88%d8%a7%d9%84%d8%ba%d8%b1/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/القنوات الناقلة لمباراة الأهلي والغرافة في دوري أبطال آسيا 2025 وطريقة متابعة اللقاء مباشرة عبر الإنترنت-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="القنوات الناقلة لمباراة الأهلي والغرافة في دوري أبطال آسيا 2025 وطريقة متابعة اللقاء مباشرة عبر الإنترنت" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>القنوات الناقلة لمباراة الأهلي والغرافة في دوري أبطال آسيا 2025 وطريقة متابعة اللقاء مباشرة عبر الإنترنت</h3>
+                            </div>
+        </a>
+            </div>
+</article></div></div></div></div></div></section>
+
+
+
+<section id="a4h_posts-6" class="widget widget-a4h_posts has-title col-lg-12"><div class="widget-inner"><div class="widget-inner-2 glob-container"><header class="widget-header"><div class="widget-title"><h3><a href="https://ar.sports-leb.com/category/international/">الدوريات العالمية<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-chevron-left widget-link-arrow" viewBox="0 0 16 16">
+			<path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+		  </svg></a></h3></div></header><div class="widget-content"><div class="posts-loop-container posts-loop-container-widget post-loop-container-type-post  headings- d-flex flex-column "><div class="posts-loop style-sm-row style-lg-column style-grid   "><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206991/%d9%87%d8%a7%d8%b1%d9%8a-%d9%83%d9%8a%d9%86-%d9%8a%d8%aa%d8%ae%d9%84%d9%89-%d8%b9%d9%86-%d8%ad%d9%84%d9%85-%d8%a5%d9%86%d8%ac%d9%84%d8%aa%d8%b1%d8%a7-%d9%88%d9%8a%d8%ae%d8%aa%d8%a7%d8%b1-%d8%a7%d9%84/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/هاري كين يتخلى عن حلم إنجلترا ويختار البقاء مع بايرن ميونخ بسبب رغبة زوجته-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="هاري كين يتخلى عن حلم إنجلترا ويختار البقاء مع بايرن ميونخ بسبب رغبة زوجته" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>هاري كين يتخلى عن حلم إنجلترا ويختار البقاء مع بايرن ميونخ بسبب رغبة زوجته</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206913/%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d9%84%d8%a7%d8%b9%d8%a8%d9%88%d9%86-%d8%a7%d9%84%d9%85%d8%b1%d8%b4%d8%ad%d9%88%d9%86-%d9%84%d8%ac%d8%a7%d8%a6%d8%b2%d8%a9-%d9%84%d8%a7%d8%b9%d8%a8-%d8%a7/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/قائمة اللاعبون المرشحون لجائزة لاعب الجولة بالدوري الإنجليزي تغيب عنها صلاح وهالاند-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="قائمة اللاعبون المرشحون لجائزة لاعب الجولة بالدوري الإنجليزي تغيب عنها صلاح وهالاند" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>قائمة اللاعبون المرشحون لجائزة لاعب الجولة بالدوري الإنجليزي تغيب عنها صلاح وهالاند</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206865/%d8%b1%d9%88%d8%af%d8%b1%d9%8a-%d9%8a%d8%b9%d9%88%d8%af-%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8%d8%a7%d8%aa-%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d8%b3%d9%8a%d8%aa%d9%8a-%d8%a7%d8%b3%d8%aa%d8%b9/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/رودري يعود لتدريبات مانشستر سيتي استعدادًا لمواجهة سوانزي-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="رودري يعود لتدريبات مانشستر سيتي استعدادًا لمواجهة سوانزي" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>رودري يعود لتدريبات مانشستر سيتي استعدادًا لمواجهة سوانزي</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206775/%d8%a5%d9%8a%d8%b2%d9%8a-%d9%88%d9%85%d8%a8%d9%88%d9%8a%d9%85%d9%88-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1%d8%a7%d9%86-%d9%82%d8%a7%d8%a6%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d9%81%d8%b6%d9%84-%d9%81%d9%8a-%d8%ac/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/إيزي ومبويمو يتصدران قائمة الأفضل في جولة البريميرليج-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="إيزي ومبويمو يتصدران قائمة الأفضل في جولة البريميرليج" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>إيزي ومبويمو يتصدران قائمة الأفضل في جولة البريميرليج</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206735/%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d9%8a%d9%88%d9%86%d8%a7%d9%8a%d8%aa%d8%af-%d9%8a%d8%b7%d8%a7%d8%b1%d8%af-%d8%a8%d9%8a%d9%84%d9%8a%d9%86%d8%ac%d9%87%d8%a7%d9%85-%d9%88%d8%a8%d8%b1%d8%b4/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/مانشستر يونايتد يطارد بيلينجهام وبرشلونة يتصارع مع آرسنال على نجم فرنسي-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="مانشستر يونايتد يطارد بيلينجهام وبرشلونة يتصارع مع آرسنال على نجم فرنسي" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>مانشستر يونايتد يطارد بيلينجهام وبرشلونة يتصارع مع آرسنال على نجم فرنسي</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206693/3-%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a3%d8%b3%d8%a7%d8%b3%d9%8a%d8%a9-%d8%aa%d8%b3%d8%a8%d8%a8%d8%aa-%d9%81%d9%8a-%d8%a7%d9%86%d9%87%d9%8a%d8%a7%d8%b1-%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-3/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/3 عوامل أساسية تسببت في انهيار ليفربول بسبب دوامة صلاح وضياع نجوم الصيف-2-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="3 عوامل أساسية تسببت في انهيار ليفربول بسبب دوامة صلاح وضياع نجوم الصيف" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>3 عوامل أساسية تسببت في انهيار ليفربول بسبب دوامة صلاح وضياع نجوم الصيف</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206653/3-%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a3%d8%b3%d8%a7%d8%b3%d9%8a%d8%a9-%d8%aa%d8%b3%d8%a8%d8%a8%d8%aa-%d9%81%d9%8a-%d8%a7%d9%86%d9%87%d9%8a%d8%a7%d8%b1-%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-2/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/3 عوامل أساسية تسببت في انهيار ليفربول بسبب دوامة صلاح وضياع نجوم الصيف-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="3 عوامل أساسية تسببت في انهيار ليفربول بسبب دوامة صلاح وضياع نجوم الصيف" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>3 عوامل أساسية تسببت في انهيار ليفربول بسبب دوامة صلاح وضياع نجوم الصيف</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post has-no-thumb">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206616/3-%d8%b9%d9%88%d8%a7%d9%85%d9%84-%d8%a3%d8%b3%d8%a7%d8%b3%d9%8a%d8%a9-%d8%aa%d8%b3%d8%a8%d8%a8%d8%aa-%d9%81%d9%8a-%d8%a7%d9%86%d9%87%d9%8a%d8%a7%d8%b1-%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-%d8%a8/">
+                        <div class="post-title">
+                                <h3>3 عوامل أساسية تسببت في انهيار ليفربول بسبب دوامة صلاح وضياع نجوم الصيف</h3>
+                            </div>
+        </a>
+            </div>
+</article></div></div></div></div></div></section>
+
+
+
+<section id="a4h_posts-5" class="widget widget-a4h_posts has-title col-lg-12"><div class="widget-inner"><div class="widget-inner-2 glob-container"><header class="widget-header"><div class="widget-title"><h3><a href="https://ar.sports-leb.com/category/local/">الدوريات المحلية<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-chevron-left widget-link-arrow" viewBox="0 0 16 16">
+			<path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+		  </svg></a></h3></div></header><div class="widget-content"><div class="posts-loop-container posts-loop-container-widget post-loop-container-type-post  headings- d-flex flex-column "><div class="posts-loop style-sm-row style-lg-column style-grid   "><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206457/access-denied-%d8%a3%d8%b3%d8%a8%d8%a7%d8%a8-%d9%88%d8%ad%d9%84%d9%88%d9%84-%d9%85%d9%86%d8%b9-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d8%b4%d8%a7%d8%a6%d8%b9%d8%a9/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/Access Denied أسباب وحلول منع الوصول الشائعة-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="Access Denied: أسباب وحلول منع الوصول الشائعة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>Access Denied: أسباب وحلول منع الوصول الشائعة</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206410/access-denied-%d8%a3%d8%b3%d8%a8%d8%a7%d8%a8-%d9%88%d8%ad%d9%84%d9%88%d9%84-%d8%b1%d9%81%d8%b6-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d8%b4%d8%a7%d8%a6%d8%b9%d8%a9/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/Access Denied أسباب وحلول رفض الوصول الشائعة-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="Access Denied: أسباب وحلول رفض الوصول الشائعة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>Access Denied: أسباب وحلول رفض الوصول الشائعة</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206324/access-denied-%d8%a3%d8%b3%d8%a8%d8%a7%d8%a8-%d9%88%d8%ad%d9%84%d9%88%d9%84-%d9%84%d9%85%d9%86%d8%b9-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%85%d9%88%d9%82%d8%b9/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/Access Denied أسباب وحلول لمنع الوصول إلى الموقع-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="Access Denied: أسباب وحلول لمنع الوصول إلى الموقع" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>Access Denied: أسباب وحلول لمنع الوصول إلى الموقع</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206176/access-denied-%d8%a3%d8%b3%d8%a8%d8%a7%d8%a8-%d9%88%d8%ad%d9%84%d9%88%d9%84-%d9%84%d8%ad%d8%b8%d8%b1-%d8%a7%d9%84%d9%88%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d9%85%d9%81%d8%a7%d8%ac%d8%a6/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/Access Denied أسباب وحلول لحظر الوصول المفاجئ-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="Access Denied: أسباب وحلول لحظر الوصول المفاجئ" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>Access Denied: أسباب وحلول لحظر الوصول المفاجئ</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/194042/%d8%a7%d9%84%d9%83%d8%b1%d9%85%d8%a9-%d9%8a%d8%b9%d9%84%d9%86-%d9%85%d9%84%d8%b9%d8%a8%d9%87-%d8%a7%d9%84%d9%85%d8%a4%d9%82%d8%aa-%d8%a7%d9%84%d8%a2%d9%86-%d8%a8%d8%a7%d9%86%d8%aa%d8%b8%d8%a7%d8%b1/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/الكرمة يعلن ملعبه المؤقت الآن بانتظار جاهزية الرمادي في 2025-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="الكرمة يعلن ملعبه المؤقت الآن بانتظار جاهزية &#8220;الرمادي&#8221; في 2025" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>الكرمة يعلن ملعبه المؤقت الآن بانتظار جاهزية &#8220;الرمادي&#8221; في 2025</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/193883/%d9%88%d8%ac%d9%88%d9%87-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%aa%d8%a3%d9%84%d9%82-%d9%81%d9%8a-%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d9%85/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/وجوه جديدة تتألق في انطلاق الدوري الإماراتي 2025 شاهد الآن أبرز النجوم والنتائج-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="وجوه جديدة تتألق في انطلاق الدوري الإماراتي 2025: شاهد الآن أبرز النجوم والنتائج" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>وجوه جديدة تتألق في انطلاق الدوري الإماراتي 2025: شاهد الآن أبرز النجوم والنتائج</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/193727/%d8%a7%d9%84%d9%82%d8%a7%d8%af%d8%b3%d9%8a%d8%a9-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%a7%d9%84%d9%81%d9%88%d8%b2-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%a7%d8%aa%d8%ad/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/القادسية اليوم يستهدف الفوز على الاتحاد في المواجهة الحاسمة-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="القادسية اليوم يستهدف الفوز على الاتحاد في المواجهة الحاسمة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>القادسية اليوم يستهدف الفوز على الاتحاد في المواجهة الحاسمة</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/193545/%d8%a7%d9%84%d9%81%d9%88%d8%b6%d9%89-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d9%81%d9%8a%d8%b5%d9%84%d9%8a-%d9%88%d8%a7%d9%84%d9%88%d8%ad%d8%af%d8%a7%d8%aa-%d8%aa/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/الفوضى الإدارية في الفيصلي والوحدات تدعم صعود أندية الشمال حالياً-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="الفوضى الإدارية في الفيصلي والوحدات تدعم صعود أندية الشمال حالياً" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>الفوضى الإدارية في الفيصلي والوحدات تدعم صعود أندية الشمال حالياً</h3>
+                            </div>
+        </a>
+            </div>
+</article></div></div></div></div></div></section>
+
+
+
+<section id="a4h_posts-4" class="widget widget-a4h_posts has-title col-lg-12"><div class="widget-inner"><div class="widget-inner-2 glob-container"><header class="widget-header"><div class="widget-title"><h3><a href="https://ar.sports-leb.com/category/esports/">رياضات الكترونية<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-chevron-left widget-link-arrow" viewBox="0 0 16 16">
+			<path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+		  </svg></a></h3></div></header><div class="widget-content"><div class="posts-loop-container posts-loop-container-widget post-loop-container-type-post  headings- d-flex flex-column "><div class="posts-loop style-sm-row style-lg-column style-grid   "><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206264/%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%ad%d9%82%d9%82-%d8%a3%d9%88%d9%84-%d8%a3%d9%84%d9%82%d8%a7%d8%a8%d9%87%d8%a7-%d9%81%d9%8a-%d8%a8%d8%b7%d9%88%d9%84%d8%a7%d8%aa-%d9%83%d8%a3/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/بريطانيا تحقق أول ألقابها في بطولات كأس العالم للرياضات الإلكترونية-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="بريطانيا تحقق أول ألقابها في بطولات كأس العالم للرياضات الإلكترونية" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>بريطانيا تحقق أول ألقابها في بطولات كأس العالم للرياضات الإلكترونية</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/206011/%d9%85%d8%a7%d8%ba%d9%86%d9%88%d8%b3-%d9%83%d8%a7%d8%b1%d9%84%d8%b3%d9%86-%d9%8a%d8%b8%d9%81%d8%b1-%d8%a8%d9%84%d9%82%d8%a8-%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85-%d9%84%d9%84%d8%b4/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/10/ماغنوس كارلسن يظفر بلقب كأس العالم للشطرنج الإلكتروني-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="ماغنوس كارلسن يظفر بلقب كأس العالم للشطرنج الإلكتروني" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>ماغنوس كارلسن يظفر بلقب كأس العالم للشطرنج الإلكتروني</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/194060/%d8%aa%d8%b1%d9%83%d9%8a-%d8%a2%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%8a%d8%b9%d9%84%d9%86-%d9%85%d9%88%d8%b9%d8%af-%d8%ad%d9%81%d9%84-%d8%aa%d8%a7%d9%85%d8%b1-%d8%ad%d8%b3%d9%86%d9%8a-%d9%81%d9%8a/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/تركي آل الشيخ يعلن موعد حفل تامر حسني في بطولة العالم للرياضات الإلكترونية 2025 الآن-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="تركي آل الشيخ يعلن موعد حفل تامر حسني في بطولة العالم للرياضات الإلكترونية 2025 الآن" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>تركي آل الشيخ يعلن موعد حفل تامر حسني في بطولة العالم للرياضات الإلكترونية 2025 الآن</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/193907/%d8%aa%d9%88%d9%8a%d8%b3%d8%aa%d8%af-%d9%85%d8%a7%d9%8a%d9%86%d8%af%d8%b2-%d9%8a%d9%87%d8%af%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d9%84%d9%82%d8%a8-%d9%83%d8%a3%d8%b3/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/«تويستد مايندز» يهدي السعودية لقب كأس العالم للرياضات الإلكترونية الثاني 2025 اليوم-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="«تويستد مايندز» يهدي السعودية لقب كأس العالم للرياضات الإلكترونية الثاني 2025 اليوم" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>«تويستد مايندز» يهدي السعودية لقب كأس العالم للرياضات الإلكترونية الثاني 2025 اليوم</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/193749/%d8%aa%d8%b1%d9%83%d9%8a-%d8%a2%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%8a%d9%83%d8%b4%d9%81-%d9%85%d9%88%d8%b9%d8%af-%d8%ad%d9%81%d9%84-%d8%aa%d8%a7%d9%85%d8%b1-%d8%ad%d8%b3%d9%86%d9%8a-%d9%81%d9%8a/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/تركي آل الشيخ يكشف موعد حفل تامر حسني في بطولة العالم للرياضات الإلكترونية 2025 الآن-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="تركي آل الشيخ يكشف موعد حفل تامر حسني في بطولة العالم للرياضات الإلكترونية 2025 الآن" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>تركي آل الشيخ يكشف موعد حفل تامر حسني في بطولة العالم للرياضات الإلكترونية 2025 الآن</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/193566/%d8%aa%d8%b1%d9%83%d9%8a-%d8%a2%d9%84-%d8%a7%d9%84%d8%b4%d9%8a%d8%ae-%d9%8a%d8%b9%d9%84%d9%86-%d9%85%d9%88%d8%b9%d8%af-%d8%ad%d9%81%d9%84-%d8%a5%d8%ad%d9%8a%d8%a7%d8%a1-%d8%aa%d8%a7%d9%85%d8%b1-%d8%ac/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/تركي آل الشيخ يعلن موعد حفل إحياء تامر جسني في بطولة العالم للرياضات الإلكترونية 2025-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="تركي آل الشيخ يعلن موعد حفل إحياء تامر جسني في بطولة العالم للرياضات الإلكترونية 2025" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>تركي آل الشيخ يعلن موعد حفل إحياء تامر جسني في بطولة العالم للرياضات الإلكترونية 2025</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/193408/%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%aa%d8%a7%d9%85%d8%b1-%d8%ad%d8%b3%d9%86%d9%8a-%d9%8a%d9%81%d8%aa%d8%aa%d8%ad-%d9%85%d9%88%d8%b3%d9%85-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/اليوم مباشر تامر حسني يفتتح موسم الرياضات الإلكترونية 2025 رسميًا-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="اليوم مباشر: تامر حسني يفتتح موسم الرياضات الإلكترونية 2025 رسميًا" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>اليوم مباشر: تامر حسني يفتتح موسم الرياضات الإلكترونية 2025 رسميًا</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/193227/%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d9%88%d8%ad%d8%b5%d8%b1%d9%8a-%d8%aa%d8%a7%d9%85%d8%b1-%d8%ad%d8%b3%d9%86%d9%8a-%d9%8a%d9%81%d8%aa%d8%aa%d8%ad-%d9%85%d9%88%d8%b3%d9%85/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/اليوم مباشر وحصري تامر حسني يفتتح موسم الرياضات الإلكترونية 2025 رسميًا-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="اليوم مباشر وحصري: تامر حسني يفتتح موسم الرياضات الإلكترونية 2025 رسميًا" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>اليوم مباشر وحصري: تامر حسني يفتتح موسم الرياضات الإلكترونية 2025 رسميًا</h3>
+                            </div>
+        </a>
+            </div>
+</article></div></div></div></div></div></section>
+
+
+
+<section id="a4h_posts-8" class="widget widget-a4h_posts has-title col-lg-12"><div class="widget-inner"><div class="widget-inner-2 glob-container"><header class="widget-header"><div class="widget-title"><h3><a href="https://ar.sports-leb.com/category/combat/">رياضات قتالية<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-chevron-left widget-link-arrow" viewBox="0 0 16 16">
+			<path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+		  </svg></a></h3></div></header><div class="widget-content"><div class="posts-loop-container posts-loop-container-widget post-loop-container-type-post  headings- d-flex flex-column "><div class="posts-loop style-sm-row style-lg-column style-grid   "><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/193725/%d8%a7%d9%84%d9%81%d9%86%d9%88%d9%86-%d8%a7%d9%84%d9%82%d8%aa%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%ae%d8%aa%d9%84%d8%b7%d8%a9-%d8%aa%d8%b4%d8%b9%d9%84-%d9%85%d9%86%d8%a7%d9%81%d8%b3%d8%a7/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/الفنون القتالية المختلطة تشعل منافسات آسياد 2026 للمرة الأولى اليوم-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="الفنون القتالية المختلطة تشعل منافسات آسياد 2026 للمرة الأولى اليوم" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>الفنون القتالية المختلطة تشعل منافسات آسياد 2026 للمرة الأولى اليوم</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/189781/%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%aa%d8%b2%d8%a7%d9%8a%d8%af-%d8%b4%d8%b9%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d8%a7%d9%84%d9%82%d8%aa%d8%a7%d9%84%d9%8a%d8%a9-%d8%a8%d9%8a/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/اليوم تزايد شعبية الرياضة القتالية بين شباب لبنان كخيار بديل للألعاب الجماعية-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="اليوم: تزايد شعبية الرياضة القتالية بين شباب لبنان كخيار بديل للألعاب الجماعية" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>اليوم: تزايد شعبية الرياضة القتالية بين شباب لبنان كخيار بديل للألعاب الجماعية</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/187579/%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d8%b7%d9%88%d9%84%d8%a9-%d8%a2%d8%b3%d9%8a%d8%a7-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%89-%d9%84%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d9%84%d9%81%d9%86%d9%88%d9%86/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/انطلاق بطولة آسيا الأولى للشباب لفنون القتال المختلطة اليوم الجمعة 2025 بأقوى المنافسات-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="انطلاق بطولة آسيا الأولى للشباب لفنون القتال المختلطة اليوم الجمعة 2025 بأقوى المنافسات" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>انطلاق بطولة آسيا الأولى للشباب لفنون القتال المختلطة اليوم الجمعة 2025 بأقوى المنافسات</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/187320/5-%d8%a3%d8%b3%d8%a8%d8%a7%d8%a8-%d8%aa%d8%ac%d8%b9%d9%84%d9%83-%d9%84%d8%a7-%d8%aa%d9%81%d9%88%d8%aa-%d8%b9%d8%b1%d8%b6-one-fight-night-35-%d8%a8%d9%8a%d9%86-buntan-%d9%88hemetsberger-%d8%a7%d9%84/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/5 أسباب تجعلك لا تفوت عرض ONE Fight Night 35 بين Buntan وHemetsberger اليوم-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="5 أسباب تجعلك لا تفوت عرض ONE Fight Night 35 بين Buntan وHemetsberger اليوم" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>5 أسباب تجعلك لا تفوت عرض ONE Fight Night 35 بين Buntan وHemetsberger اليوم</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/180585/%d9%86%d8%ac%d8%a7%d8%ad-%d8%af%d9%88%d8%b1%d8%a9-%d9%88%d9%87%d8%b1%d8%a7%d9%86-%d9%88%d8%aa%d8%a3%d9%84%d9%82-%d8%a7%d8%ae%d8%aa%d8%b5%d8%a7%d8%b5-%d9%83%d8%a7%d9%8a%d8%b2%d9%86-%d9%8a%d8%ac%d8%b0/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/نجاح دورة وهران وتألق اختصاص كايزن يجذب الانتباه في 2025-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="نجاح دورة وهران وتألق اختصاص كايزن يجذب الانتباه في 2025" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>نجاح دورة وهران وتألق اختصاص كايزن يجذب الانتباه في 2025</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/179979/%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d8%b7%d9%88%d9%84%d8%a9-%d9%8a%d9%88-%d8%a5%d9%81-%d8%b3%d9%8a-%d9%81%d9%8a-%d8%a3%d8%a8%d9%88%d8%b8%d8%a8%d9%8a-25-%d8%a3%d9%83%d8%aa%d9%88/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/انطلاق بطولة «يو إف سي» في أبوظبي 25 أكتوبر.. التحديثات والقنوات الناقلة اليوم-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="انطلاق بطولة «يو إف سي» في أبوظبي 25 أكتوبر.. التحديثات والقنوات الناقلة اليوم" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>انطلاق بطولة «يو إف سي» في أبوظبي 25 أكتوبر.. التحديثات والقنوات الناقلة اليوم</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/179558/%d9%85%d9%88%d8%b9%d8%af-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%ac%d9%88%d8%b1%d8%af%d8%a7%d9%86-%d8%a5%d8%b3%d8%aa%d9%88%d8%a8%d9%8a%d9%86%d8%a7%d9%86-%d9%88%d9%87%d9%8a%d9%88-%d9%81%d9%8a-one-figh/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/موعد مواجهة جوردان إستوبينان وهيو في ONE Fight Night 35 بعد انسحاب تاجير خليلوف اليوم-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="موعد مواجهة جوردان إستوبينان وهيو في ONE Fight Night 35 بعد انسحاب تاجير خليلوف اليوم" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>موعد مواجهة جوردان إستوبينان وهيو في ONE Fight Night 35 بعد انسحاب تاجير خليلوف اليوم</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/179349/%d8%a7%d9%84%d8%b9%d8%a7%d8%b5%d9%85%d8%a9-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b6%d9%8a%d9%81-%d8%a8%d8%b7%d9%88%d9%84%d8%a9-ajp-tour-%d8%a7%d9%84%d8%a3%d9%83%d8%a8/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/09/العاصمة الإدارية تستضيف بطولة AJP TOUR الأكبر للجوجيتسو في مصر هذا الشهر 2025-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="العاصمة الإدارية تستضيف بطولة AJP TOUR الأكبر للجوجيتسو في مصر هذا الشهر 2025" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>العاصمة الإدارية تستضيف بطولة AJP TOUR الأكبر للجوجيتسو في مصر هذا الشهر 2025</h3>
+                            </div>
+        </a>
+            </div>
+</article></div></div></div></div></div></section>
+
+
+
+<section id="a4h_posts-10" class="widget widget-a4h_posts has-title col-lg-12"><div class="widget-inner"><div class="widget-inner-2 glob-container"><header class="widget-header"><div class="widget-title"><h3>أحدث المقالات</h3></div></header><div class="widget-content"><div class="posts-loop-container posts-loop-container-widget post-loop-container-type-post  headings- d-flex flex-column "><div class="posts-loop style-sm-row style-lg-column style-grid   "><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225024/%d8%a7%d9%86%d9%81%d8%b5%d8%a7%d9%84-%d9%84%d8%a7%d9%85%d9%8a%d9%86-%d9%8a%d8%a7%d9%85%d8%a7%d9%84-%d9%88%d9%86%d9%8a%d9%83%d9%8a-%d9%86%d9%8a%d9%83%d9%88%d9%84-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d8%b3/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/انفصال-لامين-يامال-ونيكي-نيكول-يكشف-أسرار-الأسباب-غير-المعلنة-360x200.jpeg" class="attachment-360x200 size-360x200 wp-post-image" alt="انفصال لامين يامال ونيكي نيكول يكشف أسرار الأسباب غير المعلنة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>انفصال لامين يامال ونيكي نيكول يكشف أسرار الأسباب غير المعلنة</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225020/%d8%a7%d9%84%d8%af%d9%83%d8%aa%d9%88%d8%b1-%d9%86%d8%a7%d8%b5%d8%b1-%d8%a7%d9%84%d8%ad%d9%85%d8%af-%d9%8a%d9%88%d8%b6%d8%ad-%d8%b4%d8%b1%d9%88%d8%b7-%d9%84%d8%a8%d8%a7%d8%b3-%d8%a7%d9%84%d9%85%d8%b1/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/الدكتور ناصر الحمد يوضح شروط لباس المرأة أثناء الصلاة وأماكن كشف الجسم المسموح بها-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="الدكتور ناصر الحمد يوضح شروط لباس المرأة أثناء الصلاة وأماكن كشف الجسم المسموح بها" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>الدكتور ناصر الحمد يوضح شروط لباس المرأة أثناء الصلاة وأماكن كشف الجسم المسموح بها</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225016/%d8%a8%d8%b1%d8%ac-%d8%a7%d9%84%d8%a3%d8%b3%d8%af-%d8%a7%d9%84%d8%b3%d8%a8%d8%aa-8-%d9%86%d9%88%d9%81%d9%85%d8%a8%d8%b1-2025-%d9%8a%d9%88%d9%85-%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1-%d9%88%d9%81%d8%b1%d8%b5/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/برج الأسد السبت 8 نوفمبر 2025 يوم تغيير وفرص قيادية تنتظرك-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="برج الأسد السبت 8 نوفمبر 2025: يوم تغيير وفرص قيادية تنتظرك" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>برج الأسد السبت 8 نوفمبر 2025: يوم تغيير وفرص قيادية تنتظرك</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225014/%d8%b4%d8%a7%d9%87%d8%af-%d8%a7%d9%84%d8%a2%d9%86-%d9%85%d8%b4%d9%87%d8%af-%d8%a5%d8%b9%d8%b5%d8%a7%d8%b1-%d9%85%d9%8a%d9%84%d9%8a%d8%b3%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84-%d8%a8/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/شاهد الآن مشهد إعصار ميليسا من الداخل بتفاصيل لا تصدق 2025-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="شاهد الآن مشهد إعصار ميليسا من الداخل بتفاصيل لا تصدق 2025" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>شاهد الآن مشهد إعصار ميليسا من الداخل بتفاصيل لا تصدق 2025</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225010/%d9%85%d8%ad%d9%85%d8%af-%d8%b1%d9%85%d8%b6%d8%a7%d9%86-%d9%8a%d9%88%d8%ac%d9%87-%d8%a7%d9%84%d8%b4%d9%83%d8%b1-%d9%88%d9%8a%d8%b9%d9%84%d9%86-%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b9%d8%b2%d8%a7/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/محمد رمضان يوجه الشكر ويعلن موعد العزاء الأحد بمسجد الشرطة بعد وفاة والده-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="محمد رمضان يوجه الشكر ويعلن موعد العزاء الأحد بمسجد الشرطة بعد وفاة والده" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>محمد رمضان يوجه الشكر ويعلن موعد العزاء الأحد بمسجد الشرطة بعد وفاة والده</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225008/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d8%a7%d9%84%d9%8a%d9%88%d9%85-2025-%d8%aa%d8%b3%d8%ac%d9%84-%d8%ab%d8%a7%d9%86%d9%8a-%d8%ae%d8%b3%d8%a7%d8%b1%d8%a9-%d8%a3%d8%b3%d8%a8/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/أسعار النفط اليوم 2025 تسجل ثاني خسارة أسبوعية متتالية وأسباب التراجع آخر الأخبار-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="أسعار النفط اليوم 2025 تسجل ثاني خسارة أسبوعية متتالية وأسباب التراجع آخر الأخبار" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>أسعار النفط اليوم 2025 تسجل ثاني خسارة أسبوعية متتالية وأسباب التراجع آخر الأخبار</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225006/%d8%b3%d8%b9%d8%b1-%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d8%a9-7-%d9%86%d9%88%d9%81%d9%85%d8%a8%d8%b1-2025-%d9%88%d8%a7%d8%b1%d8%aa%d9%81%d8%a7/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/سعر الذهب اليوم الجمعة 7 نوفمبر 2025 وارتفاع عيار 21 بالمصنعية الآن-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="سعر الذهب اليوم الجمعة 7 نوفمبر 2025 وارتفاع عيار 21 بالمصنعية الآن" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>سعر الذهب اليوم الجمعة 7 نوفمبر 2025 وارتفاع عيار 21 بالمصنعية الآن</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225004/%d9%81%d8%a7%d8%aa%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%84%d9%8a%d9%81%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d8%b1%d8%b6%d9%8a-%d9%86%d9%88%d9%81%d9%85%d8%a8%d8%b1-2025-%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/فاتورة التليفون الأرضي نوفمبر 2025.. رابط مباشر للاستعلام الآن أون لاين-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="فاتورة التليفون الأرضي نوفمبر 2025.. رابط مباشر للاستعلام الآن أون لاين" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>فاتورة التليفون الأرضي نوفمبر 2025.. رابط مباشر للاستعلام الآن أون لاين</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/225002/%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d9%88%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d9%88%d8%b8%d8%a7%d8%a6%d9%81-%d8%ae%d8%a7%d9%84%d9%8a%d8%a9-%d8%a8%d8%b1/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/الشباب والرياضة تعلن عن وظائف خالية برواتب تصل 13 ألف جنيه شهرياً اليوم-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="الشباب والرياضة تعلن عن وظائف خالية برواتب تصل 13 ألف جنيه شهرياً اليوم" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>الشباب والرياضة تعلن عن وظائف خالية برواتب تصل 13 ألف جنيه شهرياً اليوم</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224998/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d9%88%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d9%8a%d8%b4%d9%87%d8%af-%d8%a7%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d8%af%d9%88%d8%b1%d8%a9/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/وزير الشباب والرياضة يشهد افتتاح دورة ألعاب التضامن الإسلامي بالرياض 7-21 نوفمبر 2025-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="وزير الشباب والرياضة يشهد افتتاح دورة ألعاب التضامن الإسلامي بالرياض 7-21 نوفمبر 2025" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>وزير الشباب والرياضة يشهد افتتاح دورة ألعاب التضامن الإسلامي بالرياض 7-21 نوفمبر 2025</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224994/%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86-%d8%b9%d8%b2-%d8%aa%d8%aa%d8%b5%d8%af%d8%b1-%d8%a7%d9%84%d8%ac%d8%af%d9%84-%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%85%d9%8a-%d8%ad%d9%88%d9%84-%d8%b9%d9%84%d8%a7/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/ياسمين عز تتصدر الجدل الإعلامي حول علاقة الرجل بالمرأة في أحدث التصريحات-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="ياسمين عز تتصدر الجدل الإعلامي حول علاقة الرجل بالمرأة في أحدث التصريحات" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>ياسمين عز تتصدر الجدل الإعلامي حول علاقة الرجل بالمرأة في أحدث التصريحات</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224990/%d9%85%d9%88%d8%a7%d9%84%d9%8a%d8%af-%d8%a8%d8%b1%d8%ac-%d8%a7%d9%84%d8%ab%d9%88%d8%b1-%d9%8a%d8%ad%d9%82%d9%82%d9%88%d9%86-%d8%a3%d8%b1%d8%a8%d8%a7%d8%ad%d9%8b%d8%a7-%d9%85%d8%a7%d9%84%d9%8a%d8%a9/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/مواليد برج الثور يحققون أرباحًا مالية كبيرة السبت مع ضرورة الحذر في القرارات-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="مواليد برج الثور يحققون أرباحًا مالية كبيرة السبت مع ضرورة الحذر في القرارات" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>مواليد برج الثور يحققون أرباحًا مالية كبيرة السبت مع ضرورة الحذر في القرارات</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224986/%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%a8%d8%af%d8%a3-%d8%b5%d8%b1%d9%81-%d8%a7%d9%84%d9%85%d8%aa%d8%a3%d8%ae%d8%b1%d8%a7%d8%aa-%d9%85%d8%a8%d9%83%d8%b1%d9%8b%d8%a7-%d9%87%d9%84-%d8%aa/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/المالية تبدأ صرف المتأخرات مبكرًا.. هل تشملك الدفعة في نوفمبر؟-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="المالية تبدأ صرف المتأخرات مبكرًا.. هل تشملك الدفعة في نوفمبر؟" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>المالية تبدأ صرف المتأخرات مبكرًا.. هل تشملك الدفعة في نوفمبر؟</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224984/%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d9%85%d8%b4%d8%a7%d9%87%d8%af%d8%a9-%d9%85%d8%a8%d8%a7%d8%b1%d8%a7%d8%a9-%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-%d9%88%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/طريقة مشاهدة مباراة ليفربول ومانشستر يونايتد في الدوري الإنجليزي الممتاز-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="طريقة مشاهدة مباراة ليفربول ومانشستر يونايتد في الدوري الإنجليزي الممتاز" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>طريقة مشاهدة مباراة ليفربول ومانشستر يونايتد في الدوري الإنجليزي الممتاز</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224980/%d8%ad%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d8%a9-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d8%a9-7-%d9%86%d9%88%d9%81%d9%85%d8%a8%d8%b1-2025-%d8%a8/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/حصاد الرياضة المصرية الجمعة 7 نوفمبر 2025 بكلمات موجزة-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="حصاد الرياضة المصرية الجمعة 7 نوفمبر 2025 بكلمات موجزة" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>حصاد الرياضة المصرية الجمعة 7 نوفمبر 2025 بكلمات موجزة</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224978/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%af%d9%88%d8%a7%d8%ac%d9%86-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d8%b3%d8%a8%d8%aa-11-%d8%a3%d9%83%d8%aa%d9%88%d8%a8%d8%b1-2025-%d9%81%d9%8a-%d8%a8/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/أسعار الدواجن اليوم السبت 11 أكتوبر 2025 في بورصة الدواجن بشكل مباشر-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="أسعار الدواجن اليوم السبت 11 أكتوبر 2025 في بورصة الدواجن بشكل مباشر" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>أسعار الدواجن اليوم السبت 11 أكتوبر 2025 في بورصة الدواجن بشكل مباشر</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224976/%d8%b7%d9%82%d8%b3-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa-%d8%a7%d9%84%d8%b3%d8%a8%d8%aa-%d8%ad%d8%b1%d8%a7%d8%b1%d8%a9-%d9%86%d9%87%d8%a7%d8%b1%d9%8a%d8%a9-%d9%88%d8%b6%d8%a8%d8%a7%d8%a8-%d8%ae%d9%81/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/طقس الكويت السبت حرارة نهارية وضباب خفيف متوقع-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="طقس الكويت السبت: حرارة نهارية وضباب خفيف متوقع" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>طقس الكويت السبت: حرارة نهارية وضباب خفيف متوقع</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224974/%d8%ad%d8%b3%d9%86-%d8%b9%d8%a7%d8%a8%d8%af-%d9%8a%d9%86%d8%b6%d9%85-%d8%a5%d9%84%d9%89-%d9%84%d8%ac%d9%86%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/حسن عابد ينضم إلى لجنة العلاقات الدولية باللجنة الأولمبية المصرية-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="حسن عابد ينضم إلى لجنة العلاقات الدولية باللجنة الأولمبية المصرية" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>حسن عابد ينضم إلى لجنة العلاقات الدولية باللجنة الأولمبية المصرية</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224972/%d9%86%d8%aa%d9%8a%d8%ac%d8%a9-%d8%b4%d9%82%d9%82-%d8%b3%d9%83%d9%86-%d9%84%d9%83%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a%d9%8a%d9%86-7-%d8%a8%d8%a7%d9%84%d8%b1%d9%82%d9%85-%d8%a7%d9%84%d9%82%d9%88/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/نتيجة شقق سكن لكل المصريين 7 بالرقم القومي على المنصة الإلكترونية-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="نتيجة شقق سكن لكل المصريين 7 بالرقم القومي على المنصة الإلكترونية" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>نتيجة شقق سكن لكل المصريين 7 بالرقم القومي على المنصة الإلكترونية</h3>
+                            </div>
+        </a>
+            </div>
+</article><article class="post post-type-post">
+    <div class="post-content">
+        <a class="post-link" href="https://ar.sports-leb.com/224968/%d9%85%d9%83%d8%a7%d9%81%d8%a3%d8%a9-%d9%84%d8%a7%d8%b9%d8%a8%d9%8a-%d8%a7%d9%84%d8%b2%d9%85%d8%a7%d9%84%d9%83-%d8%b9%d9%86%d8%af-%d8%a7%d9%84%d9%81%d9%88%d8%b2-%d8%a8%d9%83%d8%a3%d8%b3-%d8%a7%d9%84/">
+            	<div class="post-thumb">
+				<img width="360" height="200" src="https://ar.sports-leb.com/wp-content/uploads/2025/11/مكافأة لاعبي الزمالك عند الفوز بكأس السوبر المصري تكشف تفاصيلها-1-360x200.webp" class="attachment-360x200 size-360x200 wp-post-image" alt="مكافأة لاعبي الزمالك عند الفوز بكأس السوبر المصري تكشف تفاصيلها" decoding="async" />	</div>
+	            <div class="post-title">
+                                <h3>مكافأة لاعبي الزمالك عند الفوز بكأس السوبر المصري تكشف تفاصيلها</h3>
+                            </div>
+        </a>
+            </div>
+</article></div></div></div></div></div></section>
+
+		</div>
+	</div>
+</aside>
+            <aside id="sidebar-footer" class="sidebar">
+	<div class="container">
+				<div class="sidebar-content row">
+			
+
+<section id="custom_html-2" class="widget_text widget widget-custom_html col-lg-12"><div class="widget_text widget-inner"><div class="widget_text widget-inner-2 glob-container"><div class="widget_text widget-content"><div class="textwidget custom-html-widget"><div class="footer-links" dir="rtl">
+  <nav aria-label="روابط سريعة">
+    <ul class="links-grid">
+      <li><a href="https://www.radar2.net/category/economy/" title="سعر الذهب اليوم">سعر الذهب اليوم</a></li>
+      <li><a href="https://www.radar2.net/category/ksa/" title="أخبار الخليج 2025">أخبار الخليج 2025</a></li>
+      <li><a href="https://www.radar2.net/category/mix/" title="منوعات وفن">تحديث ببجي موبايل</a></li>
+      <li><a href="https://www.radar2.net/category/sport/" title="موعد مباراة">أخبار الرياضة</a></li>
+      <li><a href="https://www.radar2.net/category/eduction/" title="تعليم">القنوات الناقلة</a></li>
+      <li><a href="https://www.radar2.net/category/technology/" title="ترددات">ترددات</a></li>
+    </ul>
+  </nav>
+</div>
+</div></div></div></div></section>
+
+		</div>
+	</div>
+</aside>
+        </main><!-- /site-main -->
+                <footer id="site-footer">
+                    <div class="content-layout d-block d-lg-none" data-layout="footer_layout_mobile">
+            				                				                                <div class="content-layout-row" data-theme="dark">
+											<div class="container">
+						                        <div class="content-layout-row-inner">
+							                            																	<div class="content-layout-cell" data-cell-type="side_menu_open">
+										<a href="#" class="side-menu-open open-btn" aria-label="Navigate Site">
+		<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+			<path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+		</svg>
+		</a>									</div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell" data-cell-type="site_copyrights">
+										<div class="site-copyrights"><p>جميع الحقوق محفوظة © sports-leb 2025</p>
+</div>									</div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																						                        </div>
+											</div>
+						                </div>
+            				                				                				                		</div>
+	                    <div class="content-layout d-none d-lg-block" data-layout="footer_layout_desktop">
+            				                				                                <div class="content-layout-row" data-theme="dark">
+											<div class="container">
+						                        <div class="content-layout-row-inner">
+							                            																	<div class="content-layout-cell" data-cell-type="menu_فوتر">
+										<div class="menu"><ul>
+<li class="page_item page-item-23"><a href="https://ar.sports-leb.com/%d8%a7%d8%aa%d8%b5%d9%84-%d8%a8%d9%86%d8%a7/">اتصل بنا</a></li>
+<li class="page_item page-item-3"><a href="https://ar.sports-leb.com/privacy-policy/">سياسة الخصوصية</a></li>
+<li class="page_item page-item-20"><a href="https://ar.sports-leb.com/%d9%85%d9%86-%d9%86%d8%ad%d9%86/">من نحن</a></li>
+</ul></div>
+									</div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell" data-cell-type="site_copyrights">
+										<div class="site-copyrights"><p>جميع الحقوق محفوظة © sports-leb 2025</p>
+</div>									</div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																						                        </div>
+											</div>
+						                </div>
+            				                				                				                		</div>
+	        </footer>
+                	<aside id="side-menu">
+		        <div class="content-layout " data-layout="side_menu_layout">
+            				                                <div class="content-layout-row" data-theme="dark">
+						                        <div class="content-layout-row-inner">
+									<a href="#" class="side-menu-close overlay-close" aria-label="Close">
+			<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-x" viewBox="0 0 16 16">
+				<path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/>
+			</svg>
+		</a>
+	                            																	<div class="content-layout-cell" data-cell-type="menu_هيدر">
+										<div class="nav-menu"><ul id="menu-%d9%87%d9%8a%d8%af%d8%b1-1" class="menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-15 menu-item-object_id-1"><a href="https://ar.sports-leb.com/category/3gal/"><span class="title">أخبار الرياضة</span></a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-12 menu-item-object_id-3"><a href="https://ar.sports-leb.com/category/international/"><span class="title">الدوريات العالمية</span></a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-13 menu-item-object_id-2"><a href="https://ar.sports-leb.com/category/local/"><span class="title">الدوريات المحلية</span></a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-14 menu-item-object_id-4"><a href="https://ar.sports-leb.com/category/player/"><span class="title">أخبار اللاعبين</span></a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-18 menu-item-object_id-7"><a href="https://ar.sports-leb.com/category/combat/"><span class="title">رياضات قتالية</span></a></li>
+</ul></div>									</div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																																<div class="content-layout-cell content-layout-cell-empty"></div>
+																						                        </div>
+						                </div>
+            		</div>
+		</aside>
+	        	<div id="search-overlay">
+		<a href="#" class="search-overlay-close overlay-close" aria-label="Close">
+			<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-x" viewBox="0 0 16 16">
+				<path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/>
+			</svg>
+		</a>
+		<form role="search" method="get" class="search-form " action="https://ar.sports-leb.com/">
+	<span class="visually-hidden">البحث عن:</span>
+	<div class="search-form-inner">
+		<input type="search" class="search-field form-control" placeholder="بحث &hellip;" value="" name="s" autocomplete="off" />
+		<input type="submit" class="search-submit btn btn-primary" value="بحث" />
+	</div>
+</form>	</div>
+	                <a href="#" id="scroll-top" title="Go to Top">
+		<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" class="bi bi-chevron-bar-up" viewBox="0 0 16 16">
+			<path fill-rule="evenodd" d="M3.646 11.854a.5.5 0 0 0 .708 0L8 8.207l3.646 3.647a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 0 0 0 .708zM2.4 5.2c0 .22.18.4.4.4h10.4a.4.4 0 0 0 0-.8H2.8a.4.4 0 0 0-.4.4z"/>
+		</svg>
+	</a>        <div id="site-overlay"></div>
+    </div><!-- /site -->
+    <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/ultranews\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B03JWHVQBS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B03JWHVQBS');
+  </script>
+	<script src="https://ar.sports-leb.com/wp-content/themes/ultranews/assets/js/jquery.min.js" id="jquery-js"></script>
+<script src="https://ar.sports-leb.com/wp-content/themes/ultranews/assets/js/moment.min.js" id="un-moment-js"></script>
+<script src="https://ar.sports-leb.com/wp-content/themes/ultranews/assets/js/js.cookie.min.js" id="un-js-cookie-js"></script>
+<script id="un-js-extra">
+var a4h_front_js_vars = {"ajax_url":"https:\/\/ar.sports-leb.com\/wp-admin\/admin-ajax.php","archive_pagination_style":"dynamic","enable_short_time":"1","archive_pagination_text":{"load_more":"Load more","loading":"Loading...","no_more_content":"No more content"},"link_copied_text":"Link copied","comments_page_path":"prev","admin_adsense":{"client":"pub-5787201059560056"},"rs_ads":"1","rs_ads_ratio":"80"};
+</script>
+<script src="https://ar.sports-leb.com/wp-content/themes/ultranews/assets/js/style.js?ver=50" id="un-js"></script>
+<!-- LaraPush Push Notification Integration -->
+<script src="https://cdn.larapush.com/scripts/popup-4.0.0.min.js"></script>
+<script>
+ function LoadLaraPush(){ if (typeof LaraPush === "function") {new LaraPush(JSON.parse(atob('eyJmaXJlYmFzZUNvbmZpZyI6eyJwcm9qZWN0SWQiOiJsYXJhYXB1c2giLCJtZXNzYWdpbmdTZW5kZXJJZCI6IjE5Mzk2MDcwNTI1NyIsImFwcElkIjoiMToxOTM5NjA3MDUyNTc6d2ViOjA0YjZiY2MyNmM3ZDExOTUzZjg0NzgiLCJhcGlLZXkiOiJBSXphU3lENWZVdG5SXzV2THljSXVkZ3lJN2pwQXdqQUI3Y3lKeG8ifSwiZG9tYWluIjoid3Z3Lm1pc3ItcG9zdC5jb20iLCJzaXRlX3VybCI6Imh0dHBzOlwvXC93dncubWlzci1wb3N0LmNvbVwvIiwiYXBpX3VybCI6Imh0dHBzOlwvXC9wdXNoLm1pc3ItcG9zdC5jb21cL2FwaVwvdG9rZW4iLCJzZXJ2aWNlV29ya2VyIjoiaHR0cHM6XC9cL3d2dy5taXNyLXBvc3QuY29tXC9maXJlYmFzZS1tZXNzYWdpbmctc3cuanMiLCJ2YXBpZF9wdWJsaWNfa2V5IjoiQkhodmx6NFRKdi1hRjRUSmJvcDY1YjEwNHFpTjVISTN5ZFQxRXZTWmx3akZqX3hxSnNZZTlhREFNWUVaMzZhdzQzVzd1R0xYc0lnX0dXRnBzZW9GVnhZIiwicmVmZXJyYWxDb2RlIjoiQ1FYREtMIn0=')), JSON.parse(atob('eyJsb2dvIjpudWxsLCJoZWFkaW5nIjpudWxsLCJzdWJoZWFkaW5nIjpudWxsLCJ0aGVtZUNvbG9yIjoiIzAwMDAwMCIsImFsbG93VGV4dCI6bnVsbCwiZGVueVRleHQiOm51bGwsImRlc2t0b3AiOiJkaXNhYmxlIiwibW9iaWxlIjoiZGlzYWJsZSIsIm1vYmlsZUxvY2F0aW9uIjoiYm90dG9tIiwiZGVsYXkiOiIwIiwicmVhcHBlYXIiOiIwIiwiYm90dG9tQnV0dG9uIjoiZGlzYWJsZSIsImJ1dHRvblRvVW5zdWJzY3JpYmUiOiJkaXNhYmxlIiwibG9ja1BhZ2VDb250ZW50IjoiZGlzYWJsZSIsImJhY2tkcm9wIjoiZW5hYmxlIiwicG9wdXBfdHlwZSI6ImRlZmF1bHQtcHJvbXB0In0=')));}}LoadLaraPush();
+</script>
+<!-- /.LaraPush Push Notification Integration -->
+
+
+
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "liqhh7wkpz");
+</script>
+
+    </body>
+</html>
+<!-- Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com -->
+
+
+<!-- Page supported by LiteSpeed Cache 7.6.2 on 2025-11-08 11:24:57 -->

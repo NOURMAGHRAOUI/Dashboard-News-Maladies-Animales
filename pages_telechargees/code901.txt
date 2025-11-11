@@ -1,0 +1,1063 @@
+<!doctype html >
+<!--[if IE 8]>    <html class="ie8" lang="en-US" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#"> <![endif]-->
+<!--[if IE 9]>    <html class="ie9" lang="en-US" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#"> <![endif]-->
+<!--[if gt IE 8]><!--> <html lang="en-US" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#"> <!--<![endif]-->
+<head>
+<meta name="google-site-verification" content="hzgGegd-cu2DYAaDCs0MAiqw0NZA3qH5Lsn799CmvTw" />
+    <title>Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway - Scioto Post</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="pingback" href="https://www.sciotopost.com/xmlrpc.php" />
+    <meta name='robots' content='max-image-preview:large' />
+<meta property="og:image" content="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg" /><meta name="author" content="Jeremy Newman">
+
+	<!-- This site is optimized with the Yoast SEO plugin v15.3 - https://yoast.com/wordpress/plugins/seo/ -->
+	<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+	<link rel="canonical" href="https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway - Scioto Post" />
+	<meta property="og:description" content="In a concerning development for Ohio&#8217;s equine community, cases of Equine Herpesvirus-1 (EHV-1) have been confirmed on two premises, one each in Lorain and Pickaway counties. The outbreak in Lorain County originated from a small boarding facility where three horses tested positive for EHV-1 after exhibiting neurological symptoms. Tragically, two of the afflicted horses had [&hellip;]" />
+	<meta property="og:url" content="https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/" />
+	<meta property="og:site_name" content="Scioto Post" />
+	<meta property="article:published_time" content="2024-04-15T20:31:57+00:00" />
+	<meta property="article:modified_time" content="2024-04-15T20:32:45+00:00" />
+	<meta property="og:image" content="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg" />
+	<meta property="og:image:width" content="960" />
+	<meta property="og:image:height" content="640" />
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:label1" content="Written by">
+	<meta name="twitter:data1" content="Jeremy Newman">
+	<meta name="twitter:label2" content="Est. reading time">
+	<meta name="twitter:data2" content="1 minute">
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.sciotopost.com/#website","url":"https://www.sciotopost.com/","name":"Scioto Post","description":"Fast, Free, Fair... Finally!","potentialAction":[{"@type":"SearchAction","target":"https://www.sciotopost.com/?s={search_term_string}","query-input":"required name=search_term_string"}],"inLanguage":"en-US"},{"@type":"ImageObject","@id":"https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/#primaryimage","inLanguage":"en-US","url":"https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg","width":960,"height":640,"caption":"Trot Four Human Horse Hoof Sand Legs Western"},{"@type":"WebPage","@id":"https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/#webpage","url":"https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/","name":"Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway - Scioto Post","isPartOf":{"@id":"https://www.sciotopost.com/#website"},"primaryImageOfPage":{"@id":"https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/#primaryimage"},"datePublished":"2024-04-15T20:31:57+00:00","dateModified":"2024-04-15T20:32:45+00:00","author":{"@id":"https://www.sciotopost.com/#/schema/person/5468e62a03f855c42a2b022d9a5c0223"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/"]}]},{"@type":"Person","@id":"https://www.sciotopost.com/#/schema/person/5468e62a03f855c42a2b022d9a5c0223","name":"Jeremy Newman","image":{"@type":"ImageObject","@id":"https://www.sciotopost.com/#personlogo","inLanguage":"en-US","url":"https://secure.gravatar.com/avatar/08bcdf324bbe32f48a8101cad4ba8fa1?s=96&r=g","caption":"Jeremy Newman"},"description":"Circleville resident for 5 years, born and raised in Maine. love buckeyes and Ohio"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//pagead2.googlesyndication.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="Scioto Post &raquo; Feed" href="https://www.sciotopost.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Scioto Post &raquo; Comments Feed" href="https://www.sciotopost.com/comments/feed/" />
+<link rel="alternate" type="text/calendar" title="Scioto Post &raquo; iCal Feed" href="https://www.sciotopost.com/events/?ical=1" />
+		<!-- This site uses the Google Analytics by ExactMetrics plugin v7.18.1 - Using Analytics tracking - https://www.exactmetrics.com/ -->
+		<!-- Note: ExactMetrics is not currently configured on this site. The site owner needs to authenticate with Google Analytics in the ExactMetrics settings panel. -->
+					<!-- No tracking code set -->
+				<!-- / Google Analytics by ExactMetrics -->
+		<script type="text/javascript">
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.sciotopost.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.2.2"}};
+/*! This file is auto-generated */
+!function(e,a,t){var n,r,o,i=a.createElement("canvas"),p=i.getContext&&i.getContext("2d");function s(e,t){p.clearRect(0,0,i.width,i.height),p.fillText(e,0,0);e=i.toDataURL();return p.clearRect(0,0,i.width,i.height),p.fillText(t,0,0),e===i.toDataURL()}function c(e){var t=a.createElement("script");t.src=e,t.defer=t.type="text/javascript",a.getElementsByTagName("head")[0].appendChild(t)}for(o=Array("flag","emoji"),t.supports={everything:!0,everythingExceptFlag:!0},r=0;r<o.length;r++)t.supports[o[r]]=function(e){if(p&&p.fillText)switch(p.textBaseline="top",p.font="600 32px Arial",e){case"flag":return s("\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!s("\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!s("\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!s("\ud83e\udef1\ud83c\udffb\u200d\ud83e\udef2\ud83c\udfff","\ud83e\udef1\ud83c\udffb\u200b\ud83e\udef2\ud83c\udfff")}return!1}(o[r]),t.supports.everything=t.supports.everything&&t.supports[o[r]],"flag"!==o[r]&&(t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&t.supports[o[r]]);t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&!t.supports.flag,t.DOMReady=!1,t.readyCallback=function(){t.DOMReady=!0},t.supports.everything||(n=function(){t.readyCallback()},a.addEventListener?(a.addEventListener("DOMContentLoaded",n,!1),e.addEventListener("load",n,!1)):(e.attachEvent("onload",n),a.attachEvent("onreadystatechange",function(){"complete"===a.readyState&&t.readyCallback()})),(e=t.source||{}).concatemoji?c(e.concatemoji):e.wpemoji&&e.twemoji&&(c(e.twemoji),c(e.wpemoji)))}(window,document,window._wpemojiSettings);
+</script>
+<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 0.07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='tribe-common-skeleton-style-css' href='https://www.sciotopost.com/wp-content/plugins/the-events-calendar/common/src/resources/css/common-skeleton.min.css?ver=4.12.12.1' type='text/css' media='all' />
+<link rel='stylesheet' id='tribe-tooltip-css' href='https://www.sciotopost.com/wp-content/plugins/the-events-calendar/common/src/resources/css/tooltip.min.css?ver=4.12.12.1' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.sciotopost.com/wp-includes/css/dist/block-library/style.min.css?ver=6.2.2' type='text/css' media='all' />
+<link rel='stylesheet' id='embedpress_blocks-cgb-style-css-css' href='https://www.sciotopost.com/wp-content/plugins/embedpress/Gutenberg/dist/blocks.style.build.css?ver=1691185369' type='text/css' media='all' />
+<link rel='stylesheet' id='classic-theme-styles-css' href='https://www.sciotopost.com/wp-includes/css/classic-themes.min.css?ver=6.2.2' type='text/css' media='all' />
+<style id='global-styles-inline-css' type='text/css'>
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--duotone--dark-grayscale: url('#wp-duotone-dark-grayscale');--wp--preset--duotone--grayscale: url('#wp-duotone-grayscale');--wp--preset--duotone--purple-yellow: url('#wp-duotone-purple-yellow');--wp--preset--duotone--blue-red: url('#wp-duotone-blue-red');--wp--preset--duotone--midnight: url('#wp-duotone-midnight');--wp--preset--duotone--magenta-yellow: url('#wp-duotone-magenta-yellow');--wp--preset--duotone--purple-green: url('#wp-duotone-purple-green');--wp--preset--duotone--blue-orange: url('#wp-duotone-blue-orange');--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}body .is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}body .is-layout-flex{flex-wrap: wrap;align-items: center;}body .is-layout-flex > *{margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+.wp-block-navigation a:where(:not(.wp-element-button)){color: inherit;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}
+.wp-block-pullquote{font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='awesome-weather-css' href='https://www.sciotopost.com/wp-content/plugins/awesome-weather/awesome-weather.css?ver=6.2.2' type='text/css' media='all' />
+<style id='awesome-weather-inline-css' type='text/css'>
+.awesome-weather-wrap { font-family: 'Open Sans', sans-serif; font-weight: 400; font-size: 14px; line-height: 14px; }
+</style>
+<link rel='stylesheet' id='opensans-googlefont-css' href='//fonts.googleapis.com/css?family=Open+Sans%3A400&#038;ver=6.2.2' type='text/css' media='all' />
+<link rel='stylesheet' id='embedpress-css' href='https://www.sciotopost.com/wp-content/plugins/embedpress/assets/css/embedpress.css?ver=6.2.2' type='text/css' media='all' />
+<link rel='stylesheet' id='google-fonts-style-css' href='https://fonts.googleapis.com/css?family=Open+Sans%3A300%2C400%2C600%2C700%7CRoboto+Condensed%3A300%2C300italic%2C400%2C400italic%2C700%2C700italic&#038;ver=3.4' type='text/css' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://www.sciotopost.com/wp-includes/css/dashicons.min.css?ver=6.2.2' type='text/css' media='all' />
+<link rel='stylesheet' id='plyr-css' href='https://www.sciotopost.com/wp-content/plugins/embedpress/assets/css/plyr.css?ver=6.2.2' type='text/css' media='all' />
+<link rel='stylesheet' id='js_composer_front-css' href='https://www.sciotopost.com/wp-content/plugins/js_composer/assets/css/js_composer.min.css?ver=5.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='td-theme-css' href='https://www.sciotopost.com/wp-content/themes/Newsmag/style.css?ver=3.4' type='text/css' media='all' />
+<link rel='stylesheet' id='exactmetrics-popular-posts-style-css' href='https://www.sciotopost.com/wp-content/plugins/google-analytics-dashboard-for-wp/assets/css/frontend.min.css?ver=7.18.1' type='text/css' media='all' />
+<style id='exactmetrics-popular-posts-style-inline-css' type='text/css'>
+.exactmetrics-inline-popular-posts.exactmetrics-popular-posts-styled.exactmetrics-inline-popular-posts-beta {border-color:rgba(255, 255, 255, 1);}.exactmetrics-inline-popular-posts.exactmetrics-popular-posts-styled.exactmetrics-inline-popular-posts-beta .exactmetrics-inline-popular-posts-title {font-size:20px;}
+</style>
+<script type='text/javascript' src='//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?ver=6.2.2' id='adsbygoogle-js'></script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-includes/js/jquery/jquery.min.js?ver=3.6.4' id='jquery-core-js'></script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0' id='jquery-migrate-js'></script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-content/plugins/embedpress/assets/js/plyr.polyfilled.js?ver=1' id='plyr.polyfilled-js'></script>
+<link rel="https://api.w.org/" href="https://www.sciotopost.com/wp-json/" /><link rel="alternate" type="application/json" href="https://www.sciotopost.com/wp-json/wp/v2/posts/423924" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.sciotopost.com/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://www.sciotopost.com/wp-includes/wlwmanifest.xml" />
+<meta name="generator" content="WordPress 6.2.2" />
+<link rel='shortlink' href='https://www.sciotopost.com/?p=423924' />
+<link rel="alternate" type="application/json+oembed" href="https://www.sciotopost.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.sciotopost.com%2Fdeadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://www.sciotopost.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.sciotopost.com%2Fdeadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway%2F&#038;format=xml" />
+
+<!-- This site is using AdRotate v5.8.12 to display their advertisements - https://ajdg.solutions/ -->
+<!-- AdRotate CSS -->
+<style type="text/css" media="screen">
+	.g { margin:0px; padding:0px; overflow:hidden; line-height:1; zoom:1; }
+	.g img { height:auto; }
+	.g-col { position:relative; float:left; }
+	.g-col:first-child { margin-left: 0; }
+	.g-col:last-child { margin-right: 0; }
+	@media only screen and (max-width: 480px) {
+		.g-col, .g-dyn, .g-single { width:100%; margin-left:0; margin-right:0; }
+	}
+</style>
+<!-- /AdRotate CSS -->
+
+			<meta property="fb:pages" content="674982326018857" />
+			<!-- WordPress Most Popular --><script type="text/javascript">/* <![CDATA[ */ jQuery.post("https://www.sciotopost.com/wp-admin/admin-ajax.php", { action: "wmp_update", id: 423924, token: "d65c615ff4" }); /* ]]> */</script><!-- /WordPress Most Popular --><meta name="tec-api-version" content="v1"><meta name="tec-api-origin" content="https://www.sciotopost.com"><link rel="https://theeventscalendar.com/" href="https://www.sciotopost.com/wp-json/tribe/events/v1/" /><!--[if lt IE 9]><script src="https://html5shim.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+    <meta name="generator" content="Powered by Visual Composer - drag and drop page builder for WordPress."/>
+<!--[if lte IE 9]><link rel="stylesheet" type="text/css" href="https://www.sciotopost.com/wp-content/plugins/js_composer/assets/css/vc_lte_ie9.min.css" media="screen"><![endif]-->
+<!-- JS generated by theme -->
+
+<script>
+    
+    
+
+	    var tdBlocksArray = []; //here we store all the items for the current page
+
+	    //td_block class - each ajax block uses a object of this class for requests
+	    function tdBlock() {
+		    this.id = '';
+		    this.block_type = 1; //block type id (1-234 etc)
+		    this.atts = '';
+		    this.td_column_number = '';
+		    this.td_current_page = 1; //
+		    this.post_count = 0; //from wp
+		    this.found_posts = 0; //from wp
+		    this.max_num_pages = 0; //from wp
+		    this.td_filter_value = ''; //current live filter value
+		    this.is_ajax_running = false;
+		    this.td_user_action = ''; // load more or infinite loader (used by the animation)
+		    this.header_color = '';
+		    this.ajax_pagination_infinite_stop = ''; //show load more at page x
+	    }
+
+
+        // td_js_generator - mini detector
+        (function(){
+            var htmlTag = document.getElementsByTagName("html")[0];
+
+            if ( navigator.userAgent.indexOf("MSIE 10.0") > -1 ) {
+                htmlTag.className += ' ie10';
+            }
+
+            if ( !!navigator.userAgent.match(/Trident.*rv\:11\./) ) {
+                htmlTag.className += ' ie11';
+            }
+
+            if ( /(iPad|iPhone|iPod)/g.test(navigator.userAgent) ) {
+                htmlTag.className += ' td-md-is-ios';
+            }
+
+            var user_agent = navigator.userAgent.toLowerCase();
+            if ( user_agent.indexOf("android") > -1 ) {
+                htmlTag.className += ' td-md-is-android';
+            }
+
+            if ( -1 !== navigator.userAgent.indexOf('Mac OS X')  ) {
+                htmlTag.className += ' td-md-is-os-x';
+            }
+
+            if ( /chrom(e|ium)/.test(navigator.userAgent.toLowerCase()) ) {
+               htmlTag.className += ' td-md-is-chrome';
+            }
+
+            if ( -1 !== navigator.userAgent.indexOf('Firefox') ) {
+                htmlTag.className += ' td-md-is-firefox';
+            }
+
+            if ( -1 !== navigator.userAgent.indexOf('Safari') && -1 === navigator.userAgent.indexOf('Chrome') ) {
+                htmlTag.className += ' td-md-is-safari';
+            }
+
+            if( -1 !== navigator.userAgent.indexOf('IEMobile') ){
+                htmlTag.className += ' td-md-is-iemobile';
+            }
+
+        })();
+
+
+
+
+        var tdLocalCache = {};
+
+        ( function () {
+            "use strict";
+
+            tdLocalCache = {
+                data: {},
+                remove: function (resource_id) {
+                    delete tdLocalCache.data[resource_id];
+                },
+                exist: function (resource_id) {
+                    return tdLocalCache.data.hasOwnProperty(resource_id) && tdLocalCache.data[resource_id] !== null;
+                },
+                get: function (resource_id) {
+                    return tdLocalCache.data[resource_id];
+                },
+                set: function (resource_id, cachedData) {
+                    tdLocalCache.remove(resource_id);
+                    tdLocalCache.data[resource_id] = cachedData;
+                }
+            };
+        })();
+
+    
+    
+var td_viewport_interval_list=[{"limitBottom":767,"sidebarWidth":251},{"limitBottom":1023,"sidebarWidth":339}];
+var td_animation_stack_effect="type0";
+var tds_animation_stack=true;
+var td_animation_stack_specific_selectors=".entry-thumb, img";
+var td_animation_stack_general_selectors=".td-animation-stack img, .post img";
+var td_ajax_url="https:\/\/www.sciotopost.com\/wp-admin\/admin-ajax.php?td_theme_name=Newsmag&v=3.4";
+var td_get_template_directory_uri="https:\/\/www.sciotopost.com\/wp-content\/themes\/Newsmag";
+var tds_snap_menu="smart_snap_always";
+var tds_logo_on_sticky="show";
+var tds_header_style="7";
+var td_please_wait="Please wait...";
+var td_email_user_pass_incorrect="User or password incorrect!";
+var td_email_user_incorrect="Email or username incorrect!";
+var td_email_incorrect="Email incorrect!";
+var tds_more_articles_on_post_enable="";
+var tds_more_articles_on_post_time_to_wait="2";
+var tds_more_articles_on_post_pages_distance_from_top=400;
+var tds_theme_color_site_wide="#4db2ec";
+var tds_smart_sidebar="";
+var tdThemeName="Newsmag";
+var td_magnific_popup_translation_tPrev="Previous (Left arrow key)";
+var td_magnific_popup_translation_tNext="Next (Right arrow key)";
+var td_magnific_popup_translation_tCounter="%curr% of %total%";
+var td_magnific_popup_translation_ajax_tError="The content from %url% could not be loaded.";
+var td_magnific_popup_translation_image_tError="The image #%curr% could not be loaded.";
+var tdsDateFormat="l, F j, Y";
+var tdDateNamesI18n={"month_names":["January","February","March","April","May","June","July","August","September","October","November","December"],"month_names_short":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"day_names":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"day_names_short":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]};
+var td_ad_background_click_link="";
+var td_ad_background_click_target="";
+</script>
+
+
+<!-- Header style compiled by theme -->
+
+<style>
+    
+.td-pb-row [class*="td-pb-span"],
+    .td-pb-border-top,
+    .page-template-page-title-sidebar-php .td-page-content > .wpb_row:first-child,
+    .td-post-sharing,
+    .td-post-content,
+    .td-post-next-prev,
+    .author-box-wrap,
+    .td-comments-title-wrap,
+    .comment-list,
+    .comment-respond,
+    .td-post-template-5 header,
+    .td-container,
+    .wpb_content_element,
+    .wpb_column,
+    .wpb_row,
+    .white-menu .td-header-container .td-header-main-menu,
+    .td-post-template-1 .td-post-content,
+    .td-post-template-4 .td-post-sharing-top,
+    .td-header-style-6 .td-header-header .td-make-full,
+    #disqus_thread,
+    .page-template-page-pagebuilder-title-php .td-page-content > .wpb_row:first-child,
+    .td-footer-container:before {
+        border-color: #e6e6e6;
+    }
+    .td-top-border {
+        border-color: #e6e6e6 !important;
+    }
+    .td-container-border:after,
+    .td-next-prev-separator,
+    .td-pb-row .wpb_column:before,
+    .td-container-border:before,
+    .td-main-content:before,
+    .td-main-sidebar:before,
+    .td-pb-row .td-pb-span4:nth-of-type(3):after,
+    .td-pb-row .td-pb-span4:nth-last-of-type(3):after {
+    	background-color: #e6e6e6;
+    }
+    @media (max-width: 767px) {
+    	.white-menu .td-header-main-menu {
+      		border-color: #e6e6e6;
+      	}
+    }
+</style>
+
+<script type="application/ld+json">
+                        {
+                            "@context": "http://schema.org",
+                            "@type": "BreadcrumbList",
+                            "itemListElement": [{
+                            "@type": "ListItem",
+                            "position": 1,
+                                "item": {
+                                "@type": "WebSite",
+                                "@id": "https://www.sciotopost.com/",
+                                "name": "Home"                                               
+                            }
+                        },{
+                            "@type": "ListItem",
+                            "position": 2,
+                                "item": {
+                                "@type": "WebPage",
+                                "@id": "https://www.sciotopost.com/category/news/",
+                                "name": "News"
+                            }
+                        },{
+                            "@type": "ListItem",
+                            "position": 3,
+                                "item": {
+                                "@type": "WebPage",
+                                "@id": "https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/",
+                                "name": "Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway"                                
+                            }
+                        }    ]
+                        }
+                       </script><noscript><style type="text/css"> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript>
+<!-- START - Open Graph and Twitter Card Tags 3.1.0 -->
+ <!-- Facebook Open Graph -->
+  <meta property="og:locale" content="en_US"/>
+  <meta property="og:site_name" content="Scioto Post"/>
+  <meta property="og:title" content="Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway"/>
+  <meta property="og:url" content="https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:description" content="In a concerning development for Ohio&#039;s equine community, cases of Equine Herpesvirus-1 (EHV-1) have been confirmed on two premises, one each in Lorain and Pickaway counties.
+
+
+
+The outbreak in Lorain County originated from a small boarding facility where three horses tested positive for EHV-1 after"/>
+  <meta property="og:image" content="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg"/>
+  <meta property="og:image:url" content="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg"/>
+  <meta property="og:image:secure_url" content="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg"/>
+  <meta property="og:image:width" content="960"/>
+  <meta property="og:image:height" content="640"/>
+  <meta property="article:section" content="News"/>
+ <!-- Google+ / Schema.org -->
+  <meta itemprop="name" content="Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway"/>
+  <meta itemprop="headline" content="Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway"/>
+  <meta itemprop="description" content="In a concerning development for Ohio&#039;s equine community, cases of Equine Herpesvirus-1 (EHV-1) have been confirmed on two premises, one each in Lorain and Pickaway counties.
+
+
+
+The outbreak in Lorain County originated from a small boarding facility where three horses tested positive for EHV-1 after"/>
+  <meta itemprop="image" content="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg"/>
+  <meta itemprop="datePublished" content="2024-04-15"/>
+  <meta itemprop="dateModified" content="2024-04-15T16:32:45-04:00" />
+  <meta itemprop="author" content="Jeremy Newman"/>
+  <!--<meta itemprop="publisher" content="Scioto Post"/>--> <!-- To solve: The attribute publisher.itemtype has an invalid value -->
+ <!-- Twitter Cards -->
+  <meta name="twitter:title" content="Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway"/>
+  <meta name="twitter:url" content="https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/"/>
+  <meta name="twitter:description" content="In a concerning development for Ohio&#039;s equine community, cases of Equine Herpesvirus-1 (EHV-1) have been confirmed on two premises, one each in Lorain and Pickaway counties.
+
+
+
+The outbreak in Lorain County originated from a small boarding facility where three horses tested positive for EHV-1 after"/>
+  <meta name="twitter:image" content="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+ <!-- SEO -->
+ <!-- Misc. tags -->
+ <!-- is_singular -->
+<!-- END - Open Graph and Twitter Card Tags 3.1.0 -->
+	
+
+	<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+	<script>
+  	(adsbygoogle = window.adsbygoogle || []).push({
+    	google_ad_client: "ca-pub-3467218628382211",
+    	enable_page_level_ads: true
+  	});
+	</script>
+
+
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.10";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+  <script src="//code.jquery.com/jquery-1.12.4.js"></script>
+  <script src="//code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+</head>
+
+<body class="post-template-default single single-post postid-423924 single-format-standard tribe-no-js deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway global-block-template-1 wpb-js-composer js-comp-ver-5.1.1 vc_non_responsive td-animation-stack-type0 td-full-layout" itemscope="itemscope" itemtype="https://schema.org/WebPage">
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.10";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+
+
+        <div class="td-scroll-up"><i class="td-icon-menu-up"></i></div>
+
+    <div class="td-menu-background"></div>
+<div id="td-mobile-nav">
+    <div class="td-mobile-container">
+        <!-- mobile menu top section -->
+        <div class="td-menu-socials-wrap">
+            <!-- socials -->
+            <div class="td-menu-socials">
+                
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://facebook.com/sciotopost" title="Facebook">
+                <i class="td-icon-font td-icon-facebook"></i>
+            </a>
+        </span>
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://instagram.com/sciotopost43113" title="Instagram">
+                <i class="td-icon-font td-icon-instagram"></i>
+            </a>
+        </span>
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://twitter.com/sciotopost" title="Twitter">
+                <i class="td-icon-font td-icon-twitter"></i>
+            </a>
+        </span>
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://youtube.com/sciotopost" title="Youtube">
+                <i class="td-icon-font td-icon-youtube"></i>
+            </a>
+        </span>            </div>
+            <!-- close button -->
+            <div class="td-mobile-close">
+                <a href="#"><i class="td-icon-close-mobile"></i></a>
+            </div>
+        </div>
+
+        <!-- login section -->
+        
+        <!-- menu section -->
+        <div class="td-mobile-content">
+            <div class="menu-td-demo-header-menu-container"><ul id="menu-td-demo-header-menu" class="td-mobile-main-menu"><li id="menu-item-269208" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-has-children menu-item-first menu-item-269208"><a href="https://www.sciotopost.com/">News<i class="td-icon-menu-right td-element-after"></i></a>
+<ul class="sub-menu">
+	<li id="menu-item-271103" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-271103"><a href="https://www.sciotopost.com/news-5/">Sports</a></li>
+	<li id="menu-item-271090" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-271090"><a href="https://www.sciotopost.com/news-3/">Police &#038; Crime</a></li>
+</ul>
+</li>
+<li id="menu-item-348075" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-348075"><a href="https://www.sciotopost.com/category/sports/">Sports</a></li>
+<li id="menu-item-271084" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-271084"><a href="https://www.sciotopost.com/news-2-2/">Obituaries</a></li>
+<li id="menu-item-276019" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-276019"><a href="https://www.sciotopost.com/category/press-releases/jobs/">Jobs</a></li>
+<li id="menu-item-334916" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-334916"><a href="https://www.sciotopost.com/advertise/">Advertise</a></li>
+<li id="menu-item-361670" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-361670"><a href="https://www.youtube.com/channel/UC6Js5OsbZevxWCg-lOHkK3Q">Videos</a></li>
+<li id="menu-item-275727" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-275727"><a href="https://www.sciotopost.com/roundtown-radio-player-from-scioto-post/">Listen</a></li>
+<li id="menu-item-273679" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-273679"><a href="https://www.sciotopost.com/events/">Local Events</a></li>
+<li id="menu-item-272422" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-272422"><a href="https://www.sciotopost.com/about/">About<i class="td-icon-menu-right td-element-after"></i></a>
+<ul class="sub-menu">
+	<li id="menu-item-157707" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-157707"><a href="https://www.sciotopost.com/contact/">Contact</a></li>
+</ul>
+</li>
+<li id="menu-item-272486" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-272486"><a href="https://www.sciotopost.com/submit-story/">Submit Story</a></li>
+</ul></div>        </div>
+    </div>
+
+    <!-- register/login section -->
+    </div>    <div class="td-search-background"></div>
+<div class="td-search-wrap-mob">
+	<div class="td-drop-down-search" aria-labelledby="td-header-search-button">
+		<form method="get" class="td-search-form" action="https://www.sciotopost.com/">
+			<!-- close button -->
+			<div class="td-search-close">
+				<a href="#"><i class="td-icon-close-mobile"></i></a>
+			</div>
+			<div role="search" class="td-search-input">
+				<span>Search</span>
+				<input id="td-header-search-mob" type="text" value="" name="s" autocomplete="off" />
+			</div>
+		</form>
+		<div id="td-aj-search-mob"></div>
+	</div>
+</div>
+
+    <div id="td-outer-wrap">
+    
+        <div class="td-outer-container">
+        
+            <!--
+Header style 7
+-->
+
+<div class="td-header-wrap td-header-container td-header-style-7">
+    <div class="td-header-row td-header-top-menu">
+        
+    <div class="td-top-bar-container top-bar-style-1">
+        <div class="td-header-sp-top-menu">
+
+    <!-- td weather source: cache -->		<div class="td-weather-top-widget" id="td_top_weather_uid">
+			<i class="td-icons clear-sky-n"></i>
+			<div class="td-weather-now" data-block-uid="td_top_weather_uid">
+				<span class="td-big-degrees">47.1</span>
+				<span class="td-weather-unit">F</span>
+			</div>
+			<div class="td-weather-header">
+				<div class="td-weather-city">Circleville, Ohio</div>
+			</div>
+		</div>
+		        <div class="td_data_time">
+            <div style="visibility:hidden;">
+
+                Saturday, November 8, 2025
+            </div>
+        </div>
+    <div class="menu-top-container"><ul id="menu-td-demo-top-menu" class="top-header-menu"><li id="menu-item-44" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-first td-menu-item td-normal-menu menu-item-44"><a href="https://www.sciotopost.com/contact/">Contact</a></li>
+</ul></div></div>            <div class="td-header-sp-top-widget">
+        
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://facebook.com/sciotopost" title="Facebook">
+                <i class="td-icon-font td-icon-facebook"></i>
+            </a>
+        </span>
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://instagram.com/sciotopost43113" title="Instagram">
+                <i class="td-icon-font td-icon-instagram"></i>
+            </a>
+        </span>
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://twitter.com/sciotopost" title="Twitter">
+                <i class="td-icon-font td-icon-twitter"></i>
+            </a>
+        </span>
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://youtube.com/sciotopost" title="Youtube">
+                <i class="td-icon-font td-icon-youtube"></i>
+            </a>
+        </span>    </div>
+        </div>
+
+<!-- LOGIN MODAL -->
+    </div>
+
+
+    <div class="td-header-row td-header-header">
+        <div class="td-header-sp-logo">
+                    <a class="td-main-logo" href="https://www.sciotopost.com/">
+            <img class="td-retina-data" data-retina="http://www.sciotopost.com/wp-content/uploads/2017/07/SciotoPostLogo-1.png" src="https://www.sciotopost.com/wp-content/uploads/2017/07/SciotoPostLogo-1.png" alt="" />
+            <span class="td-visual-hidden">Scioto Post</span>
+        </a>
+            </div>
+    </div>
+
+    <div class="td-header-menu-wrap">
+        <div class="td-header-row td-header-border td-header-main-menu">
+            <div id="td-header-menu" role="navigation">
+    <div id="td-top-mobile-toggle"><a href="#"><i class="td-icon-font td-icon-mobile"></i></a></div>
+    <div class="td-main-menu-logo td-logo-in-header">
+        	<a class="td-mobile-logo td-sticky-mobile" href="https://www.sciotopost.com/">
+		<img class="td-retina-data" data-retina="http://www.sciotopost.com/wp-content/uploads/2017/07/SciotoPostLogoInverse-300x46.png" src="https://www.sciotopost.com/wp-content/uploads/2017/07/SciotoPostLogoInverse-300x46.png" alt="" />
+	</a>
+		<a class="td-header-logo td-sticky-mobile" href="https://www.sciotopost.com/">
+		<img class="td-retina-data" data-retina="http://www.sciotopost.com/wp-content/uploads/2017/07/SciotoPostLogo-1.png" src="https://www.sciotopost.com/wp-content/uploads/2017/07/SciotoPostLogo-1.png" alt="" />
+	</a>
+	    </div>
+    <div class="menu-td-demo-header-menu-container"><ul id="menu-td-demo-header-menu-1" class="sf-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-has-children menu-item-first td-menu-item td-normal-menu menu-item-269208"><a href="https://www.sciotopost.com/">News</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page td-menu-item td-normal-menu menu-item-271103"><a href="https://www.sciotopost.com/news-5/">Sports</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page td-menu-item td-normal-menu menu-item-271090"><a href="https://www.sciotopost.com/news-3/">Police &#038; Crime</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category td-menu-item td-normal-menu menu-item-348075"><a href="https://www.sciotopost.com/category/sports/">Sports</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page td-menu-item td-normal-menu menu-item-271084"><a href="https://www.sciotopost.com/news-2-2/">Obituaries</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category td-menu-item td-normal-menu menu-item-276019"><a href="https://www.sciotopost.com/category/press-releases/jobs/">Jobs</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page td-menu-item td-normal-menu menu-item-334916"><a href="https://www.sciotopost.com/advertise/">Advertise</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom td-menu-item td-normal-menu menu-item-361670"><a href="https://www.youtube.com/channel/UC6Js5OsbZevxWCg-lOHkK3Q">Videos</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page td-menu-item td-normal-menu menu-item-275727"><a href="https://www.sciotopost.com/roundtown-radio-player-from-scioto-post/">Listen</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom td-menu-item td-normal-menu menu-item-273679"><a href="https://www.sciotopost.com/events/">Local Events</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children td-menu-item td-normal-menu menu-item-272422"><a href="https://www.sciotopost.com/about/">About</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page td-menu-item td-normal-menu menu-item-157707"><a href="https://www.sciotopost.com/contact/">Contact</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page td-menu-item td-normal-menu menu-item-272486"><a href="https://www.sciotopost.com/submit-story/">Submit Story</a></li>
+</ul></div></div>
+
+<div class="td-search-wrapper">
+    <div id="td-top-search">
+        <!-- Search -->
+        <div class="header-search-wrap">
+            <div class="dropdown header-search">
+                <a id="td-header-search-button" href="#" role="button" class="dropdown-toggle " data-toggle="dropdown"><i class="td-icon-search"></i></a>
+                <a id="td-header-search-button-mob" href="#" role="button" class="dropdown-toggle " data-toggle="dropdown"><i class="td-icon-search"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="header-search-wrap">
+	<div class="dropdown header-search">
+		<div class="td-drop-down-search" aria-labelledby="td-header-search-button">
+			<form method="get" class="td-search-form" action="https://www.sciotopost.com/">
+				<div role="search" class="td-head-form-search-wrap">
+					<input class="needsclick" id="td-header-search" type="text" value="" name="s" autocomplete="off" /><input class="wpb_button wpb_btn-inverse btn" type="submit" id="td-header-search-top" value="Search" />
+				</div>
+			</form>
+			<div id="td-aj-search"></div>
+		</div>
+	</div>
+</div>        </div>
+    </div>
+
+    <div class="td-header-container">
+        <div class="td-header-row">
+            <div class="td-header-sp-rec">
+                
+<div class="td-header-ad-wrap  td-ad-m td-ad-tp td-ad-p">
+    <div class="td-a-rec td-a-rec-id-header  "><div class="g g-1"><div class="g-single a-3"><a class="gofollow" data-track="MywxLDEsNjA=" href="https://www.gougequalityroofing.com/"><img src="https://www.sciotopost.com/wp-content/uploads/2025/07/Shop-Banner-5ft-x-10ft.png" /></a></div></div></div>
+
+</div>            </div>
+        </div>
+    </div>
+</div>
+    <div class="td-container td-post-template-default">
+        <div class="td-container-border">
+            <div class="td-pb-row">
+                                            <div class="td-pb-span8 td-main-content" role="main">
+                                <div class="td-ss-main-content">
+                                    
+
+    <article id="post-423924" class="post-423924 post type-post status-publish format-standard has-post-thumbnail hentry category-news" itemscope itemtype="https://schema.org/Article">
+        <div class="td-post-header td-pb-padding-side">
+            <div class="entry-crumbs"><span><a title="" class="entry-crumb" href="https://www.sciotopost.com/">Home</a></span> <i class="td-icon-right td-bread-sep"></i> <span><a title="View all posts in News" class="entry-crumb" href="https://www.sciotopost.com/category/news/">News</a></span> <i class="td-icon-right td-bread-sep td-bred-no-url-last"></i> <span class="td-bred-no-url-last">Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway</span></div>
+            <ul class="td-category"><li class="entry-category"><a  href="https://www.sciotopost.com/category/news/">News</a></li></ul>
+            <header>
+                <h1 class="entry-title">Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway</h1>
+
+                
+
+                <div class="meta-info">
+
+                    <div class="td-post-author-name"><div class="td-author-by">By</div> <a href="https://www.sciotopost.com/profile/jeremy/">Jeremy Newman</a><div class="td-author-line"> - </div> </div>                    <span class="td-post-date"><time class="entry-date updated td-module-date" datetime="2024-04-15T16:31:57+00:00" >04/15/2024</time></span>                                        <div class="td-post-comments"><a href="https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/#respond"><i class="td-icon-comments"></i>0</a></div>                </div>
+            </header>
+
+
+        </div>
+
+        <div class="td-post-sharing td-post-sharing-top td-pb-padding-side"><span class="td-post-share-title">SHARE</span>
+				<div class="td-default-sharing td-with-like">
+		            <a class="td-social-sharing-buttons td-social-facebook" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.sciotopost.com%2Fdeadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway%2F" onclick="window.open(this.href, 'mywin','left=50,top=50,width=600,height=350,toolbar=0'); return false;"><div class="td-sp td-sp-facebook"></div><div class="td-social-but-text">Facebook</div></a>
+		            <a class="td-social-sharing-buttons td-social-twitter" href="https://twitter.com/intent/tweet?text=Deadly+Horse+Disease+Outbreak+Strikes+Two+Ohio+Counties%3A+Lorain+and+Pickaway&url=https%3A%2F%2Fwww.sciotopost.com%2Fdeadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway%2F&via=sciotopost"  ><div class="td-sp td-sp-twitter"></div><div class="td-social-but-text">Twitter</div></a>
+		            <a class="td-social-sharing-buttons td-social-google" href="https://plus.google.com/share?url=https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/" onclick="window.open(this.href, 'mywin','left=50,top=50,width=600,height=350,toolbar=0'); return false;"><div class="td-sp td-sp-googleplus"></div></a>
+		            <a class="td-social-sharing-buttons td-social-pinterest" href="https://pinterest.com/pin/create/button/?url=https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/&amp;media=https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg" onclick="window.open(this.href, 'mywin','left=50,top=50,width=600,height=350,toolbar=0'); return false;"><div class="td-sp td-sp-pinterest"></div></a>
+	                <a class="td-social-sharing-buttons td-social-whatsapp" href="whatsapp://send?text=Deadly+Horse+Disease+Outbreak+Strikes+Two+Ohio+Counties%3A+Lorain+and+Pickaway%20-%20https%3A%2F%2Fwww.sciotopost.com%2Fdeadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway%2F" ><div class="td-sp td-sp-whatsapp"></div></a>
+	                <div class="clearfix"></div>
+	            </div><div class="td-classic-sharing"><ul><li class="td-classic-facebook"><iframe frameBorder="0" src="https://www.facebook.com/plugins/like.php?href=https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/&amp;layout=button_count&amp;show_faces=false&amp;width=105&amp;action=like&amp;colorscheme=light&amp;height=21" style="border:none; overflow:hidden; width:105px; height:21px; background-color:transparent;"></iframe></li><li class="td-classic-twitter"><a href="https://twitter.com/share" class="twitter-share-button" data-url="https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/" data-text="Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway" data-via="" data-lang="en">tweet</a> <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script></li></ul></div></div>
+
+        <div class="td-post-content td-pb-padding-side">
+
+        <div class="td-post-featured-image"><figure><a href="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg" data-caption="Trot Four Human Horse Hoof Sand Legs Western"><img width="640" height="427" class="entry-thumb td-modal-image" src="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594-640x427.jpg" srcset="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594-640x427.jpg 640w, https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594-300x200.jpg 300w, https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594-768x512.jpg 768w, https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594-630x420.jpg 630w, https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594-681x454.jpg 681w, https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg 960w" sizes="(max-width: 640px) 100vw, 640px" alt="" title="Trot Four Human Horse Hoof Sand Legs Western"/></a><figcaption class="wp-caption-text">Trot Four Human Horse Hoof Sand Legs Western</figcaption></figure></div>
+        
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="576" src="https://www.sciotopost.com/wp-content/uploads/2024/01/sciPost10-13POSTCARD-1024x576.png" alt="" class="wp-image-420156" srcset="https://www.sciotopost.com/wp-content/uploads/2024/01/sciPost10-13POSTCARD-1024x576.png 1024w, https://www.sciotopost.com/wp-content/uploads/2024/01/sciPost10-13POSTCARD-300x169.png 300w, https://www.sciotopost.com/wp-content/uploads/2024/01/sciPost10-13POSTCARD-768x432.png 768w, https://www.sciotopost.com/wp-content/uploads/2024/01/sciPost10-13POSTCARD-747x420.png 747w, https://www.sciotopost.com/wp-content/uploads/2024/01/sciPost10-13POSTCARD-640x360.png 640w, https://www.sciotopost.com/wp-content/uploads/2024/01/sciPost10-13POSTCARD-681x383.png 681w, https://www.sciotopost.com/wp-content/uploads/2024/01/sciPost10-13POSTCARD.png 1280w" sizes="(max-width: 1024px) 100vw, 1024px" /></figure>
+
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-layout="in-article"
+     data-ad-format="fluid"
+     data-ad-client="ca-pub-3467218628382211"
+     data-ad-slot="6752572111"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+
+
+<p>In a concerning development for Ohio&#8217;s equine community, cases of Equine Herpesvirus-1 (EHV-1) have been confirmed on two premises, one each in Lorain and Pickaway counties.</p>
+
+
+
+<p>The outbreak in Lorain County originated from a small boarding facility where three horses tested positive for EHV-1 after exhibiting neurological symptoms. Tragically, two of the afflicted horses had to be euthanized due to the severity of their condition. However, efforts are underway to treat the third horse, which remains alive. To prevent further spread, eleven horses at the facility have been placed under quarantine.</p>
+
+
+
+<p>Meanwhile, in Pickaway County, a 3-year-old Standardbred filly at a training facility displayed neurological signs on March 8 and was euthanized the following day. Laboratory tests later confirmed the presence of EHV-1. Quarantine measures have been implemented in one barn on the premises, with 35 horses identified as potentially exposed.</p><div class="exactmetrics-inline-popular-posts exactmetrics-inline-popular-posts-beta exactmetrics-popular-posts-styled" ><div class="exactmetrics-inline-popular-posts-image"><img src="https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-300x200.jpg" srcset=" https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-300x200.jpg 300w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-1024x683.jpg 1024w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-768x512.jpg 768w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-1536x1024.jpg 1536w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-630x420.jpg 630w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-537x360.jpg 537w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-640x427.jpg 640w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-681x454.jpg 681w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1.jpg 1800w " alt="Circleville and Franklin County Officers Honored for Heroic Response after Woman Found Leaning Over Bridge" /></div><div class="exactmetrics-inline-popular-posts-text"><span class="exactmetrics-inline-popular-posts-label" >Trending</span><div class="exactmetrics-inline-popular-posts-post"><a class="exactmetrics-inline-popular-posts-title"  href="https://www.sciotopost.com/circleville-and-franklin-county-officers-honored-for-heroic-response-after-woman-found-leaning-over-bridge/">Circleville and Franklin County Officers Honored for Heroic Response after Woman Found Leaning Over Bridge</a></div></div></div><p></p>
+
+
+
+<p>The Equine Disease Communication Center (EDCC) Health Watch program, a part of the Equine Network marketing initiative, has been actively monitoring and disseminating verified equine disease reports, including those related to EHV-1 outbreaks. Supported by industry donations, the EDCC strives to provide transparent access to critical infectious disease information within the equine community.</p>
+
+
+
+<p>EHV-1, a highly contagious herpesvirus, can manifest in various forms, including respiratory ailments, abortion in pregnant mares, and Equine Herpesvirus Myeloencephalopathy (EHM), which affects the nervous system.</p>
+
+
+
+<p>Early detection of EHV-1 infection is challenging, as initial symptoms may include fever, cough, decreased appetite, and depression. Pregnant mares may exhibit no signs before late-term abortions occur. Horses with EHM may initially display fever and respiratory issues before neurological symptoms such as incoordination and paralysis develop.</p>
+
+
+
+<p>The virus spreads easily through direct contact, contaminated equipment, or contact with individuals who have been in contact with infected horses. While current vaccines may reduce viral shedding, they do not offer complete protection against neurological EHV-1. Therefore, adhering to stringent biosecurity measures and preventive practices is essential for minimizing disease transmission and safeguarding equine health.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" loading="lazy" width="976" height="561" src="https://www.sciotopost.com/wp-content/uploads/2024/04/IMG_1277.jpg" alt="" class="wp-image-423797" srcset="https://www.sciotopost.com/wp-content/uploads/2024/04/IMG_1277.jpg 976w, https://www.sciotopost.com/wp-content/uploads/2024/04/IMG_1277-300x172.jpg 300w, https://www.sciotopost.com/wp-content/uploads/2024/04/IMG_1277-768x441.jpg 768w, https://www.sciotopost.com/wp-content/uploads/2024/04/IMG_1277-731x420.jpg 731w, https://www.sciotopost.com/wp-content/uploads/2024/04/IMG_1277-640x368.jpg 640w, https://www.sciotopost.com/wp-content/uploads/2024/04/IMG_1277-681x391.jpg 681w" sizes="(max-width: 976px) 100vw, 976px" /></figure>
+
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-layout="in-article"
+     data-ad-format="fluid"
+     data-ad-client="ca-pub-3467218628382211"
+     data-ad-slot="6752572111"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-layout="in-article"
+     data-ad-format="fluid"
+     data-ad-client="ca-pub-3467218628382211"
+     data-ad-slot="6752572111"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+<!-- Speed Sense for AdSense WordPress Plugin: https://wordpress.org/plugins/speed-sense/ -->
+<div id="ssp1" style="float:left;margin:10px 10px 10px 0;max-width:336px;width:100%;">
+<ins class="adsbygoogle" id="adsgoogle1" style="display: inline-block; width: 100%; height: 280px"  data-ad-client="ca-pub-8565354666614618" data-ad-slot="5983574138"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+
+<div style="font-size:0px;height:0px;line-height:0px;margin:0;padding:0;clear:both"></div>        </div>
+
+
+        <footer>
+                        
+            <div class="td-post-source-tags td-pb-padding-side">
+                                            </div>
+
+            <div class="td-post-sharing td-post-sharing-bottom td-pb-padding-side"><span class="td-post-share-title">SHARE</span>
+            <div class="td-default-sharing td-with-like">
+	            <a class="td-social-sharing-buttons td-social-facebook" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.sciotopost.com%2Fdeadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway%2F" onclick="window.open(this.href, 'mywin','left=50,top=50,width=600,height=350,toolbar=0'); return false;"><div class="td-sp td-sp-facebook"></div><div class="td-social-but-text">Facebook</div></a>
+	            <a class="td-social-sharing-buttons td-social-twitter" href="https://twitter.com/intent/tweet?text=Deadly+Horse+Disease+Outbreak+Strikes+Two+Ohio+Counties%3A+Lorain+and+Pickaway&url=https%3A%2F%2Fwww.sciotopost.com%2Fdeadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway%2F&via=sciotopost"><div class="td-sp td-sp-twitter"></div><div class="td-social-but-text">Twitter</div></a>
+	            <a class="td-social-sharing-buttons td-social-google" href="https://plus.google.com/share?url=https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/" onclick="window.open(this.href, 'mywin','left=50,top=50,width=600,height=350,toolbar=0'); return false;"><div class="td-sp td-sp-googleplus"></div></a>
+	            <a class="td-social-sharing-buttons td-social-pinterest" href="https://pinterest.com/pin/create/button/?url=https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/&amp;media=https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg" onclick="window.open(this.href, 'mywin','left=50,top=50,width=600,height=350,toolbar=0'); return false;"><div class="td-sp td-sp-pinterest"></div></a>
+                <a class="td-social-sharing-buttons td-social-whatsapp" href="whatsapp://send?text=Deadly+Horse+Disease+Outbreak+Strikes+Two+Ohio+Counties%3A+Lorain+and+Pickaway%20-%20https%3A%2F%2Fwww.sciotopost.com%2Fdeadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway%2F" ><div class="td-sp td-sp-whatsapp"></div></a>
+                <div class="clearfix"></div>
+            </div><div class="td-classic-sharing"><ul><li class="td-classic-facebook"><iframe frameBorder="0" src="https://www.facebook.com/plugins/like.php?href=https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/&amp;layout=button_count&amp;show_faces=false&amp;width=105&amp;action=like&amp;colorscheme=light&amp;height=21" style="border:none; overflow:hidden; width:105px; height:21px; background-color:transparent;"></iframe></li><li class="td-classic-twitter"><a href="https://twitter.com/share" class="twitter-share-button" data-url="https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/" data-text="Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway" data-via="" data-lang="en">tweet</a> <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script></li></ul></div></div>            <div class="td-block-row td-post-next-prev"><div class="td-block-span6 td-post-prev-post"><div class="td-post-next-prev-content"><span>Previous article</span><a href="https://www.sciotopost.com/circleville-overdose-call-ends-in-drug-trafficking-charges/">Circleville &#8211; Overdose Call Ends in Drug Trafficking Charges</a></div></div><div class="td-next-prev-separator"></div><div class="td-block-span6 td-post-next-post"><div class="td-post-next-prev-content"><span>Next article</span><a href="https://www.sciotopost.com/pickaway-county-roundabout-planned-at-busy-intersection-in-ashville/">Pickaway County &#8211; Roundabout Planned at Busy Intersection in Ashville</a></div></div></div>            <div class="author-box-wrap"><a href="https://www.sciotopost.com/profile/jeremy/"><img alt='' src='https://secure.gravatar.com/avatar/08bcdf324bbe32f48a8101cad4ba8fa1?s=96&#038;r=g' srcset='https://secure.gravatar.com/avatar/08bcdf324bbe32f48a8101cad4ba8fa1?s=192&#038;r=g 2x' class='avatar avatar-96 photo' height='96' width='96' loading='lazy' decoding='async'/></a><div class="desc"><div class="td-author-name vcard author"><span class="fn"><a href="https://www.sciotopost.com/profile/jeremy/">Jeremy Newman</a></span></div><div class="td-author-description">Circleville resident for 5 years, born and raised in Maine.  love buckeyes and Ohio</div><div class="td-author-social"></div><div class="clearfix"></div></div></div>	        <span style="display: none;" itemprop="author" itemscope itemtype="https://schema.org/Person"><meta itemprop="name" content="Jeremy Newman"></span><meta itemprop="datePublished" content="2024-04-15T16:31:57+00:00"><meta itemprop="dateModified" content="2024-04-15T16:32:45-04:00"><meta itemscope itemprop="mainEntityOfPage" itemType="https://schema.org/WebPage" itemid="https://www.sciotopost.com/deadly-horse-disease-outbreak-strikes-two-ohio-counties-lorain-and-pickaway/"/><span style="display: none;" itemprop="publisher" itemscope itemtype="https://schema.org/Organization"><span style="display: none;" itemprop="logo" itemscope itemtype="https://schema.org/ImageObject"><meta itemprop="url" content="http://www.sciotopost.com/wp-content/uploads/2017/07/SciotoPostLogo-1.png"></span><meta itemprop="name" content="Scioto Post"></span><meta itemprop="headline " content="Deadly Horse Disease Outbreak Strikes Two Ohio Counties: Lorain and Pickaway"><span style="display: none;" itemprop="image" itemscope itemtype="https://schema.org/ImageObject"><meta itemprop="url" content="https://www.sciotopost.com/wp-content/uploads/2021/09/Trot-Four-Human-Horse-Hoof-Sand-Legs-Western-3449594.jpg"><meta itemprop="width" content="960"><meta itemprop="height" content="640"></span>        </footer>
+
+    </article> <!-- /.post -->
+
+    <script>var block_td_uid_3_690f0579b3021 = new tdBlock();
+block_td_uid_3_690f0579b3021.id = "td_uid_3_690f0579b3021";
+block_td_uid_3_690f0579b3021.atts = '{"limit":3,"sort":"","post_ids":"","tag_slug":"","autors_id":"","installed_post_types":"","category_id":"","category_ids":"","custom_title":"","custom_url":"","show_child_cat":"","sub_cat_ajax":"","ajax_pagination":"next_prev","header_color":"","header_text_color":"","ajax_pagination_infinite_stop":"","td_column_number":3,"td_ajax_preloading":"","td_ajax_filter_type":"td_custom_related","td_ajax_filter_ids":"","td_filter_default_txt":"All","color_preset":"","border_top":"","class":"td_uid_3_690f0579b3021_rand","el_class":"","offset":"","css":"","tdc_css":"","tdc_css_class":"td_uid_3_690f0579b3021_rand","live_filter":"cur_post_same_categories","live_filter_cur_post_id":423924,"live_filter_cur_post_author":"5","block_template_id":""}';
+block_td_uid_3_690f0579b3021.td_column_number = "3";
+block_td_uid_3_690f0579b3021.block_type = "td_block_related_posts";
+block_td_uid_3_690f0579b3021.post_count = "3";
+block_td_uid_3_690f0579b3021.found_posts = "27003";
+block_td_uid_3_690f0579b3021.header_color = "";
+block_td_uid_3_690f0579b3021.ajax_pagination_infinite_stop = "";
+block_td_uid_3_690f0579b3021.max_num_pages = "9001";
+tdBlocksArray.push(block_td_uid_3_690f0579b3021);
+</script><div class="td_block_wrap td_block_related_posts td_uid_3_690f0579b3021_rand td_with_ajax_pagination td-pb-border-top td_block_template_1"  data-td-block-uid="td_uid_3_690f0579b3021" ><h4 class="td-related-title"><a id="td_uid_4_690f0579e22b1" class="td-related-left td-cur-simple-item" data-td_filter_value="" data-td_block_id="td_uid_3_690f0579b3021" href="#">RELATED ARTICLES</a><a id="td_uid_5_690f0579e22b5" class="td-related-right" data-td_filter_value="td_related_more_from_author" data-td_block_id="td_uid_3_690f0579b3021" href="#">MORE FROM AUTHOR</a></h4><div id=td_uid_3_690f0579b3021 class="td_block_inner">
+
+	<div class="td-related-row">
+
+	<div class="td-related-span4">
+
+        <div class="td_module_related_posts td-animation-stack td_mod_related_posts">
+            <div class="td-module-image">
+                <div class="td-module-thumb"><a href="https://www.sciotopost.com/end-of-an-era-farmers-almanac-publishes-its-final-edition-after-208-years/" rel="bookmark" title="End of an Era: Farmers’ Almanac Publishes Its Final Edition After 208 Years"><img width="238" height="178" class="entry-thumb" src="https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-238x178.jpg" srcset="https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-238x178.jpg 238w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-300x225.jpg 300w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-1024x767.jpg 1024w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-768x575.jpg 768w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-561x420.jpg 561w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-80x60.jpg 80w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-100x75.jpg 100w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-180x135.jpg 180w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-640x479.jpg 640w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-681x510.jpg 681w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200.jpg 1200w" sizes="(max-width: 238px) 100vw, 238px" alt="" title="End of an Era: Farmers’ Almanac Publishes Its Final Edition After 208 Years"/></a></div>                <a href="https://www.sciotopost.com/category/news/" class="td-post-category">News</a>            </div>
+            <div class="item-details">
+                <h3 class="entry-title td-module-title"><a href="https://www.sciotopost.com/end-of-an-era-farmers-almanac-publishes-its-final-edition-after-208-years/" rel="bookmark" title="End of an Era: Farmers’ Almanac Publishes Its Final Edition After 208 Years">End of an Era: Farmers’ Almanac Publishes Its Final Edition After 208 Years</a></h3>            </div>
+        </div>
+        
+	</div> <!-- ./td-related-span4 -->
+
+	<div class="td-related-span4">
+
+        <div class="td_module_related_posts td-animation-stack td_mod_related_posts">
+            <div class="td-module-image">
+                <div class="td-module-thumb"><a href="https://www.sciotopost.com/circleville-tigers-ride-momentum-into-playoffs-face-defending-state-champs-indian-valley/" rel="bookmark" title="Circleville Tigers Ride Momentum Into Playoffs, Face Defending State Champs Indian Valley"><img width="238" height="178" class="entry-thumb" src="https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-238x178.png" srcset="https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-238x178.png 238w, https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-80x60.png 80w, https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-100x75.png 100w, https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-180x135.png 180w" sizes="(max-width: 238px) 100vw, 238px" alt="" title="Circleville Tigers Ride Momentum Into Playoffs, Face Defending State Champs Indian Valley"/></a></div>                <a href="https://www.sciotopost.com/category/news/" class="td-post-category">News</a>            </div>
+            <div class="item-details">
+                <h3 class="entry-title td-module-title"><a href="https://www.sciotopost.com/circleville-tigers-ride-momentum-into-playoffs-face-defending-state-champs-indian-valley/" rel="bookmark" title="Circleville Tigers Ride Momentum Into Playoffs, Face Defending State Champs Indian Valley">Circleville Tigers Ride Momentum Into Playoffs, Face Defending State Champs Indian Valley</a></h3>            </div>
+        </div>
+        
+	</div> <!-- ./td-related-span4 -->
+
+	<div class="td-related-span4">
+
+        <div class="td_module_related_posts td-animation-stack td_mod_related_posts">
+            <div class="td-module-image">
+                <div class="td-module-thumb"><a href="https://www.sciotopost.com/circleville-and-franklin-county-officers-honored-for-heroic-response-after-woman-found-leaning-over-bridge/" rel="bookmark" title="Circleville and Franklin County Officers Honored for Heroic Response after Woman Found Leaning Over Bridge"><img width="238" height="178" class="entry-thumb" src="https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-238x178.jpg" srcset="https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-238x178.jpg 238w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-80x60.jpg 80w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-100x75.jpg 100w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-180x135.jpg 180w" sizes="(max-width: 238px) 100vw, 238px" alt="" title="Circleville and Franklin County Officers Honored for Heroic Response after Woman Found Leaning Over Bridge"/></a></div>                <a href="https://www.sciotopost.com/category/news/" class="td-post-category">News</a>            </div>
+            <div class="item-details">
+                <h3 class="entry-title td-module-title"><a href="https://www.sciotopost.com/circleville-and-franklin-county-officers-honored-for-heroic-response-after-woman-found-leaning-over-bridge/" rel="bookmark" title="Circleville and Franklin County Officers Honored for Heroic Response after Woman Found Leaning Over Bridge">Circleville and Franklin County Officers Honored for Heroic Response after Woman Found Leaning Over Bridge</a></h3>            </div>
+        </div>
+        
+	</div> <!-- ./td-related-span4 --></div><!--./row-fluid--></div><div class="td-next-prev-wrap"><a href="#" class="td-ajax-prev-page ajax-page-disabled" id="prev-page-td_uid_3_690f0579b3021" data-td_block_id="td_uid_3_690f0579b3021"><i class="td-icon-font td-icon-menu-left"></i></a><a href="#"  class="td-ajax-next-page" id="next-page-td_uid_3_690f0579b3021" data-td_block_id="td_uid_3_690f0579b3021"><i class="td-icon-font td-icon-menu-right"></i></a></div></div> <!-- ./block -->
+	<div class="comments" id="comments">
+            </div> <!-- /.content -->
+                                </div>
+                            </div>
+                            <div class="td-pb-span4 td-main-sidebar" role="complementary">
+                                <div class="td-ss-main-sidebar">
+                                    <aside class="td_block_template_1 widget widget_block"><a href="https://waynesbuildingsuppy.com"><img decoding="async" src="https://www.sciotopost.com/wp-content/uploads/2025/10/wayne-ad-2.png"></a></aside><aside class="td_block_template_1 widget widget_text">			<div class="textwidget"><p><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script><br />
+<!-- KG Viral Bottom --><br />
+<ins class="adsbygoogle" style="display: inline-block; width: 336px; height: 280px;" data-ad-client="ca-pub-3467218628382211" data-ad-slot="5231862355"></ins><br />
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></p>
+</div>
+		</aside><aside class="td_block_template_1 widget widget_text">			<div class="textwidget"><p><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script><br />
+<!-- KG Viral Bottom --><br />
+<ins class="adsbygoogle" style="display: inline-block; width: 336px; height: 280px;" data-ad-client="ca-pub-3467218628382211" data-ad-slot="5231862355"></ins><br />
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></p>
+</div>
+		</aside><aside class="td_block_template_1 widget widget_text"><h4 class="block-title"><span>click here</span></h4>			<div class="textwidget"><p><iframe loading="lazy" src="https://player.radioforge.com/v2/shoutcast.html?radiolink=http://s7.myradiostream.com:5726/&amp;radiotype=shoutcast&amp;bcolor=FFFFFF&amp;image=http://www.sciotopost.com/wp-content/uploads/2018/01/RTR.png&amp;facebook=https://www.facebook.com/RoundtownRadio/&amp;twitter=https://twitter.com/roundtownradio&amp;title=Roundtown Radio from Scioto Post&amp;artist=" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe></p>
+</div>
+		</aside>                                </div>
+                            </div>
+                                    </div> <!-- /.td-pb-row -->
+        </div>
+    </div> <!-- /.td-container -->
+
+    <!-- Instagram -->
+    
+
+    <!-- Footer -->
+    <div class="td-footer-container td-container">
+
+    <div class="td-pb-row">
+        <div class="td-pb-span12">
+                    </div>
+    </div>
+
+    <div class="td-pb-row">
+        <div class="td-pb-span4">
+            <div class="td-footer-info td-pb-padding-side"><div class="footer-logo-wrap"><a href="https://www.sciotopost.com/"><img class="td-retina-data" src="https://www.sciotopost.com/wp-content/uploads/2017/07/SciotoPostLogoInverse-300x46.png" data-retina="http://www.sciotopost.com/wp-content/uploads/2017/07/SciotoPostLogoInverse-300x46.png" alt="" title="" /></a></div><div class="footer-text-wrap">The Scioto Post reports the latest local news.<div class="footer-email-wrap">Contact us: <a href="/cdn-cgi/l/email-protection#c5aba0b2b685b6a6acaab1aab5aab6b1eba6aaa8"><span class="__cf_email__" data-cfemail="d1bfb4a6a291a2b2b8bea5bea1bea2a5ffb2bebc">[email&#160;protected]</span></a></div></div><div class="footer-social-wrap td-social-style2">
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://facebook.com/sciotopost" title="Facebook">
+                <i class="td-icon-font td-icon-facebook"></i>
+            </a>
+        </span>
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://instagram.com/sciotopost43113" title="Instagram">
+                <i class="td-icon-font td-icon-instagram"></i>
+            </a>
+        </span>
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://twitter.com/sciotopost" title="Twitter">
+                <i class="td-icon-font td-icon-twitter"></i>
+            </a>
+        </span>
+        <span class="td-social-icon-wrap">
+            <a target="_blank" href="https://youtube.com/sciotopost" title="Youtube">
+                <i class="td-icon-font td-icon-youtube"></i>
+            </a>
+        </span></div></div>        </div>
+
+        <div class="td-pb-span4">
+            <div class="td_block_wrap td_block_7 td_uid_7_690f0579e35bc_rand td_block_template_1"  data-td-block-uid="td_uid_7_690f0579e35bc" ><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>var block_td_uid_7_690f0579e35bc = new tdBlock();
+block_td_uid_7_690f0579e35bc.id = "td_uid_7_690f0579e35bc";
+block_td_uid_7_690f0579e35bc.atts = '{"limit":3,"sort":"","post_ids":"","tag_slug":"","autors_id":"","installed_post_types":"","category_id":"","category_ids":"","custom_title":"EVEN MORE NEWS","custom_url":"","show_child_cat":"","sub_cat_ajax":"","ajax_pagination":"","header_color":"","header_text_color":"","ajax_pagination_infinite_stop":"","td_column_number":1,"td_ajax_preloading":"","td_ajax_filter_type":"","td_ajax_filter_ids":"","td_filter_default_txt":"All","color_preset":"","border_top":"no_border_top","class":"td_uid_7_690f0579e35bc_rand","el_class":"","offset":"","css":"","tdc_css":"","tdc_css_class":"td_uid_7_690f0579e35bc_rand","live_filter":"","live_filter_cur_post_id":"","live_filter_cur_post_author":"","block_template_id":""}';
+block_td_uid_7_690f0579e35bc.td_column_number = "1";
+block_td_uid_7_690f0579e35bc.block_type = "td_block_7";
+block_td_uid_7_690f0579e35bc.post_count = "3";
+block_td_uid_7_690f0579e35bc.found_posts = "28446";
+block_td_uid_7_690f0579e35bc.header_color = "";
+block_td_uid_7_690f0579e35bc.ajax_pagination_infinite_stop = "";
+block_td_uid_7_690f0579e35bc.max_num_pages = "9482";
+tdBlocksArray.push(block_td_uid_7_690f0579e35bc);
+</script><h4 class="block-title"><span>EVEN MORE NEWS</span></h4><div id=td_uid_7_690f0579e35bc class="td_block_inner">
+
+	<div class="td-block-span12">
+
+        <div class="td_module_6 td_module_wrap td-animation-stack">
+
+        <div class="td-module-thumb"><a href="https://www.sciotopost.com/end-of-an-era-farmers-almanac-publishes-its-final-edition-after-208-years/" rel="bookmark" title="End of an Era: Farmers’ Almanac Publishes Its Final Edition After 208 Years"><img width="100" height="75" class="entry-thumb" src="https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-100x75.jpg" srcset="https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-100x75.jpg 100w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-300x225.jpg 300w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-1024x767.jpg 1024w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-768x575.jpg 768w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-561x420.jpg 561w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-80x60.jpg 80w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-180x135.jpg 180w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-238x178.jpg 238w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-640x479.jpg 640w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200-681x510.jpg 681w, https://www.sciotopost.com/wp-content/uploads/2025/11/s-l1200.jpg 1200w" sizes="(max-width: 100px) 100vw, 100px" alt="" title="End of an Era: Farmers’ Almanac Publishes Its Final Edition After 208 Years"/></a></div>
+        <div class="item-details">
+            <h3 class="entry-title td-module-title"><a href="https://www.sciotopost.com/end-of-an-era-farmers-almanac-publishes-its-final-edition-after-208-years/" rel="bookmark" title="End of an Era: Farmers’ Almanac Publishes Its Final Edition After 208 Years">End of an Era: Farmers’ Almanac Publishes Its Final Edition After...</a></h3>            <div class="meta-info">
+                                                <span class="td-post-date"><time class="entry-date updated td-module-date" datetime="2025-11-07T19:43:32+00:00" >11/07/2025</time></span>                            </div>
+        </div>
+
+        </div>
+
+        
+	</div> <!-- ./td-block-span12 -->
+
+	<div class="td-block-span12">
+
+        <div class="td_module_6 td_module_wrap td-animation-stack">
+
+        <div class="td-module-thumb"><a href="https://www.sciotopost.com/circleville-tigers-ride-momentum-into-playoffs-face-defending-state-champs-indian-valley/" rel="bookmark" title="Circleville Tigers Ride Momentum Into Playoffs, Face Defending State Champs Indian Valley"><img width="100" height="75" class="entry-thumb" src="https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-100x75.png" srcset="https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-100x75.png 100w, https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-80x60.png 80w, https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-180x135.png 180w, https://www.sciotopost.com/wp-content/uploads/2025/11/Screenshot-2025-11-07-162300-238x178.png 238w" sizes="(max-width: 100px) 100vw, 100px" alt="" title="Circleville Tigers Ride Momentum Into Playoffs, Face Defending State Champs Indian Valley"/></a></div>
+        <div class="item-details">
+            <h3 class="entry-title td-module-title"><a href="https://www.sciotopost.com/circleville-tigers-ride-momentum-into-playoffs-face-defending-state-champs-indian-valley/" rel="bookmark" title="Circleville Tigers Ride Momentum Into Playoffs, Face Defending State Champs Indian Valley">Circleville Tigers Ride Momentum Into Playoffs, Face Defending State Champs Indian...</a></h3>            <div class="meta-info">
+                                                <span class="td-post-date"><time class="entry-date updated td-module-date" datetime="2025-11-07T17:23:18+00:00" >11/07/2025</time></span>                            </div>
+        </div>
+
+        </div>
+
+        
+	</div> <!-- ./td-block-span12 -->
+
+	<div class="td-block-span12">
+
+        <div class="td_module_6 td_module_wrap td-animation-stack">
+
+        <div class="td-module-thumb"><a href="https://www.sciotopost.com/circleville-and-franklin-county-officers-honored-for-heroic-response-after-woman-found-leaning-over-bridge/" rel="bookmark" title="Circleville and Franklin County Officers Honored for Heroic Response after Woman Found Leaning Over Bridge"><img width="100" height="75" class="entry-thumb" src="https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-100x75.jpg" srcset="https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-100x75.jpg 100w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-80x60.jpg 80w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-180x135.jpg 180w, https://www.sciotopost.com/wp-content/uploads/2025/11/577440050_1263350302504129_7542897379627854925_n-1-238x178.jpg 238w" sizes="(max-width: 100px) 100vw, 100px" alt="" title="Circleville and Franklin County Officers Honored for Heroic Response after Woman Found Leaning Over Bridge"/></a></div>
+        <div class="item-details">
+            <h3 class="entry-title td-module-title"><a href="https://www.sciotopost.com/circleville-and-franklin-county-officers-honored-for-heroic-response-after-woman-found-leaning-over-bridge/" rel="bookmark" title="Circleville and Franklin County Officers Honored for Heroic Response after Woman Found Leaning Over Bridge">Circleville and Franklin County Officers Honored for Heroic Response after Woman...</a></h3>            <div class="meta-info">
+                                                <span class="td-post-date"><time class="entry-date updated td-module-date" datetime="2025-11-07T17:10:32+00:00" >11/07/2025</time></span>                            </div>
+        </div>
+
+        </div>
+
+        
+	</div> <!-- ./td-block-span12 --></div></div> <!-- ./block -->        </div>
+
+        <div class="td-pb-span4">
+            <div class="td_block_wrap td_block_popular_categories td_uid_8_690f0579e9be8_rand widget widget_categories td-pb-border-top td_block_template_1"  data-td-block-uid="td_uid_8_690f0579e9be8" ><h4 class="block-title"><span>POPULAR CATEGORY</span></h4><ul class="td-pb-padding-side"><li><a href="https://www.sciotopost.com/category/news/">News<span class="td-cat-no">27004</span></a></li><li><a href="https://www.sciotopost.com/category/passings/">Passings<span class="td-cat-no">785</span></a></li><li><a href="https://www.sciotopost.com/category/education/">Schools &amp; Education<span class="td-cat-no">98</span></a></li><li><a href="https://www.sciotopost.com/category/press-releases/">Press Releases<span class="td-cat-no">90</span></a></li><li><a href="https://www.sciotopost.com/category/crime/">Crime<span class="td-cat-no">85</span></a></li><li><a href="https://www.sciotopost.com/category/court/">Court<span class="td-cat-no">69</span></a></li><li><a href="https://www.sciotopost.com/category/weather/">Weather<span class="td-cat-no">69</span></a></li></ul></div> <!-- ./block -->        </div>
+    </div>
+</div>
+
+    <!-- Sub Footer -->
+            <div class="td-sub-footer-container td-container td-container-border ">
+            <div class="td-pb-row">
+                <div class="td-pb-span8 td-sub-footer-menu">
+                    <div class="td-pb-padding-side">
+                        <div class="menu-td-demo-footer-menu-container"><ul id="menu-td-demo-footer-menu" class="td-subfooter-menu"><li id="menu-item-46" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-first td-menu-item td-normal-menu menu-item-46"><a href="#">Disclaimer</a></li>
+<li id="menu-item-47" class="menu-item menu-item-type-custom menu-item-object-custom td-menu-item td-normal-menu menu-item-47"><a href="#">Privacy</a></li>
+<li id="menu-item-48" class="menu-item menu-item-type-custom menu-item-object-custom td-menu-item td-normal-menu menu-item-48"><a href="http://ads.sciotopost.com">Advertisement</a></li>
+<li id="menu-item-49" class="menu-item menu-item-type-custom menu-item-object-custom td-menu-item td-normal-menu menu-item-49"><a href="/contact">Contact Us</a></li>
+</ul></div>                    </div>
+                </div>
+
+                <div class="td-pb-span4 td-sub-footer-copy">
+                    <div class="td-pb-padding-side">
+                        &copy; 2017 Scioto Post, LLC                    </div>
+                </div>
+            </div>
+        </div>
+        </div><!--close td-outer-container-->
+</div><!--close td-outer-wrap-->
+
+<div style="clear:both;width:100%;text-align:center; font-size:11px; "><a target="_blank" title="WP Twitter Auto Publish" href="https://xyzscripts.com/wordpress-plugins/twitter-auto-publish/details" >WP Twitter Auto Publish</a> Powered By : <a target="_blank" title="PHP Scripts & Programs" href="http://www.xyzscripts.com" >XYZScripts.com</a></div>		<script>
+		( function ( body ) {
+			'use strict';
+			body.className = body.className.replace( /\btribe-no-js\b/, 'tribe-js' );
+		} )( document.body );
+		</script>
+		
+
+    <!--
+
+        Theme: Newsmag by tagDiv.com 2017
+        Version: 3.4 (rara)
+        Deploy mode: deploy
+        
+        uid: 690f0579efc3e
+    -->
+
+    <script> /* <![CDATA[ */var tribe_l10n_datatables = {"aria":{"sort_ascending":": activate to sort column ascending","sort_descending":": activate to sort column descending"},"length_menu":"Show _MENU_ entries","empty_table":"No data available in table","info":"Showing _START_ to _END_ of _TOTAL_ entries","info_empty":"Showing 0 to 0 of 0 entries","info_filtered":"(filtered from _MAX_ total entries)","zero_records":"No matching records found","search":"Search:","all_selected_text":"All items on this page were selected. ","select_all_link":"Select all pages","clear_selection":"Clear Selection.","pagination":{"all":"All","next":"Next","previous":"Previous"},"select":{"rows":{"0":"","_":": Selected %d rows","1":": Selected 1 row"}},"datepicker":{"dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesMin":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Prev","currentText":"Today","closeText":"Done","today":"Today","clear":"Clear"}};/* ]]> */ </script><script type='text/javascript' id='clicktrack-adrotate-js-extra'>
+/* <![CDATA[ */
+var click_object = {"ajax_url":"https:\/\/www.sciotopost.com\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-content/plugins/adrotate/library/jquery.adrotate.clicktracker.js' id='clicktrack-adrotate-js'></script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-content/plugins/awesome-weather/js/awesome-weather-widget-frontend.js?ver=1.1' id='awesome_weather-js'></script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-content/plugins/embedpress/assets/js/pdfobject.min.js?ver=3.8.2' id='embedpress-pdfobject-js'></script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-content/plugins/embedpress/assets/js/initplyr.js?ver=3.8.2' id='initplyr-js'></script>
+<script type='text/javascript' id='embedpress-front-js-extra'>
+/* <![CDATA[ */
+var eplocalize = {"ajaxurl":"https:\/\/www.sciotopost.com\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-content/plugins/embedpress/assets/js/front.js?ver=3.8.2' id='embedpress-front-js'></script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-content/plugins/embedpress/assets/js/documents-viewer-script.js?ver=3.8.2' id='embedpress_documents_viewer_script-js'></script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-content/themes/Newsmag/js/tagdiv_theme.js?ver=3.4' id='td-site-js'></script>
+<script type='text/javascript' src='https://www.sciotopost.com/wp-includes/js/comment-reply.min.js?ver=6.2.2' id='comment-reply-js'></script>
+
+<!-- JS generated by theme -->
+
+<script>
+    
+
+			
+				jQuery().ready(function () {
+					tdWeather.addItem({"block_uid":"td_top_weather_uid","location":"Circleville, Ohio","api_location":"Circleville","api_language":"en","today_icon":"clear-sky-n","today_icon_text":"clear sky","today_temp":[8.4,47.1],"today_humidity":99,"today_wind_speed":[2.1,1.3],"today_min":[8,46.3],"today_max":[8.8,47.8],"today_clouds":0,"current_unit":1,"forecast":[{"timestamp":1762707600,"day_temp":[5,40],"day_name":"Sun","owm_day_index":1},{"timestamp":1762794000,"day_temp":[-0,31],"day_name":"Mon","owm_day_index":2},{"timestamp":1762880400,"day_temp":[4,40],"day_name":"Tue","owm_day_index":3},{"timestamp":1762966800,"day_temp":[12,54],"day_name":"Wed","owm_day_index":4},{"timestamp":1763053200,"day_temp":[9,49],"day_name":"Thu","owm_day_index":5}],"api_key":"2b08ac14030ba455470237725275d7f8"});
+				});
+			
+			
+
+	
+
+		(function(){
+			var html_jquery_obj = jQuery('html');
+
+			if (html_jquery_obj.length && (html_jquery_obj.is('.ie8') || html_jquery_obj.is('.ie9'))) {
+
+				var path = 'https://www.sciotopost.com/wp-content/themes/Newsmag/style.css';
+
+				jQuery.get(path, function(data) {
+
+					var str_split_separator = '#td_css_split_separator';
+					var arr_splits = data.split(str_split_separator);
+					var arr_length = arr_splits.length;
+
+					if (arr_length > 1) {
+
+						var dir_path = 'https://www.sciotopost.com/wp-content/themes/Newsmag';
+						var splited_css = '';
+
+						for (var i = 0; i < arr_length; i++) {
+							if (i > 0) {
+								arr_splits[i] = str_split_separator + ' ' + arr_splits[i];
+							}
+							//jQuery('head').append('<style>' + arr_splits[i] + '</style>');
+
+							var formated_str = arr_splits[i].replace(/\surl\(\'(?!data\:)/gi, function regex_function(str) {
+								return ' url(\'' + dir_path + '/' + str.replace(/url\(\'/gi, '').replace(/^\s+|\s+$/gm,'');
+							});
+
+							splited_css += "<style>" + formated_str + "</style>";
+						}
+
+						var td_theme_css = jQuery('link#td-theme-css');
+
+						if (td_theme_css.length) {
+							td_theme_css.after(splited_css);
+						}
+					}
+				});
+			}
+		})();
+
+	
+	
+</script>
+
+
+<script>
+	$(document).ready(function() {
+		$('.sp_ad img').effect('bounce', 'slow');
+		setInterval(function(){
+			$('.sp_ad img').effect('bounce', 'slow');
+		}, 10000);
+	});
+</script>
+
+</body>
+</html>
+<!-- Dynamic page generated in 0.374 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2025-11-08 04:55:21 -->
+
+<!-- Compression = gzip -->

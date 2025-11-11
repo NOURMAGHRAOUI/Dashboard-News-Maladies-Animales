@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="fr-fr">
+<head>
+  
+
+  <script type="text/javascript">window.gdprAppliesGlobally=true;(function(){function a(e){if(!window.frames[e]){if(document.body&&document.body.firstChild){var t=document.body;var n=document.createElement("iframe");n.style.display="none";n.name=e;n.title=e;t.insertBefore(n,t.firstChild)}
+else{setTimeout(function(){a(e)},5)}}}function e(n,r,o,c,s){function e(e,t,n,a){if(typeof n!=="function"){return}if(!window[r]){window[r]=[]}var i=false;if(s){i=s(e,t,n)}if(!i){window[r].push({command:e,parameter:t,callback:n,version:a})}}e.stub=true;function t(a){if(!window[n]||window[n].stub!==true){return}if(!a.data){return}
+var i=typeof a.data==="string";var e;try{e=i?JSON.parse(a.data):a.data}catch(t){return}if(e[o]){var r=e[o];window[n](r.command,r.parameter,function(e,t){var n={};n[c]={returnValue:e,success:t,callId:r.callId};a.source.postMessage(i?JSON.stringify(n):n,"*")},r.version)}}
+if(typeof window[n]!=="function"){window[n]=e;if(window.addEventListener){window.addEventListener("message",t,false)}else{window.attachEvent("onmessage",t)}}}e("__tcfapi","__tcfapiBuffer","__tcfapiCall","__tcfapiReturn");a("__tcfapiLocator");(function(e){
+  var t=document.createElement("script");t.id="spcloader";t.type="text/javascript";t.async=true;t.src="https://sdk.privacy-center.org/"+e+"/loader.js?target="+document.location.hostname;t.charset="utf-8";var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(t,n)})("3e25ee67-bdca-4f9f-968e-ceb268310134")})();</script>
+
+  
+    <script type="text/javascript" src="/cms/js/kameleoon.js" async="true" fetchpriority="high"></script>
+    <script type="text/javascript" src="//lioprcduib.kameleoon.io/engine.js" async="true" fetchpriority="high"></script>
+
+
+  
+
+  
+  <!-- Google Tag Manager -->
+
+  
+<script>
+
+
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({"siteLanguage":"FR","atiEnable":true,"page":{"type":"Article","categorieGroupe":"Technique d\u0027\u00E9levage","accessibilite":"Gratuit","tags":[{"taxonomy":[],"label":"Type de contenu","categoryId":27219,"masterApplication":"La France Agricole","ordre":3,"principal":false,"contentType":null},{"taxonomy":[{"name":"Actualit\u00E9s","url":"actualites","level":1,"categoryId":20307},{"name":"Type de contenu","url":"type-de-contenu","level":2,"categoryId":27219}],"label":"Actualit\u00E9s \u00E9levage","categoryId":27222,"masterApplication":"La France Agricole","ordre":2,"principal":false,"contentType":null},{"taxonomy":[{"name":"Maladies animales","url":"maladies-animales","level":1,"categoryId":20902},{"name":"Sant\u00E9 et bien-\u00EAtre animal","url":"sante-et-bien-etre-animal","level":2,"categoryId":27236},{"name":"\u00C9levage","url":"elevage","level":3,"categoryId":20309}],"label":"MHE (maladie h\u00E9morragique \u00E9pizootique)","categoryId":28520,"masterApplication":"La France Agricole","ordre":1,"principal":true,"contentType":null}],"contenu":{"id":"866197","surTitre":"","titre":"La France compte 4\u00A0270 foyers de maladie h\u00E9morragique \u00E9pizootique","description":"Les foyers de maladie h\u00E9morragique \u00E9pizootique (MHE) dans les \u00E9levages fran\u00E7ais restent localis\u00E9s dans 20 d\u00E9partements.","auteur":"Eric Roussel","imageUrl":"https://cdn2.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_220414FAI_068.jpg","contentType":"Image"}},"visiteur":{"idCRM":null,"idUser":null,"categorie":[]},"eCommerce":{"cart":null,"shipping":null,"transaction":null,"customer":null}});
+      console.log('DATALAYER v2', dataLayer);
+      
+    //info pour la régie pub
+    window._tnpb = window._tnpb || [];
+    _tnpb.push({"key": "keywords", "value": "utilisateur=nonconnecte" });
+    
+</script>
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-W79QSBH');</script>
+
+  <!-- End Google Tag Manager -->
+  
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="preload">
+  <link as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,900;1,400;1,500;1,600&display=swap" rel="preload">
+  <link as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap" rel="preload">
+<meta name="CCBot" content="noindex">
+
+<meta name="google-site-verification" content="lD8NNucJ33wygCHemajIqsas7s8tGBqokeUjjkQ6GT8">
+<link rel="icon" href="/favicon.ico">
+
+    <title>La France compte 4&#xA0;270 foyers de maladie h&#xE9;morragique &#xE9;pizootique </title>
+    <meta name="abstract" content="La France Agricole - Agriculture">
+    <meta name="description" content="Les foyers de maladie h&#xE9;morragique &#xE9;pizootique (MHE) dans les &#xE9;levages fran&#xE7;ais restent localis&#xE9;s dans 20 d&#xE9;partements.">
+  <link rel="canonical" href="https://www.lafranceagricole.fr/mhe-maladie-hemorragique-epizootique/article/866197/la-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique">
+    <link rel="amphtml" href="https://www.lafranceagricole.fr/mhe-maladie-hemorragique-epizootique/amp/article/866197/la-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique">
+    <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+   <meta property="og:site_name" content="LaFranceAgricole">
+  <meta property="og:title" content="La France compte 4&#xA0;270 foyers de maladie h&#xE9;morragique &#xE9;pizootique">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.lafranceagricole.fr/mhe-maladie-hemorragique-epizootique/article/866197/la-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique">
+  <meta property="og:image" content="https://cdn2.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_220414FAI_068.jpg">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="690">
+  <meta property="og:image:height" content="388">
+  <meta property="og:description" content="Les foyers de maladie h&#xE9;morragique &#xE9;pizootique (MHE) dans les &#xE9;levages fran&#xE7;ais restent localis&#xE9;s dans 20 d&#xE9;partements.">
+  <meta property="og:updated_time" content="2024-04-22T10:09:09+02:00">
+  <meta property="fb:app_id" content="242257521270886">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@FranceAgricole">
+  <meta name="twitter:creator" content="@FranceAgricole">
+  <meta name="twitter:title" content="La France compte 4&#xA0;270 foyers de maladie h&#xE9;morragique &#xE9;pizootique">
+  <meta name="twitter:description" content="Les foyers de maladie h&#xE9;morragique &#xE9;pizootique (MHE) dans les &#xE9;levages fran&#xE7;ais restent localis&#xE9;s dans 20 d&#xE9;partements.">
+  <script data-rh="true" type="application/ld+json">
+    {"@context":"http://schema.org","@type":"WebSite","url":"https://www.lafranceagricole.fr","potentialAction":{"@type":"SearchAction","target":"https://www.lafranceagricole.fr/search?q={query}","query-input":"required name=query"}}
+  </script>
+  <script data-rh="true" type="application/ld+json">
+    {"@context":"http://schema.org","@type":"Organization","name":"La France Agricole","url":"https://www.lafranceagricole.fr","logo":"https://www.lafranceagricole.fr/images/lfa-logo.svg","sameAs":["https://www.facebook.com/lafranceagricole","https://twitter.com/FranceAgricole"]}
+  </script>
+    
+
+<script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"\u00C9levage","item":{"@type":"WebPage","@id":"https://www.lafranceagricole.fr/elevage/t20309"},"position":1},{"@type":"ListItem","name":"Sant\u00E9 et bien-\u00EAtre animal","item":{"@type":"WebPage","@id":"https://www.lafranceagricole.fr/sante-et-bien-etre-animal/t27236"},"position":2},{"@type":"ListItem","name":"Maladies animales","item":{"@type":"WebPage","@id":"https://www.lafranceagricole.fr/maladies-animales/t20902"},"position":3},{"@type":"ListItem","name":"MHE (maladie h\u00E9morragique \u00E9pizootique)","item":{"@type":"WebPage","@id":"https://www.lafranceagricole.fr/mhe-maladie-hemorragique-epizootique/t28520"},"position":4}]}
+</script>
+    
+
+<script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"NewsArticle","description":"Les foyers de maladie h\u00E9morragique \u00E9pizootique (MHE) dans les \u00E9levages fran\u00E7ais restent localis\u00E9s dans 20 d\u00E9partements.","image":{"@type":"ImageObject","url":"https://cdn2.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_220414FAI_068.jpg","height":388,"width":690},"author":{"@type":"Person","name":"Eric Roussel","url":"https://www.lafranceagricole.fr/auteurs/eric-roussel/313"},"dateModified":"2024-04-22T10:09:09+02:00","datePublished":"2024-04-22T08:59:00+02:00","headline":"La France compte 4\u00A0270 foyers de maladie h\u00E9morragique \u00E9pizootique","isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"La France Agricole","url":"https://www.lafranceagricole.fr","logo":{"@type":"ImageObject","url":"https://cdn4.regie-agricole.com/ulf/CMS_Content/2/images/2023/05/10/7bc521a0-1/logo-lfa-v2-transparent.png"}}}
+</script>
+
+
+            <style></style>
+  
+    
+  
+  
+  
+
+
+
+
+  
+    
+  <script type="text/javascript" src="/js/jquery-3.6.0.min.js"></script>
+  <script src="/dist/vendors.js?v=qKTxGmScJ94MkmIvt05FvTxaVxbjF8gRH2Rs44vQdIQ" async=""></script>
+  <script src="/dist/app.js?v=qNGoWsa7XcQzqe3AW-FZacurIHdEHbcG3mPAasqMcW8" defer=""></script>
+  <script src="/cms/js/util.js"></script>
+  <script>
+    getRefererRS();
+  </script>
+	<meta name="theme-color" content="#e30613">
+	<link rel="manifest" href="/manifest.webmanifest">
+</head>
+<body class="c-article a-details">
+  
+<header class="header">
+  <div class="header-desktop">
+    <div class="nav-secondary preheader py-0 bg-white" id="preheaderId">
+     <div class="container p-0">
+       <nav class="navbar navbar-expand-lg row align-items-center">
+          <div class="col-preheaderForSticky">
+            <div id="navPreHeader">
+                <ul class="navbar-nav mb-0 ul-nav ps-0 w-100">
+                    <li class="nav-item d-inline-flex align-items-center">
+                  <a class="d-inline-flex align-items-center" href="https://www.lafranceagricole.fr/videos/t20390">
+                    <i class="icon-play2 fs-6"></i>
+                            <span class="nav-link ms-2" aria-current="page">Vidéos</span>
+                        </a>
+                    </li>
+                    <li class="nav-item d-inline-flex align-items-center">
+                  <a class="d-inline-flex align-items-center" href="/newsletters">
+                    <i class="icon-mail_outline fs-5"></i> 
+                            <span class="nav-link ms-2">Newsletters</span>
+                      </a>
+                    </li>
+                    <li class="nav-item d-inline-flex align-items-center">
+                  <button class="d-inline-flex align-items-center" onclick="window.location.href='/occasions'">
+                    <i class="icon-tracteur fw-bold" style="font-size:1.1rem;"></i>
+                            <span class="nav-link ms-2">Matériels d'occasion</span>
+                        </button>
+                    </li>
+                    <li class="nav-item d-inline-flex align-items-center">
+                  <button class="d-inline-flex align-items-center" onclick="window.location.href='/emplois'">
+                    <i class="icon-emploi fs-5"></i>
+                            <span class="nav-link ms-2">Emploi</span>
+                        </button>
+                    </li>
+                    <form method="get" action="/Search">
+                        <div class="searchbox">
+                            <i class="icon-search fs-6 searchbox__icon"></i>
+                            <input type="text" class="searchbox__input" placeholder="Rechercher" name="q" id="query" maxlength="150">
+                            <button type="submit" class="btn btn-icon-validate-search">
+                                <img src="/images/svg/icon-btn-search.svg" width="27" height="25" class="icon icon-validate-search" alt="Valider">
+                            </button>
+                        </div>
+                    </form>
+                </ul>
+            </div>   
+          </div>
+          <div class="col preheader-logo-fa">
+                        <a href="/"><img src="/images/logo/logo-france-agricole.png" loading="lazy" alt="La France Agricole"></a>
+                    </div>
+        <div class="col text-end">
+            <ul class="navbar-nav mb-0 ps-0 ul-nav align-items-center">  
+              
+    <li>
+        <a class="nav-link me-2 fw-500" rel="nofollow" href="/Account/Signin"><img alt="Account" src="/images/svg/icon-Account.svg" width="14" height="15"><span class="ms-2 d-none d-sm-initial me-4">Se connecter</span></a>
+    </li>
+    <li class="pb-2 pt-2">
+    <a target="_blank" href="https://abo.lafranceagricole.fr/?utm_source=site.fa&utm_medium=Header-CTA&utm_campaign=Header-CTA-JeMabonne-MNC&at_medium=site.fa&at_campaign=Header-CTA-JeMabonne-MNC" class="btn btn-default btn-primary">S'ABONNER</a>
+    </li>
+ 
+            </ul>
+        </div>
+       </nav>
+     </div>
+      </div>
+      <div class="header-bar bg-white">
+        <div class="container text-center">
+                <a href="/"><img src="/images/logo/logo-france-agricole.png" width="360" height="44" loading="lazy" alt="La France Agricole" class="img-fluid logo-fa"></a>
+        <div class="ReadMagazine me-3">
+          <a target="_blank" href="/epaper/mymozzo">
+    <span class="pe-2">Lire le Magazine</span>
+      <img width="54" height="73" loading="lazy" src="https://cdn.publishingcenter.net/lafranceagricole/193359_180.png" alt="Couverture du magasine La france agricole">
+   
+</a> 
+            </div>
+        </div>
+      </div>
+      <div class="header-nav">
+        <div class="container bg-white">
+            
+<button class="navbar-toggler btn" type="button" data-bs-toggle="collapse" data-bs-target="#sidenavBurger" aria-label="Burger navigation">
+    <img src="/images/svg/icon-burger.svg" alt="Menu" class="icon icon-burger">
+</button>
+<div class="collapse navbar-collapse sidenavBurger" id="sidenavBurger">
+    <div class="menu-burger">               
+        <div class="close py-2">
+            <button class="btn closeBtn">
+                <i class="icon-cross pe-2"></i> Fermer
+            </button>
+        </div>
+        <div class="container-search">
+            <form method="get" action="/Search">
+                <div class="search">
+                    <img src="/images/svg/icon-search.svg" height="15" class="fa-search">
+                    <input type="text" class="form-control" placeholder="Rechercher" name="q" id="query" maxlength="150">
+                    <button type="submit" class="btn btn-icon-validate-search">
+                        <img src="/images/svg/icon-btn-search.svg" class="icon icon-validate-search" alt="Valider">
+                    </button>
+                </div>
+            </form>
+        </div>
+        <div class="container-diffusion w-100">
+            <div class="row justify-content-center align-items-baseline">
+                <div class="col-3  p-0">
+          <a class="card border-0" href="/newsletters">
+                        <i class="icon-mail_outline fs-5"></i>
+                        <span>Newsletters</span>
+                    </a>
+                </div>
+                <div class="col-3  p-0">
+          <a class="card border-0" href="https://www.lafranceagricole.fr/videos/t20390">
+                        <i class="icon-play2 fs-6"></i>
+                        <span>Vidéos</span>
+                    </a>
+                </div>
+                <div class="col-3 p-0">
+          <a class="card border-0" target="_blank" href="/epaper/mymozzo">
+                        <i class="icon-newspaper"></i>
+                        <span>Lire le<br>magazine</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container-tags ps-2 w-100">
+            <ul class="p-0">
+                
+
+
+    <div data-id="70"></div>
+<li class="nav-item  " data-menulink-id="3119" data-menu-id="70">
+    <a class="nav-link" href="https://abo.lafranceagricole.fr/site/gfaabo2/dn-ope-speciale/fr/abo/ope.html?utm_source=site.fa&amp;utm_medium=dn_encemoment&amp;utm_campaign=dn_hp_offre_agritechnica&amp;at_medium=site.fa&amp;at_format=dn_tag_site&amp;at_campaign=dn_offre_agritechnica " target="_blank">
+        -20% sur votre abonnement
+    </a>
+</li><li class="nav-item  " data-menulink-id="2839" data-menu-id="70">
+    <a class="nav-link" href="/dnc-dermatose-nodulaire-contagieuse/t29309 ">
+        Dermatose nodulaire
+    </a>
+</li><li class="nav-item  " data-menulink-id="3107" data-menu-id="70">
+    <a class="nav-link" href="/loi-de-finances/t29339 ">
+        Loi de finances
+    </a>
+</li><li class="nav-item  " data-menulink-id="2886" data-menu-id="70">
+    <a class="nav-link" href="https://www.lafranceagricole.fr/agritechnica/t21726 ">
+        Agritechnica 2025
+    </a>
+</li><li class="nav-item  " data-menulink-id="3106" data-menu-id="70">
+    <a class="nav-link" href="/grippe-aviaire/t22016 ">
+        Grippe aviaire
+    </a>
+</li>
+            </ul>
+        </div>                    
+        <div class="overflow-auto overflow w-100">
+            <ul class="navbar-nav container-menu p-0">
+                
+
+
+    <div data-id="82"></div>
+<li class="nav-item with-childs " data-menulink-id="1092" data-menu-id="82">
+    <a class="nav-link" href="/actualites/ ">
+        Actualit&#xE9;s
+    </a>
+</li><li class="nav-item  " data-menulink-id="1099" data-menu-id="82">
+    <a class="nav-link" href="/meteo-agricole/ ">
+        M&#xE9;t&#xE9;o
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1105" data-menu-id="82">
+    <a class="nav-link" href="/cours-et-marches/ ">
+        Cours et march&#xE9;s
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1108" data-menu-id="82">
+    <a class="nav-link" href="/cultures/ ">
+        Cultures
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1116" data-menu-id="82">
+    <a class="nav-link" href="/elevage/ ">
+        &#xC9;levage
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1131" data-menu-id="82">
+    <a class="nav-link" href="/gestion/ ">
+        Gestion
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1141" data-menu-id="82">
+    <a class="nav-link" href="/droit/ ">
+        Droit
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1125" data-menu-id="82">
+    <a class="nav-link" href="/tracteur-et-materiel/ ">
+        Tracteurs et mat&#xE9;riels
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1150" data-menu-id="82">
+    <a class="nav-link" href="/energie-renouvelable/ ">
+        &#xC9;nergies renouvelables
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1154" data-menu-id="82">
+    <a class="nav-link" href="/cote-perso/ ">
+        C&#xF4;t&#xE9; perso
+    </a>
+</li>
+            </ul>
+            <div class="container-services w-100">
+                <span class="services-title">
+                    SERVICES
+                </span>
+        <ul class="p-0 m-0">
+          <li>
+            <button class="btn occasions" onclick="window.location.href='/occasions'">
+              <span>Matériels d'occasion</span>
+            </button>
+          </li>
+          <li>
+
+            <button class="btn emploi" onclick="window.location.href='/emplois'">
+              <span>Emploi</span>
+            </button>
+          </li>
+          <li>
+            <a href="https://www.editions-france-agricole.fr/" target="_blank" class="editions">
+              <span>Editions</span>
+            </a>
+          </li>
+          <li>
+            <button class="btn lexagro" onclick="window.open('https://www.lexagro.fr?utm_source=site.fa&utm_medium=lexagro_menu_burger&utm_campaign=cta_menu_burger&at_medium=site.fa&at_format=lexagro_hp&at_campaign=cta_menu_burger', '_blank');">
+              <span>LexAgro</span>
+            </button>
+          </li>
+        </ul>
+            </div>
+        </div>
+    </div>
+</div> 
+            <nav class="main-nav horizontal-scroll justify-content-start">
+                <button class="btn btn-default btn-left position-absolute slide-icon p-0" style="left:0px;top:0;z-index:1;width:15px;height:100%;background:#F7F6F6"><</button>
+                <button class="btn btn-default btn-right position-absolute slide-icon p-0" style="right:0;top:0;z-index:1;width:15px;height:100%;background:#F7F6F6">></button>
+                <ul class="mb-0 nav-container position-relative" id="firstmenu">
+            
+
+
+<li class="nav-item with-childs " data-menulink-id="1092" data-menu-id="82">
+        <a class="nav-link" href="/actualites/">
+            <span>Actualit&#xE9;s</span>
+        </a>
+  </li><li class="nav-item  " data-menulink-id="1099" data-menu-id="82">
+        <a class="nav-link" href="/meteo-agricole/">
+            <span>M&#xE9;t&#xE9;o</span>
+        </a>
+  </li><li class="nav-item with-childs " data-menulink-id="1105" data-menu-id="82">
+        <a class="nav-link" href="/cours-et-marches/">
+            <span>Cours et march&#xE9;s</span>
+        </a>
+  </li><li class="nav-item with-childs " data-menulink-id="1108" data-menu-id="82">
+        <a class="nav-link" href="/cultures/">
+            <span>Cultures</span>
+        </a>
+  </li><li class="nav-item with-childs " data-menulink-id="1116" data-menu-id="82">
+        <a class="nav-link" href="/elevage/">
+            <span>&#xC9;levage</span>
+        </a>
+  </li><li class="nav-item with-childs " data-menulink-id="1131" data-menu-id="82">
+        <a class="nav-link" href="/gestion/">
+            <span>Gestion</span>
+        </a>
+  </li><li class="nav-item with-childs " data-menulink-id="1141" data-menu-id="82">
+        <a class="nav-link" href="/droit/">
+            <span>Droit</span>
+        </a>
+  </li><li class="nav-item with-childs " data-menulink-id="1125" data-menu-id="82">
+        <a class="nav-link" href="/tracteur-et-materiel/">
+            <span>Tracteurs et mat&#xE9;riels</span>
+        </a>
+  </li><li class="nav-item with-childs " data-menulink-id="1150" data-menu-id="82">
+        <a class="nav-link" href="/energie-renouvelable/">
+            <span>&#xC9;nergies renouvelables</span>
+        </a>
+  </li><li class="nav-item with-childs " data-menulink-id="1154" data-menu-id="82">
+        <a class="nav-link" href="/cote-perso/">
+            <span>C&#xF4;t&#xE9; perso</span>
+        </a>
+  </li>
+          </ul>
+            </nav> 
+        </div>
+     </div> 
+  </div>
+ 
+  <div class="header-mobile">
+        <div class="preheader">
+            
+<button class="navbar-toggler btn" type="button" data-bs-toggle="collapse" data-bs-target="#sidenavBurger" aria-label="Burger navigation">
+    <img src="/images/svg/icon-burger.svg" alt="Menu" class="icon icon-burger">
+</button>
+<div class="collapse navbar-collapse sidenavBurger" id="sidenavBurger">
+    <div class="menu-burger">               
+        <div class="close py-2">
+            <button class="btn closeBtn">
+                <i class="icon-cross pe-2"></i> Fermer
+            </button>
+        </div>
+        <div class="container-search">
+            <form method="get" action="/Search">
+                <div class="search">
+                    <img src="/images/svg/icon-search.svg" height="15" class="fa-search">
+                    <input type="text" class="form-control" placeholder="Rechercher" name="q" id="query" maxlength="150">
+                    <button type="submit" class="btn btn-icon-validate-search">
+                        <img src="/images/svg/icon-btn-search.svg" class="icon icon-validate-search" alt="Valider">
+                    </button>
+                </div>
+            </form>
+        </div>
+        <div class="container-diffusion w-100">
+            <div class="row justify-content-center align-items-baseline">
+                <div class="col-3  p-0">
+          <a class="card border-0" href="/newsletters">
+                        <i class="icon-mail_outline fs-5"></i>
+                        <span>Newsletters</span>
+                    </a>
+                </div>
+                <div class="col-3  p-0">
+          <a class="card border-0" href="https://www.lafranceagricole.fr/videos/t20390">
+                        <i class="icon-play2 fs-6"></i>
+                        <span>Vidéos</span>
+                    </a>
+                </div>
+                <div class="col-3 p-0">
+          <a class="card border-0" target="_blank" href="/epaper/mymozzo">
+                        <i class="icon-newspaper"></i>
+                        <span>Lire le<br>magazine</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container-tags ps-2 w-100">
+            <ul class="p-0">
+                
+
+
+    <div data-id="70"></div>
+<li class="nav-item  " data-menulink-id="3119" data-menu-id="70">
+    <a class="nav-link" href="https://abo.lafranceagricole.fr/site/gfaabo2/dn-ope-speciale/fr/abo/ope.html?utm_source=site.fa&amp;utm_medium=dn_encemoment&amp;utm_campaign=dn_hp_offre_agritechnica&amp;at_medium=site.fa&amp;at_format=dn_tag_site&amp;at_campaign=dn_offre_agritechnica " target="_blank">
+        -20% sur votre abonnement
+    </a>
+</li><li class="nav-item  " data-menulink-id="2839" data-menu-id="70">
+    <a class="nav-link" href="/dnc-dermatose-nodulaire-contagieuse/t29309 ">
+        Dermatose nodulaire
+    </a>
+</li><li class="nav-item  " data-menulink-id="3107" data-menu-id="70">
+    <a class="nav-link" href="/loi-de-finances/t29339 ">
+        Loi de finances
+    </a>
+</li><li class="nav-item  " data-menulink-id="2886" data-menu-id="70">
+    <a class="nav-link" href="https://www.lafranceagricole.fr/agritechnica/t21726 ">
+        Agritechnica 2025
+    </a>
+</li><li class="nav-item  " data-menulink-id="3106" data-menu-id="70">
+    <a class="nav-link" href="/grippe-aviaire/t22016 ">
+        Grippe aviaire
+    </a>
+</li>
+            </ul>
+        </div>                    
+        <div class="overflow-auto overflow w-100">
+            <ul class="navbar-nav container-menu p-0">
+                
+
+
+    <div data-id="82"></div>
+<li class="nav-item with-childs " data-menulink-id="1092" data-menu-id="82">
+    <a class="nav-link" href="/actualites/ ">
+        Actualit&#xE9;s
+    </a>
+</li><li class="nav-item  " data-menulink-id="1099" data-menu-id="82">
+    <a class="nav-link" href="/meteo-agricole/ ">
+        M&#xE9;t&#xE9;o
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1105" data-menu-id="82">
+    <a class="nav-link" href="/cours-et-marches/ ">
+        Cours et march&#xE9;s
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1108" data-menu-id="82">
+    <a class="nav-link" href="/cultures/ ">
+        Cultures
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1116" data-menu-id="82">
+    <a class="nav-link" href="/elevage/ ">
+        &#xC9;levage
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1131" data-menu-id="82">
+    <a class="nav-link" href="/gestion/ ">
+        Gestion
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1141" data-menu-id="82">
+    <a class="nav-link" href="/droit/ ">
+        Droit
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1125" data-menu-id="82">
+    <a class="nav-link" href="/tracteur-et-materiel/ ">
+        Tracteurs et mat&#xE9;riels
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1150" data-menu-id="82">
+    <a class="nav-link" href="/energie-renouvelable/ ">
+        &#xC9;nergies renouvelables
+    </a>
+</li><li class="nav-item with-childs " data-menulink-id="1154" data-menu-id="82">
+    <a class="nav-link" href="/cote-perso/ ">
+        C&#xF4;t&#xE9; perso
+    </a>
+</li>
+            </ul>
+            <div class="container-services w-100">
+                <span class="services-title">
+                    SERVICES
+                </span>
+        <ul class="p-0 m-0">
+          <li>
+            <button class="btn occasions" onclick="window.location.href='/occasions'">
+              <span>Matériels d'occasion</span>
+            </button>
+          </li>
+          <li>
+
+            <button class="btn emploi" onclick="window.location.href='/emplois'">
+              <span>Emploi</span>
+            </button>
+          </li>
+          <li>
+            <a href="https://www.editions-france-agricole.fr/" target="_blank" class="editions">
+              <span>Editions</span>
+            </a>
+          </li>
+          <li>
+            <button class="btn lexagro" onclick="window.open('https://www.lexagro.fr?utm_source=site.fa&utm_medium=lexagro_menu_burger&utm_campaign=cta_menu_burger&at_medium=site.fa&at_format=lexagro_hp&at_campaign=cta_menu_burger', '_blank');">
+              <span>LexAgro</span>
+            </button>
+          </li>
+        </ul>
+            </div>
+        </div>
+    </div>
+</div> 
+            <div class="preheader-logoMobile-fa">     
+                <a href="/"><img src="/images/logo/logo-FA.png" width="119" height="20" class="img-fluid" loading="lazy" alt="La France Agricole"></a>
+            </div>
+            <div class="col d-flex align-items-center justify-content-end me-2">
+                <div class="searchbox">
+          <button class="btn btn-default btn-search" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSearch" aria-expanded="false" aria-controls="collapseSearch">
+                        <img src="/images/svg/icon-search.svg" alt="Recherche" title="Recherche" height="15" width="15">
+                    </button>
+		        </div>
+                <div class="collapse" id="collapseSearch">
+                  <div class="collapse-search">
+                      <div class="collapse-close" data-bs-toggle="collapse" data-bs-target="#collapseSearch">
+                          Fermer <span class="ps-1">x</span>
+                      </div>
+                    <div class="container-search">
+                        <form method="get" action="/Search">
+                            <div class="search">
+                                <img src="/images/svg/icon-search.svg" height="15" width="15" class="fa-search">
+                                <input type="text" class="form-control" placeholder="Rechercher" name="q" id="query" maxlength="150">
+                                <button type="submit" class="btn btn-icon-validate-search">
+                                    <img src="/images/svg/icon-btn-search.svg" width="27" height="25" class="icon icon-validate-search" alt="Valider">
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                  </div>
+                </div>
+                <ul class="navbar-nav mb-0 ps-0 ul-nav align-items-center">
+          
+    <li>
+        <a class="nav-link me-2 fw-500" rel="nofollow" href="/Account/Signin"><img alt="Account" src="/images/svg/icon-Account.svg" width="14" height="15"><span class="ms-2 d-none d-sm-initial me-4">Se connecter</span></a>
+    </li>
+    <li class="pb-2 pt-2">
+    <a target="_blank" href="https://abo.lafranceagricole.fr/?utm_source=site.fa&utm_medium=Header-CTA&utm_campaign=Header-CTA-JeMabonne-MNC&at_medium=site.fa&at_campaign=Header-CTA-JeMabonne-MNC" class="btn btn-default btn-primary">S'ABONNER</a>
+    </li>
+ 
+                </ul>
+            </div>
+        </div>   
+        <div class="header-nav">
+            <div class="w-100">
+                <nav class="horizontal-scroll">
+          <button class="btn btn-default btn-left position-absolute slide-icon p-0" style="left:-5px;top:0;z-index:1;width:15px;height:100%;background:#F7F6F6"><</button>
+          <button class="btn btn-default btn-right position-absolute slide-icon p-0" style="right:-5px;top:0;z-index:1;width:15px;height:100%;background:#F7F6F6">></button>
+                    <ul class="mb-0 nav-secondary nav-mobile nav-container">  
+                        
+
+
+<li class="nav-icon  " data-menulink-id="1099" data-menu-id="82">
+        <a class=" " href="/meteo-agricole/">
+                <i class="icon-weather icon"></i>
+        </a>
+</li><li class="nav-icon with-childs " data-menulink-id="1105" data-menu-id="82">
+        <a class=" " href="/cours-et-marches/">
+                <i class="icon-stats-bars icon"></i>
+        </a>
+</li><li class="nav-item with-childs " data-menulink-id="1092" data-menu-id="82">
+        <a class=" nav-link" href="/actualites/">
+                <i class="gfa gfa-actu gfa-red icon"></i>
+                <span>Actualit&#xE9;s</span>
+        </a>
+</li><li class="nav-item with-childs " data-menulink-id="1108" data-menu-id="82">
+        <a class=" nav-link" href="/cultures/">
+                <span>Cultures</span>
+        </a>
+</li><li class="nav-item with-childs " data-menulink-id="1116" data-menu-id="82">
+        <a class=" nav-link" href="/elevage/">
+                <span>&#xC9;levage</span>
+        </a>
+</li><li class="nav-item with-childs " data-menulink-id="1131" data-menu-id="82">
+        <a class=" nav-link" href="/gestion/">
+                <span>Gestion</span>
+        </a>
+</li><li class="nav-item with-childs " data-menulink-id="1141" data-menu-id="82">
+        <a class=" nav-link" href="/droit/">
+                <span>Droit</span>
+        </a>
+</li><li class="nav-item with-childs " data-menulink-id="1125" data-menu-id="82">
+        <a class=" nav-link" href="/tracteur-et-materiel/">
+                <span>Tracteurs et mat&#xE9;riels</span>
+        </a>
+</li><li class="nav-item with-childs " data-menulink-id="1150" data-menu-id="82">
+        <a class=" nav-link" href="/energie-renouvelable/">
+                <span>&#xC9;nergies renouvelables</span>
+        </a>
+</li><li class="nav-item with-childs " data-menulink-id="1154" data-menu-id="82">
+        <a class=" nav-link" href="/cote-perso/">
+                <span>C&#xF4;t&#xE9; perso</span>
+        </a>
+</li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+  <div class="header-sousnav">
+    <div class="container bg-white">
+      <div id="sous-menu" class="horizontal-scroll">
+
+        </div>
+    </div>
+  </div> 
+</header>
+
+<main class="body-content contenu-page">
+        <div class="bandeau-simple w-100">
+            <div class="pub-tag " data-pos="7"><div class=" sas_11224"></div></div>
+        </div>
+    
+    <div class="container main-container mt-3 mt-md-0 mb-0">
+        <div class="mx-2">
+                    <div class="breadcrumb-top pt-2">
+        
+                        <ol class="breadcrumb mt-0" itemscope="" itemtype="https://schema.org/BreadcrumbList"><li class="breadcrumb-item" itemscope="" itemprop="itemListElement" itemtype="https://schema.org/ListItem"><a href="/" itemprop="item"><span itemprop="name">Accueil</span></a><meta itemprop="position" content="1"></li><li class="breadcrumb-item" itemscope="" itemprop="itemListElement" itemtype="https://schema.org/ListItem"><a href="/elevage/t20309" itemscope="" itemtype="https://schema.org/WebPage" itemprop="item" itemid="https://www.lafranceagricole.fr/elevage/t20309"><span itemprop="name">Élevage</span></a><meta itemprop="position" content="2"></li><li class="breadcrumb-item" itemscope="" itemprop="itemListElement" itemtype="https://schema.org/ListItem"><a href="/sante-et-bien-etre-animal/t27236" itemscope="" itemtype="https://schema.org/WebPage" itemprop="item" itemid="https://www.lafranceagricole.fr/sante-et-bien-etre-animal/t27236"><span itemprop="name">Santé et bien-être animal</span></a><meta itemprop="position" content="3"></li><li class="breadcrumb-item" itemscope="" itemprop="itemListElement" itemtype="https://schema.org/ListItem"><a href="/maladies-animales/t20902" itemscope="" itemtype="https://schema.org/WebPage" itemprop="item" itemid="https://www.lafranceagricole.fr/maladies-animales/t20902"><span itemprop="name">Maladies animales</span></a><meta itemprop="position" content="4"></li><li class="breadcrumb-item" itemscope="" itemprop="itemListElement" itemtype="https://schema.org/ListItem"><a href="/mhe-maladie-hemorragique-epizootique/t28520" itemscope="" itemtype="https://schema.org/WebPage" itemprop="item" itemid="https://www.lafranceagricole.fr/mhe-maladie-hemorragique-epizootique/t28520"><span itemprop="name">MHE (maladie hémorragique épizootique)</span></a><meta itemprop="position" content="5"></li></ol>
+       
+                    </div>
+            
+
+
+
+
+
+
+<div id="article-main-container">
+  <div class="container-smaller pt-0 pt-md-3  pe-3 pe-md-0 ps-2 ">
+    <div class="row">
+
+        <article class="col-md-8 col-12 p-md-0 p-2">
+        <div class="position-relative mb-2">
+          <div class="container-smaller text-left ">
+
+              <h1 class="titre mt-0">
+
+                 
+                La France compte 4&#xA0;270 foyers de maladie h&#xE9;morragique &#xE9;pizootique
+              </h1>
+
+              <p class="d-block article-intro" itemprop="headline">
+                Les foyers de maladie h&#xE9;morragique &#xE9;pizootique (MHE) dans les &#xE9;levages fran&#xE7;ais restent localis&#xE9;s dans 20 d&#xE9;partements.
+              </p>
+            <div class="text-muted article-meta-list pb-1">
+                  <div class="mb-4" id="block-container-17">
+<div class="block-container" data-position="Interne">
+
+  <div id="block-schedule-72" class="block-schedule" style="background-color:unset;">
+      <div id="block-64" class="block-content">
+        <div class="pt-2 ">
+                    <a target="_blank" href="https://abo.lafranceagricole.fr/?utm_source=site.fa&utm_medium=DN_ARTICLE_FREE&utm_campaign=DN_CTA_JEMABONNE&at_medium=site.fa&atformat=ARTICLE_FREE&at_campaign=DN_CTA_JEMABONNE" class="btn btn-default btn-primary">
+                    JE M'ABONNE
+                  </a></div>
+      </div>
+  </div>
+</div></div>
+              
+              <div class="article-item-time-petit ">
+                <span>Publi&#xE9; le 22/04/2024</span>
+              </div>
+
+            </div>
+
+            
+
+
+          </div>
+
+          <div class="border-top mt-2">
+            <div class="row m-0 container-tags pt-2">
+  <div class="d-flex flex-row px-0 ">
+    <div class="px-0 py-1 d-none d-sm-block label-small pt-2">Partager</div>
+    <ul class="px-2 w-100">
+      <ul class="p-0 horizontal-scroll list-social">
+
+
+        <li class="social-facebook" onclick="window.open('https://www.facebook.com/sharer.php?u=https%3a%2f%2fwww.lafranceagricole.fr%2fmhe-maladie-hemorragique-epizootique%2farticle%2f866197%2fla-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique'); return false;">
+          <span class="icon-facebook2"></span>
+        </li>
+        <li class="social-linkedin" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fwww.lafranceagricole.fr%2fmhe-maladie-hemorragique-epizootique%2farticle%2f866197%2fla-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique'); return false;">
+          <span class="icon-linkedin"></span>
+        </li>
+
+
+
+        <li class="social-print">
+          <div data-bs-toggle="dropdown" aria-expanded="false">
+            <span class="icon-redo2"></span>
+          </div>
+          <ul class="dropdown-menu p-2 m-2 pb-2 mb-0">
+            <li class="social-twitter cursor" onclick="window.open('https://twitter.com/intent/tweet?original_referer=https%3a%2f%2fwww.lafranceagricole.fr%2fmhe-maladie-hemorragique-epizootique%2farticle%2f866197%2fla-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique&related=anywhereTheJavascriptAPI&text=' + encodeURIComponent(document.title + ' ' + 'https://www.lafranceagricole.fr/mhe-maladie-hemorragique-epizootique/article/866197/la-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique') + '&via=franceagricole'); return false;">
+              <img src="/images/png/icon-x.png" alt="picto twitter" width="15" height="15" loading="lazy">
+            </li>
+            <li class="social-whatsapp cursor" onclick="window.open('whatsapp://send?text=https%3a%2f%2fwww.lafranceagricole.fr%2fmhe-maladie-hemorragique-epizootique%2farticle%2f866197%2fla-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique&via=franceagricole'); return false;">
+              <span class="icon-whatsapp"></span>
+            </li>
+            <li class="social-whatsapp cursor" onclick="navigator.clipboard.writeText('https://www.lafranceagricole.fr/mhe-maladie-hemorragique-epizootique/article/866197/la-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique')">
+              <span class="icon-link"></span>
+            </li>
+            <li class="social-whatsapp cursor">
+              <a data-tooltip="envoyer" data-tooltip-position="bottom" href="mailto:?subject=LaFranceAgricole.fr&body=https://www.lafranceagricole.fr/mhe-maladie-hemorragique-epizootique/article/866197/la-france-compte-4-270-foyers-de-maladie-hemorragique-epizootique" class="social cursor" aria-label="envoyer">
+                <span class="icon-telegram"></span>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+
+
+
+        <li class="float-end label-small ">
+            <div href="" data-bs-toggle="modal" data-bs-target="#readLater">Lire plus tard <span class="icon-bookmark_outline"></span></div>
+        </li>
+
+
+
+
+      </ul>
+
+  </ul></div>
+</div>
+<!------------ Modal A lire plus tard---------------->
+
+<div class="zone-blocage-offrepro-container mt-3">
+  <!-- Modal -->
+  <div class="modal fade" id="readLater" tabindex="-1" aria-labelledby="readLater" aria-hidden="true" data-bs-backdrop="true" data-bs-keyboard="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-container">
+        <div class="modal-content">
+          <div class="d-flex justify-content-center align-items-center p-2 p-md-4" style="height:51px">
+              <h5 class="modal-title">
+                  <img src="/images/svg/prive.svg" class="pe-2" height="15">
+                Vous devez vous connecter pour ajouter cet article &#xE0; vos favoris
+              </h5>
+            <button type="button" class="btn-close fs-7" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+              <div class="text-center title-modal-body">
+                  <object type="image/svg+xml" data="/images/svg/logo-LaFranceAgricole.svg" class="logo-LaFranceAgricole" height="30">
+                    La France Agricole
+                  </object>
+              </div>
+            <div class="content-modal-body"><p>Connectez-vous pour mettre cet article en favoris.</p></div>
+            <div class="buttons-container-modal m-0 m-md-3">
+                <button class="btn btn-abonne" onclick="window.open('/Account/Signin','_self')">
+                  Me connecter
+                </button>
+                <button type="button" class="btn close" data-bs-dismiss="modal" aria-label="Close">Non merci</button>
+            </div>
+              <div class="d-flex justify-content-center mb-2">
+                <div class="modal-footer-content">
+                  <p>Déjà abonné ? <a href="/Account/Signin?urlReferrer=https%3A%2F%2Fwww.lafranceagricole.fr" rel="nofollow">Je me connecte</a></p>
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+</div>
+
+          </div>
+
+
+            <div class="container-smaller p-0">
+              <figure itemprop="image" itemscope="" itemtype="http://schema.org/ImageObject" class="mb-4">
+                <meta itemprop="url" content="https://cdn2.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_220414FAI_068.jpg">
+                <meta itemprop="width" content="690">
+                <meta itemprop="height" content="388">
+                <div class="img-mask">
+                  <img width="690" height="388" data-src="https://cdn2.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_220414FAI_068-1000x562.jpg" data-srcset="https://cdn2.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_220414FAI_068-480x270.jpg 480w, https://cdn2.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_220414FAI_068-690x388.jpg 640w, https://cdn2.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_220414FAI_068-1000x562.jpg 1024w" src="/images/p.jpg" alt="" class="img-fluid w-100 lazy img-verylarge" title="">
+                </div>
+                <figcaption class="img-caption-top mb-5 p-1 ">
+                  Le ministère de l'Agriculture recense 4 270 foyers de MHE dans les élevages français au 18 avril 2024.                     <span class="copyright" itemprop="copyrightHolder"> &copy;&#xA0;C&#xE9;dric Faimali/GFA </span>
+                </figcaption>
+              </figure>
+            </div>
+          <div class="">
+
+          <div class="article-side-btn-wrapper  ">
+          </div>
+
+
+                <div class="mt-2 mb-2" style="width:100%;">
+                  <div class="pub-tag " data-pos="27"><div class=" sas_106888"></div></div>
+                </div>
+            
+            <div id="poool-widget">
+              <div id="article-content" itemprop="articleBody" class="mb-1 article-content article-body">
+<p>La France compte donc 4 270 foyers de maladie hémorragique épizootique au 18 avril 2024, selon le bilan hebdomadaire réalisé par le ministère de l’Agriculture. Ces foyers restent concentrés dans le sud-ouest de la France.</p><p>Les foyers restent situés dans 20 départements : Pyrénées-Atlantiques, Hautes-Pyrénées, Haute-Garonne, Gers, Landes, Ariège, Aude, Tarn, Lot-et-Garonne, Gironde, Tarn-et-Garonne, Dordogne, Corrèze, Vendée, Deux-Sèvres, Loire-Atlantique, Lot, Haute-Vienne, Morbihan et Pyrénées-Orientales.</p><figure class="image"><img lazyload="false" alt="" title="" data-gftitle="Les foyers de maladie hémorragique épizootique (MHE) en France restent localisés dans 20 départements." src="https://cdn1.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_MHE18042024-480x270.jpeg" data-fullsize="https://cdn1.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_MHE18042024-1400x787.jpeg" srcset="https://cdn1.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_MHE18042024-480x270.jpeg 320w,https://cdn1.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_MHE18042024-690x388.jpeg 800w,https://cdn1.regie-agricole.com/ulf/CMS_Content/2/articles/866197/_MHE18042024-1000x562.jpeg 1200w"><figcaption> Les foyers de maladie hémorragique épizootique (MHE) en France restent localisés dans 20 départements. (©  Ministère de l'Agriculture) </figcaption></figure><p>Des mesures de lutte et de prévention spécifiques s’appliquent dans la zone réglementée. La liste des communes qui y sont intégrées est téléchargeable sur le site internet du ministère de l’Agriculture.</p>              </div>
+            </div>
+
+                  <div class="author article-meta mb-4">
+                    <i class="lnr lnr-user"></i>
+                           <div id="author-section" class="author article-meta mb-4"> <i class="lnr lnr-user"></i> 
+                             <section class="pt-4 pb-2">
+                                  <div class="d-flex flex-row">
+                                                 <div class="text-center mb-0 p-0">
+                                                   <a href="/auteurs/eric-roussel/313" target="_blank">
+                                                      <div class="avatar-sm avatar">
+                                                          <img src="https://cdn4.regie-agricole.com/ulf/CMS_Content/2/authors/313-eric-roussel.jpg" title="Eric Roussel" alt="Eric Roussel">
+                                                      </div>
+                                                   </a>
+                                                 </div>
+                                            <div class="ps-2 pt-2" itemscope="" itemprop="author" itemtype="http://schema.org/Person">
+                                                <a href="/auteurs/eric-roussel/313" target="_blank"><h4 itemprop="name" class="author-label"><span class="author-by">Par</span><br> Eric Roussel </h4></a>
+                                            </div>
+                                  </div>
+                             </section>
+                           </div>
+                  </div>
+                        <div class="mt-0 pt-0 mx-0 container-tags mb-4">
+                            <ul class="p-0  horizontal-scroll">
+                                    <li class="nav-item">
+                                        <a class="active" href="/mhe-maladie-hemorragique-epizootique/t28520">
+                                            MHE (maladie h&#xE9;morragique &#xE9;pizootique)
+                                        </a>
+                                    </li>
+                            </ul>
+                        </div>
+            <div class="w-100 mb-3 d-md-none">
+                  <div data-name="BlocDynamic" id="subscribe-nl" data-id="10" data-excludefromcache="true"></div>
+            </div>
+
+
+
+                <div class="mt-3 mb-3" style="width:100%;text-align:center;">
+                  <div class="BeOpWidget" data-name="Bas" data-pos="12"></div>
+                </div>
+
+          </div>
+
+          </div>
+
+      </article>
+
+
+      <aside id="" class="col-12 col-md-4 ps-3 d-none d-sm-none d-md-block ">
+         
+              
+                
+
+  <div class="list-article articles-box mb-3 card" data-cache-key="CacheTagHelper||4ca0f29fddfbcb97daa16aade30b3d525f2d8dc9cecf389ba606fc7b7a0851ea81569" data-cache-expire="1200">
+    <div class="text-left border-bottom">
+      <h2 class="pt-2 pb-2 px-3 ">
+         En direct
+      </h2>
+    </div>
+  <div class="list-article-body">
+        <div class="list-article-item   py-3"> 
+          <a href="/libre-echange/article/889916/mercosur-les-syndicats-agricoles-s-indignent-des-propos-d-emmanuel-macron" style="font-size:1.0em;line-height:1.2em">
+
+            <div class="list-article-title fw-bold">
+ <span data-role-required="fapro" class="color-abo text-center reserve-pro  a-fapro r-fapro" title="Article r&#xE9;serv&#xE9; aux abonn&#xE9;s."></span>               
+              Mercosur&#xA0;: les syndicats agricoles&#xA0;s&#x2019;indignent des propos d&#x2019;Emmanuel Macron
+            </div>
+          </a>
+        </div>
+        <div class="list-article-item   py-3"> 
+          <a href="/tendances-alimentation-animale/article/889909/leger-repli-des-prix-du-soja-apres-la-forte-hausse-enregistree" style="font-size:1.0em;line-height:1.2em">
+
+            <div class="list-article-title fw-bold">
+ <span data-role-required="fapro" class="color-abo text-center reserve-pro  a-fapro r-fapro" title="Article r&#xE9;serv&#xE9; aux abonn&#xE9;s."></span>               
+              L&#xE9;ger repli des prix du soja apr&#xE8;s la forte hausse enregistr&#xE9;e
+            </div>
+          </a>
+        </div>
+        <div class="list-article-item   py-3"> 
+          <a href="/conjoncture-cultures/article/889907/sursaut-des-prix-du-mais" style="font-size:1.0em;line-height:1.2em">
+
+            <div class="list-article-title fw-bold">
+ <span data-role-required="fapro" class="color-abo text-center reserve-pro  a-fapro r-fapro" title="Article r&#xE9;serv&#xE9; aux abonn&#xE9;s."></span>               
+              Sursaut des prix&#xA0;du ma&#xEF;s
+            </div>
+          </a>
+        </div>
+        <div class="list-article-item   py-3"> 
+          <a href="/viande-porcine/article/889904/le-porc-francais-fragilise-par-l-incertitude-des-taxes-chinoises" style="font-size:1.0em;line-height:1.2em">
+
+            <div class="list-article-title fw-bold">
+ <span data-role-required="fapro" class="color-abo text-center reserve-pro  a-fapro r-fapro" title="Article r&#xE9;serv&#xE9; aux abonn&#xE9;s."></span>               
+              Le porc fran&#xE7;ais fragilis&#xE9; par l&#x2019;incertitude des taxes chinoises
+            </div>
+          </a>
+        </div>
+        <div class="list-article-item  no-bottom-border py-3"> 
+          <a href="/filieres-vegetales/article/889902/la-contractualisation-un-levier-pour-structurer-les-filieres-legumineuses" style="font-size:1.0em;line-height:1.2em">
+
+            <div class="list-article-title fw-bold">
+ <span data-role-required="fapro" class="color-abo text-center reserve-pro  a-fapro r-fapro" title="Article r&#xE9;serv&#xE9; aux abonn&#xE9;s."></span>               
+              La contractualisation, un levier pour structurer les fili&#xE8;res des l&#xE9;gumineuses
+            </div>
+          </a>
+        </div>
+  </div>
+  </div>
+
+              
+        <div class="w-100 ">
+          <div class="my-2">
+            <div id="pubSticky" class="mt-3 mb-5 position-relative">
+              <div class="pub-tag " data-pos="10"><div class=" sas_106886"></div></div>
+            </div>
+          </div>
+        </div>
+            <div class="col-12 ps-0 mb-3">
+                <div data-name="BlocDynamic" id="subscribe-nl" data-id="10" data-excludefromcache="true"></div>
+            </div>
+            <div class="w-100 mb-3">
+                <div class="pub-tag " data-pos="23"><div class=" sas_107005"></div></div>
+            </div>
+            <div class="w-100 mb-3">
+                <div class="pub-tag " data-pos="24"><div class=" sas_118949"></div></div>
+            </div>
+            <div class="w-100 mb-3">
+                <div class="pub-tag " data-pos="25"><div class=" sas_118950"></div></div>
+            </div>
+            <div class="cartouche-droite-contenu">
+              <div class="py-2 mb-3">
+                <div id="meteo-box">
+    <div class="text-left border-bottom d-none d-sm-block">
+        <h2 class="pt-2 pb-3 px-3">
+            <a href="/meteo-agricole/aujourdhui/montmeyran/2992249" style="text-decoration:none">Météo<span class="icon-chevron"></span></a>
+        </h2>
+    </div>
+    <div class="divider mx-3"></div>
+    <div class="col-12 row">
+        <div class="col-12 row pe-0">
+            <div class="col-11">
+                <a href="/meteo-agricole/aujourdhui/montmeyran/2992249" style="text-decoration:none"><div class="city mt-2 ms-3"><strong>Montmeyran</strong> </div> </a>
+            </div>
+            <div class="d-sm-none col-1 text-end pt-1 px-0 align-self-end">
+                <span class="icon-chevron"></span>
+            </div>
+        </div>
+        <div class="col-12 mx-3 mb-2">
+            <img src="/meteo/images/pictos/fa/day/55.svg" alt="assez ensoleill&#xE9;" title="assez ensoleill&#xE9;" width="40" height="40">
+            <span class="box-temp">11°</span>
+        </div>
+    </div>
+</div>
+
+
+
+
+              </div>
+              <div class="py-2 mb-3">
+                
+  <div id="marches-box">
+    <div class="text-left border-bottom  d-none d-sm-block">
+        <h2 class="pt-2 pb-3 px-3">
+           <a href="/cours-et-marches/" style="text-decoration:none"> Cours et marchés<span class="icon-chevron"></span></a>
+        </h2>
+    </div>
+    <div class="mx-0 mt-2 mb-0 row">
+        <div class="col-md-12 row pe-0">
+             <div class="col-11 pe-0">
+                 <strong>Bl&#xE9; Tendre</strong> (Euronext)
+             </div>
+             <div class="d-sm-none col-1 text-end pt-1 px-0">
+                <span class="icon-chevron"></span>
+            </div> 
+            <div class="d-none d-sm-block"><div class="box-item-time">d&#xE9;c. 2025</div></div>
+        </div>
+    </div>
+    <div class="mx-3 mt-0 mb-2 row">
+      <div class="item-variation-VC box-temp rate-negative" style="color:red">
+      - 0,50 €/t 
+      </div>
+    </div>
+  </div>
+
+              </div>
+            </div>
+
+
+      </aside>
+
+      <section class="article-relative-list">
+            <div class="generic-box pt-2">
+                
+                
+                  
+        <div data-cache-key="CacheTagHelper||4ca0f29fddfbcb97daa16aade30b3d525f2d8dc9cecf389ba606fc7b7a0851ea93744||VaryBy||866197" data-cache-expire="600"><h2>Sur le même thème<span class='icon-chevron'></span></h2></div>
+    <div class="row my-3 " data-cache-key="CacheTagHelper||4ca0f29fddfbcb97daa16aade30b3d525f2d8dc9cecf389ba606fc7b7a0851ea93744||VaryBy||866197" data-cache-expire="600">
+                <div class="col-md-4 col-xs-12">
+                    <div class="article-item-trois p-0 clickable mb-3   card-article-fix-height card">
+                    <div class="row">
+                            <div class="col-12 article-img">
+                                   <figure class="text-left img-mask icon-red    ">
+
+                                    <img data-src="https://cdn2.regie-agricole.com/ulf/CMS_Content/2/articles/878827/241103LE31-480x270.jpg" src="/images/p.jpg" alt="En rupture de stock &#xAB;&#xA0;pour quelques semaines&#xA0;&#xBB;, le vaccin contre la MHE devrait &#xEA;tre &#xE0; nouveau livr&#xE9; &#xE0; partir de fin mars, selon son fabricant.&#xA;(Image d&#x27;illustration)" class="img-fluid  w-100 lazy img-medium" title="En rupture de stock &#xAB;&#xA0;pour quelques semaines&#xA0;&#xBB;, le vaccin contre la MHE devrait &#xEA;tre &#xE0; nouveau livr&#xE9; &#xE0; partir de fin mars, selon son fabricant.&#xA;(Image d&#x27;illustration)">
+                                      
+                                    </figure>
+                            </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                                <div class="card-text-wrapper card-body p-0">
+                                  <span class="article-item-title mb-0 h-auto h2">
+                                     <a href="/mhe-maladie-hemorragique-epizootique/article/878827/rupture-d-approvisionnement-du-vaccin-contre-la-mhe"> 
+ <span data-role-required="fapro" class="color-abo text-center reserve-pro  a-fapro r-fapro" title="Article r&#xE9;serv&#xE9; aux abonn&#xE9;s."></span>                                        
+                                       &#xAB;&#xA0;Rupture d&#x2019;approvisionnement du vaccin&#xA0;&#xBB; contre la MHE
+                                     </a> 
+                                  </span>
+                                </div>  
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-xs-12">
+                    <div class="article-item-trois p-0 clickable mb-3   card-article-fix-height card">
+                    <div class="row">
+                            <div class="col-12 article-img">
+                                   <figure class="text-left img-mask icon-red    ">
+
+                                    <img data-src="https://cdn1.regie-agricole.com/ulf/CMS_Content/2/articles/876796/140910FAI_104-480x270.JPG" src="/images/p.jpg" alt="Depuis le 1er juin 2024, le minist&#xE8;re de l&#x2019;Agriculture a compt&#xE9; 3 750 &#xE9;levages touch&#xE9;s par la maladie h&#xE9;morragique &#xE9;pizootique (MHE) en France m&#xE9;tropolitaine." class="img-fluid  w-100 lazy img-medium" title="Depuis le 1er juin 2024, le minist&#xE8;re de l&#x2019;Agriculture a compt&#xE9; 3 750 &#xE9;levages touch&#xE9;s par la maladie h&#xE9;morragique &#xE9;pizootique (MHE) en France m&#xE9;tropolitaine.">
+                                      
+                                    </figure>
+                            </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                                <div class="card-text-wrapper card-body p-0">
+                                  <span class="article-item-title mb-0 h-auto h2">
+                                     <a href="/mhe-maladie-hemorragique-epizootique/article/876796/la-mhe-a-touche-3-750-elevages-en-sept-mois"> 
+                                       
+                                       La MHE a touch&#xE9; 3&#xA0;750 &#xE9;levages en sept mois
+                                     </a> 
+                                  </span>
+                                </div>  
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-xs-12">
+                    <div class="article-item-trois p-0 clickable mb-3   card-article-fix-height card">
+                    <div class="row">
+                            <div class="col-12 article-img">
+                                   <figure class="text-left img-mask icon-red    ">
+
+                                    <img data-src="https://cdn3.regie-agricole.com/ulf/CMS_Content/2/articles/876609/_200826MON 0553-480x270.jpg" src="/images/p.jpg" alt="Le minist&#xE8;re de l&#x27;Agriculture rappelle la disponibilit&#xE9; des vaccins pour les bovins contre la MHE dans la zone &#xE9;ligible." class="img-fluid  w-100 lazy img-medium" title="Le minist&#xE8;re de l&#x27;Agriculture rappelle la disponibilit&#xE9; des vaccins pour les bovins contre la MHE dans la zone &#xE9;ligible.">
+                                      
+                                    </figure>
+                            </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                                <div class="card-text-wrapper card-body p-0">
+                                  <span class="article-item-title mb-0 h-auto h2">
+                                     <a href="/mhe-maladie-hemorragique-epizootique/article/876609/3-538-foyers-de-mhe-identifies-la-strategie-vaccinale-continue"> 
+                                       
+                                       3&#xA0;538 foyers de MHE identifi&#xE9;s, la strat&#xE9;gie vaccinale continue
+                                     </a> 
+                                  </span>
+                                </div>  
+                        </div>
+                    </div>
+                    </div>
+                </div>
+    </div>
+
+
+                
+
+            </div>
+      </section>
+      <div class="row pt-4 mx-0">
+          <div class="pub-tag " data-pos="19"><div class=" sas_106890"></div></div>
+      </div>
+
+                    <div class="sites-box mt-4 me-3 me-md-0 mb-4">
+                        <div class="sites-row row mx-1">
+                            <div class="col-12 col-md-4 row-xs">
+                                
+<div class="row ">
+    <div class="col-md-12 col-7 article-img pointer">
+       
+           <h2 onclick="window.location.href='/occasions'" class="mx-0 px-0 pt-2 pb-3">Matériels d'occasion<span class="icon-chevron"></span></h2>
+       
+    </div>     
+    <div class="col-md-12 col-5">
+        <div class="text-end pointer"> 
+        <!--<a href="/occasions" target="_blank" style="color:#000000">-->
+            <img onclick="window.location.href='/occasions'" alt="Logo Terre Net Occasions" loading="lazy" width="87" height="46" src="/Occasions/img/logo-TNO.svg" class="mt-3 d-sm-none ">
+
+        </div>
+    </div>
+</div>
+<div class="row">
+   <div class="col-md-12 col-5 article-img">
+      <figure class="text-left img-mask  pointer">
+            <img onclick="window.location.href='/occasions'" class="img-fluid" loading="lazy" alt="Annonces Occasions" width="267" height="178" src="/Occasions/img/occasion2.jpg">
+      </figure>
+    </div>
+     <div class="col-md-12 col-7">
+        
+         <div class="card-text-wrapper card-body p-0 pointer">
+              <h3 class="article-item-title mb-0 h-auto  pt-0" onclick="window.location.href='/occasions'">
+                Plusieurs milliers d'annonces de matériels agricoles d'occasion<br>
+                <br>
+              </h3>
+              <a href="https://www.terre-net-occasions.fr/" target="_blank" style="color:#000000">
+                <img src="/Occasions/img/logo-TNO.svg" alt="Logo Terre Net Occasions" loading="lazy" width="87" height="46" class="mt-3 d-none d-sm-block">
+              </a>
+         </div>
+         
+   </div>
+</div>
+                            </div>
+                            <div class="col-12 col-md-4 row-xs pb-3 pb-md-0">
+                                <div class="row" onclick="window.location.href='/emplois'">
+  <div class="col-md-12 col-7 article-img pointer">
+    <h2 class="mx-0 px-0 pt-2 pb-3">Emploi<span class="icon-chevron"></span></h2>
+  </div>     
+  <div class="col-md-12 col-5">
+      <div class="text-end"> 
+          <img onclick="window.location.href=''" alt="Logo Jobagri" src="/Services/img/logo_jobagri-pourFA.png" style="max-width:85px" width="85" height="44" loading="lazy" class="mt-3 pt-1 d-sm-none pointer">
+      </div>
+  </div>
+</div>
+<div class="row">
+  <div class="col-md-12 col-5 article-img" onclick="window.location.href='/emplois'">
+    <figure class="text-left img-mask  pointer">
+      <img onclick="window.location.href=''" alt="Emplois Jobagri" class="img-fluid" loading="lazy" width="267" height="179" src="/Services/img/emplois.jpg">
+    </figure>
+  </div>     
+  <div class="col-md-12 col-7 pointer">         
+    <div class="card-text-wrapper card-body p-0">
+      <h3 class="article-item-title mb-0 h-auto  pt-0" onclick="window.location.href='/emplois'">
+        Trouver un emploi, recruter, se former : Retrouvez toutes les offres de la filière agricole
+      </h3>
+      <a href="https://www.jobagri.com/" target="_blank" style="color:#000000">
+        <img src="/Services/img/logo_jobagri-pourFA.png" alt="Logo Jobagri" width="85" height="44" loading="lazy" class="mt-3 pt-1 d-none d-sm-block" style="max-width:85px">
+      </a>
+    </div>        
+  </div>
+</div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                
+<a href="https://www.editions-france-agricole.fr/" target="_blank" style="color:#000000">
+<div class="row">
+    <div class="col-md-12 col-7 article-img">
+        <h2 class="mx-0 px-0 pt-2 pb-3">Éditions<span class="icon-chevron"></span></h2>
+    </div>     
+    <div class="col-md-12 col-5">
+        <div class="text-end">
+                <img src="/images/default/logo_edit_fix.jpg" alt="Logo Editions France Agricole" loading="lazy" width="84" height="43" class="mt-3 d-sm-none ">
+            </div>
+    </div>
+</div>
+<div class="row">
+   <div class="col-md-12 col-5 article-img">
+      <figure class="text-left img-mask">
+                <img src="/images/default/LivresSiteFAEdition.jpg" alt="Editions France Agricole" class="img-fluid" loading="lazy" width="270" height="180">
+      </figure>
+    </div>     
+     <div class="col-md-12 col-7">
+          <div class="card-text-wrapper card-body p-0">
+              <h3 class="article-item-title mb-0 h-auto  pt-0">
+                L'éditeur du monde agricole<br>Des livres pour récolter le succès<br><br>
+              </h3>
+                <img src="/images/default/logo_edit_fix.jpg" alt="Logo Editions France Agricole" loading="lazy" width="84" height="43" class="mt-3 d-none d-sm-block">
+          </div>
+   </div>
+</div>
+</a>
+
+                            </div>
+                        </div>
+                    </div>
+    </div>
+    <div id="fullscreen-widget" style="position:fixed;width:100vw;left:0;bottom:0;overflow:hidden;z-index:1001"></div>
+  </div>
+</div>
+
+
+
+
+        </div>
+  </div>
+      <div class="pub-tag " data-pos="11"><div class=" sas_106889"></div></div>
+  <footer class="footer" style="margin-bottom:120px;">
+    <div class="footer-nav-container clearfix">
+        <div class="footer-top">
+            <div class="container">
+        <div class="row ">
+          <div class="col-md-3 col-6 footer-nav">
+            <ul class="footer-nav-col1 nav-footer">
+              
+
+
+    <div data-id="74"></div>
+<li class="nav-item with-childs " data-menulink-id="893" data-menu-id="74">
+    <a class="nav-link" href=" ">
+        Abonnements
+    </a>
+    <ul>
+<li class="nav-item  " data-menulink-id="894" data-menu-id="74">
+    <a class="nav-link" href="/account/profile " target="_blank">
+        Espace abonn&#xE9;s
+    </a>
+</li><li class="nav-item  " data-menulink-id="895" data-menu-id="74">
+    <a class="nav-link" href="https://abo.lafranceagricole.fr/?utm_source=site.fa&amp;utm_medium=footer-lien&amp;utm_campaign=footer-lien-offreabonnements&amp;at_medium=site.fa&amp;at_campaign=footer-lien-offreabonnements  " target="_blank">
+        Offres d&#x27;abonnements
+    </a>
+</li><li class="nav-item  " data-menulink-id="896" data-menu-id="74">
+    <a class="nav-link" href="https://mozzoportal.publishingcenter.net/la-france-agricole/user/ " target="_blank">
+        Liseuse du magazine
+    </a>
+</li><li class="nav-item  " data-menulink-id="1071" data-menu-id="74">
+    <a class="nav-link" href="/aide/h89 ">
+        FAQ / Aide
+    </a>
+</li>    </ul>
+</li><li class="nav-item with-childs " data-menulink-id="897" data-menu-id="74">
+    <a class="nav-link" href=" ">
+        Publicit&#xE9;
+    </a>
+    <ul>
+<li class="nav-item  " data-menulink-id="898" data-menu-id="74">
+    <a class="nav-link" href="/contact_publicite/p89 " target="_blank">
+        Nous contacter
+    </a>
+</li><li class="nav-item  " data-menulink-id="1852" data-menu-id="74">
+    <a class="nav-link" href="https://www.ngpa-solutions.fr " target="_blank">
+        NGPA Solutions
+    </a>
+</li><li class="nav-item  " data-menulink-id="899" data-menu-id="74">
+    <a class="nav-link" href="http://www.inbound-factory.fr/ " target="_blank">
+        La Factory
+    </a>
+</li><li class="nav-item  " data-menulink-id="900" data-menu-id="74">
+    <a class="nav-link" href="https://www.hyltel.fr/ " target="_blank">
+        Hyltel
+    </a>
+</li><li class="nav-item  " data-menulink-id="901" data-menu-id="74">
+    <a class="nav-link" href="https://www.gfa-events.com/ " target="_blank">
+        GFA Events
+    </a>
+</li>    </ul>
+</li><li class="nav-item with-childs " data-menulink-id="902" data-menu-id="74">
+    <a class="nav-link" href=" ">
+        &#xC9;v&#xE9;nements
+    </a>
+    <ul>
+<li class="nav-item  " data-menulink-id="903" data-menu-id="74">
+    <a class="nav-link" href="https://www.innovagri.com/ " target="_blank">
+        Innov-agri
+    </a>
+</li><li class="nav-item  " data-menulink-id="904" data-menu-id="74">
+    <a class="nav-link" href="https://www.dionysud.com/ " target="_blank">
+        Dionysud
+    </a>
+</li>    </ul>
+</li>
+            </ul>
+          </div>
+          <div class="col-md-3 col-6 footer-nav nav-services">
+            <ul class="footer-nav-col2 nav-footer">
+              
+
+
+    <div data-id="79"></div>
+<li class="nav-item with-childs " data-menulink-id="1031" data-menu-id="79">
+    <a class="nav-link" href=" ">
+        Newsletters
+    </a>
+    <ul>
+<li class="nav-item  " data-menulink-id="1032" data-menu-id="79">
+    <a class="nav-link" href="/newsletters " target="_blank">
+        Inscription / Gestion
+    </a>
+</li>    </ul>
+</li><li class="nav-item with-childs " data-menulink-id="1033" data-menu-id="79">
+    <a class="nav-link" href=" ">
+        Services
+    </a>
+    <ul>
+<li class="nav-item  " data-menulink-id="1034" data-menu-id="79">
+    <button onclick="window.open('https://www.terre-net-occasions.fr/', '_blank')" class="nav-link btn btn-link">
+        Annonces mat&#xE9;riels d&#x27;occasion
+    </button>
+</li><li class="nav-item  " data-menulink-id="1078" data-menu-id="79">
+    <a class="nav-link" href="/archives/t27220 ">
+        Archives par ann&#xE9;e
+    </a>
+</li><li class="nav-item  " data-menulink-id="1035" data-menu-id="79">
+    <button onclick="window.open('https://www.jobagri.com/', '_blank')" class="nav-link btn btn-link">
+        Emplois
+    </button>
+</li><li class="nav-item  " data-menulink-id="1037" data-menu-id="79">
+    <a class="nav-link" href="/account/profile " target="_blank">
+        Mon compte
+    </a>
+</li><li class="nav-item  " data-menulink-id="1072" data-menu-id="79">
+    <a class="nav-link" href="/podcasts/t20376 ">
+        Podcasts
+    </a>
+</li><li class="nav-item  " data-menulink-id="1038" data-menu-id="79">
+    <a class="nav-link" href="/videos/t20390 " target="_blank">
+        Vid&#xE9;os
+    </a>
+</li>    </ul>
+</li>
+            </ul>
+          </div>
+          <div class="col-md-6 col-12 footer-nav nav-group-websites mobile-hidden clearfix">
+            <ul class="footer-nav-col3 nav-footer">
+              
+
+
+    <div data-id="81"></div>
+<li class="nav-item with-childs " data-menulink-id="1047" data-menu-id="81">
+    <a class="nav-link" href=" ">
+        Les sites du groupe
+    </a>
+    <ul>
+<li class="nav-item  " data-menulink-id="2745" data-menu-id="81">
+    <a class="nav-link" href="https://www.agriflix.fr/ " target="_blank">
+        Agriflix
+    </a>
+</li><li class="nav-item  " data-menulink-id="1048" data-menu-id="81">
+    <a class="nav-link" href="https://www.agrodistribution.fr ">
+        Agrodistribution
+    </a>
+</li><li class="nav-item  " data-menulink-id="1049" data-menu-id="81">
+    <a class="nav-link" href="https://www.datagri.com/ " target="_blank">
+        Datagri
+    </a>
+</li><li class="nav-item  " data-menulink-id="1050" data-menu-id="81">
+    <a class="nav-link" href="https://www.materielagricole.info/decisions-machinisme-et-reseaux/t3017 " target="_blank">
+        D&#xE9;cisions Machinisme &amp; R&#xE9;seaux
+    </a>
+</li><li class="nav-item  " data-menulink-id="1052" data-menu-id="81">
+    <a class="nav-link" href="https://www.editions-france-agricole.fr/ " target="_blank">
+        Editions France Agricole
+    </a>
+</li><li class="nav-item  " data-menulink-id="3114" data-menu-id="81">
+    <a class="nav-link" href="https://www.web-agri.fr/eleveur-laitier/t28576 " target="_blank">
+        L&#x27;&#xE9;leveur laitier
+    </a>
+</li><li class="nav-item  " data-menulink-id="1055" data-menu-id="81">
+    <a class="nav-link" href="https://www.jobagri.com/ " target="_blank">
+        Jobagri
+    </a>
+</li><li class="nav-item  " data-menulink-id="1056" data-menu-id="81">
+    <a class="nav-link" href="https://www.lienhorticole.fr/ " target="_blank">
+        Le Lien Horticole
+    </a>
+</li><li class="nav-item  " data-menulink-id="3117" data-menu-id="81">
+    <a class="nav-link" href="https://www.lexagro.fr/?utm_source=site.fa&amp;utm_medium=lexagro_footer&amp;utm_campaign=lexagro_footer&amp;at_medium=site.fa&amp;at_format= lexagro_footer &amp;at_campaign= lexagro_footer " target="_blank">
+        LexAgro
+    </a>
+</li><li class="nav-item  " data-menulink-id="1054" data-menu-id="81">
+    <a class="nav-link" href="https://www.materielagricole.info " target="_blank">
+        Mat&#xE9;riel agricole
+    </a>
+</li><li class="nav-item  " data-menulink-id="1058" data-menu-id="81">
+    <a class="nav-link" href="https://www.materiel-paysage.com/ " target="_blank">
+        Mat&#xE9;riel et Paysage
+    </a>
+</li><li class="nav-item  " data-menulink-id="1059" data-menu-id="81">
+    <a class="nav-link" href="https://www.materiel-paysage.com/distribution-et-reseaux/t20058 " target="_blank">
+        Moteurs &amp; R&#xE9;seaux
+    </a>
+</li><li class="nav-item  " data-menulink-id="1062" data-menu-id="81">
+    <a class="nav-link" href="https://www.terre-net.fr " target="_blank">
+        Terre-net
+    </a>
+</li><li class="nav-item  " data-menulink-id="1063" data-menu-id="81">
+    <a class="nav-link" href="https://www.terre-net-occasions.fr/ " target="_blank">
+        Terre-net Occasions
+    </a>
+</li><li class="nav-item  " data-menulink-id="1064" data-menu-id="81">
+    <a class="nav-link" href="https://www.latoque.fr/ " target="_blank">
+        La Toque
+    </a>
+</li><li class="nav-item  " data-menulink-id="1065" data-menu-id="81">
+    <a class="nav-link" href="https://www.materielagricole.info/materiel-retro/t3015 " target="_blank">
+        Tracteur R&#xE9;tro
+    </a>
+</li><li class="nav-item  " data-menulink-id="1066" data-menu-id="81">
+    <a class="nav-link" href="https://www.vitisphere.com/la-vigne-selection-0.html " target="_blank">
+        La Vigne
+    </a>
+</li><li class="nav-item  " data-menulink-id="1067" data-menu-id="81">
+    <a class="nav-link" href="https://www.vitijob.com/ " target="_blank">
+        Vitijob
+    </a>
+</li><li class="nav-item  " data-menulink-id="1068" data-menu-id="81">
+    <a class="nav-link" href="https://www.vitisphere.com/ " target="_blank">
+        Vitisphere
+    </a>
+</li><li class="nav-item  " data-menulink-id="1069" data-menu-id="81">
+    <a class="nav-link" href="https://www.web-agri.fr/ " target="_blank">
+        Web-agri
+    </a>
+</li>    </ul>
+</li>
+            </ul>
+          </div>
+        </div>
+            </div>
+        </div>
+    </div>
+    <!-- Bottom Footer-->
+    <div class="footer-bottom">
+        <div class="container ">
+            <div class="row ">
+                <div class="col-md-6 col-12 footer-nav">
+                    <ul class="footer-nav-bas nav-footer">
+                        
+
+
+    <div data-id="48"></div>
+<li class="nav-item  " data-menulink-id="522" data-menu-id="48">
+    <a class="nav-link" href="https://ngpa.com/nos-marques/ " target="_blank">
+        Qui sommes-nous ?
+    </a>
+</li><li class="nav-item  " data-menulink-id="523" data-menu-id="48">
+    <a class="nav-link" href="/conditions-generales-d-utilisation/p60 " target="_blank">
+        CGU/CGV
+    </a>
+</li><li class="nav-item  " data-menulink-id="524" data-menu-id="48">
+    <a class="nav-link" href="/contact/p53 ">
+        Contact
+    </a>
+</li><li class="nav-item  " data-menulink-id="525" data-menu-id="48">
+    <a class="nav-link" href="https://ngpa.com/nous-rejoindre/ ">
+        Nos recrutements
+    </a>
+</li><li class="nav-item  " data-menulink-id="526" data-menu-id="48">
+    <a class="nav-link" href="/politique-de-confidentialite/p58 " target="_blank">
+        Gestion de cookies
+    </a>
+</li><li class="nav-item  " data-menulink-id="528" data-menu-id="48">
+    <a class="nav-link" href="/mentions-legales/p52 " target="_blank">
+        Mentions l&#xE9;gales
+    </a>
+</li><li class="nav-item  " data-menulink-id="527" data-menu-id="48">
+    <a class="nav-link" href="/categories " rel="nofollow">
+        Plan du site
+    </a>
+</li><li class="nav-item  " data-menulink-id="529" data-menu-id="48">
+    <a class="nav-link" href="/politique-de-confidentialite/p58 ">
+        Politique de donn&#xE9;es personnelles
+    </a>
+</li>
+                        <li class="nav-item">
+                            <a class="nav-link pointer" onclick="javascript:Didomi.preferences.show()">Gestion des consentements </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-12 footer-nav nav-group-websites ps-3 ps-md-2 clearfix">
+                    <span class="nav-title ellipsis"></span>
+                    <ul class="nav-list footer-rs">
+                        <li class="social-nav pointer " onclick="window.open('https://www.facebook.com/lafranceagricole/'); return false;">
+                            <!-- <a target="_blank" href="https://www.facebook.com/lafranceagricole/">-->
+                            <i class="icon-facebook2"></i>
+                            &nbsp;Facebook
+
+                        </li>
+                        <li class="social-nav pointer " onclick="window.open('https://fr.linkedin.com/company/la-france-agricole-gfa/'); return false;">
+                            <!-- <a target="_blank" href="https://fr.linkedin.com/company/la-france-agricole-gfa/">-->
+                            <i class="icon-linkedin"></i>&nbsp;&nbsp;Linkedin
+
+                        </li>
+                        <li class="social-nav pointer " onclick="window.open('https://twitter.com/franceagricole'); return false;">
+                            <!-- <a target="_blank" href="https://twitter.com/franceagricole">-->
+                            <img src="/images/png/icon-x.png" alt="picto twitter" width="10" height="10" loading="lazy">&nbsp;&nbsp;Twitter
+
+
+                        </li>
+                        <li class="social-nav pointer " onclick="window.open('https://www.instagram.com/lafranceagricolefr/'); return false;">
+                            <!-- <a target="_blank" href="https://www.instagram.com/lafranceagricolefr/">-->
+                            <i class="icon-instagram"></i>&nbsp;&nbsp;Instagram
+
+                        </li>
+                        <li class="social-nav pointer " onclick="window.open('https://www.dailymotion.com/LaFranceAgricole'); return false;">
+                            <!--  <a target="_blank" href="">-->
+                            <img src="/images/icons/dailymotion.svg" alt="picto Dailymotion" width="12" height="12" loading="lazy">&nbsp;&nbsp;Dailymotion
+
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-12 footer-nav nav-group-websites text-center text-md-start clearfix">
+                      <a href="https://ngpa.com/" target="_blank" class="linkLogo">
+                        <span class="textOnLogo">Un site du groupe</span>
+                        <img src="/cms/images/logo-ngpa.png" alt="Logo NGPA" loading="lazy" class="onLogo">
+                      </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+</main>
+
+
+    <link rel="stylesheet" href="/dist/app.css?v=PryK8peON3W3k8mbwWIUCF-QVpkiRazfp1cCnDgKK-U" async="">
+
+  <script src="/cms/js/dailymotion.js"></script>
+  
+   <script type="text/javascript" defer="">
+       var closeBtn = document.getElementsByClassName('closeBtn');
+       for (var i=0;i<closeBtn.length; i++) {
+            closeBtn[i].addEventListener("click", e => close(e), false);
+        }
+       function close(e){
+           e.target.closest('div.collapse').classList.remove("show") ;
+       }   
+      
+    </script>
+  
+
+<script>
+
+</script>
+
+  
+  
+  <script defer="" src="/account/js/favorite.js"></script>
+  <script defer="" src="/js/article.js" id="jsArticle" articleid="866197"></script>
+  <script defer="" src="/redac/dist/article.js" id="jsRedacArticle" articleid="866197"></script>
+    <script src="/account/js/poool_util.js"></script>
+    <script src="/account/js/poool.js"></script>
+  <script defer="">
+    window.addEventListener('load', async function () {
+        let tags = '';
+        // Convertir l'entité HTML en caractères normaux
+          tags +='tag=MHE (maladie h&#xE9;morragique &#xE9;pizootique)|';
+
+                        tags += 'auteur=Eric Roussel|';
+
+        tags += 'idArticle=' + 866197 + '|';
+        var texteNormalise = document.createElement('textarea');
+        texteNormalise.innerHTML = tags;
+        var texteTransforme = texteNormalise.value;
+
+        // Remplacer les caractères en majuscules par leur équivalent en minuscules
+        var texteFinal = texteTransforme.replace(/[A-Z]/g, function (match) {
+            return String.fromCharCode(match.charCodeAt(0) + 32);
+        });
+
+        window._tnpb = window._tnpb || [];
+            _tnpb.push({ "key": "keywords", "value": texteFinal });
+
+    }, false);
+
+
+          window.didomiOnReady = window.didomiOnReady || [];
+          window.didomiOnReady.push(Didomi => {
+              let pooolInitialized = false; // Variable pour éviter les exécutions multiples
+                  if (!pooolInitialized) { // Vérifie si le wall a déjà été initialisé
+                      pooolBuilder.init(Didomi, new pooolBuilder.paywallOptions(
+                          pooolBuilder.paywallType.Article, // Type de contenu Article|Market|Meteo
+                          {
+                              appId: "ke3JrNgqoln9kXj0mYkluiFxxcmL4hTaZjLmbROiGsDyiRO3liTkXY5tKtHsbD5L", // application Poool
+                              didomiCookieId: "c:poool-LKmmyh6x", // identifiant du vendor poool par didomi
+                              title: "FA", // Titre utilisé pour la synchro avec SMC
+                              percent: 90,
+                              widgetId: "#poool-widget",
+                              contentId: "#article-content",
+                              isPremium: "False",
+                              events: {
+                                  "release": function () { // callback de résolution
+                                      util.playPlayer(true);
+                                  },
+                                  "lock": function () { // callback de lock
+                                      util.stopPlayer(true);
+                                  },
+                              }
+                          }
+                      ));
+                      pooolInitialized = true; // Marque le wall comme initialisé
+                  }
+
+            });
+            /* Pub Sticky */
+      /* Méthode async car l'id 'pubPos_10' n'est pas toujours joignable au chargement de la page sur Chrome et ce même si on attend le chargement de la page */
+      async function asyncCall() {
+        var nbCar = document.getElementById("article-content").innerText.length;
+        console.log("Nombre de signes = " + nbCar);
+        //Si il n'y a pas le paywall et si l'article contient plus de 2300 signes et si nous ne trouvons pas dans une page Partner
+        if ('True'.toLowerCase() === 'true' && nbCar > 2300 && '' == '') {
+          document.getElementById("pubSticky").style.height = '150vh';
+          console.log('calling Pub Sticky');
+          while (document.getElementById("pubPos_10") == null) {
+            const result = await resolveAfter2Seconds();
+          }
+          console.log('Pub sticky loaded')
+          document.getElementById("pubPos_10").style.position = 'sticky';
+          document.getElementById("pubPos_10").style.top = '105px';
+        }
+      }
+
+    function resolveAfter2Seconds() {
+      return new Promise((resolve) => {
+        setTimeout(() => {
+          resolve('resolved');
+        }, 2000);
+      });
+    }
+    if (window.matchMedia('(min-width: 768px)').matches) {
+      asyncCall();
+    }
+    /* Fin de la pub sticky */
+</script>
+
+
+
+
+   <script defer="">
+        window.addEventListener('load', function () {
+         
+          pooolBuilder.init(Didomi,new pooolBuilder.paywallOptions(
+          pooolBuilder.paywallType.Bottom,
+          {
+          appId:"ke3JrNgqoln9kXj0mYkluiFxxcmL4hTaZjLmbROiGsDyiRO3liTkXY5tKtHsbD5L", //application Poool
+          didomiCookieId:"c:poool-LKmmyh6x", //identifiant du vendor poool par didomi
+          title:"FA", //Titre utilisé pour la synchro avec SMC TOTO
+          }
+         ));
+        });
+  </script>
+  
+
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W79QSBH" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  
+  <script type="text/javascript" src="https://cdn.by.wonderpush.com/sdk/1.1/wonderpush-loader.min.js"></script>
+  <script type="text/javascript">
+  window.WonderPush = window.WonderPush || [];
+  WonderPush.push(["init", {
+      webKey: "9f6212b94067e7fd60fdf831a75cf2a18c5cde6ac3b8d69c90859f2c58381720",
+  }]);
+</script>
+
+  <!-- Modal -->
+
+<div class="zone-blocage-offrepro-container mt-3">
+  <!-- Modal -->
+  <div class="modal fade" id="abonneModal" tabindex="-1" aria-labelledby="abonneModal" aria-hidden="true" data-bs-backdrop="true" data-bs-keyboard="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-container">
+        <div class="modal-content">
+          <div class="d-flex justify-content-center align-items-center p-2 p-md-4" style="height:51px">
+              <h5 class="modal-title">
+                  <img src="/images/svg/prive.svg" class="pe-2" height="15">
+                Ce service est r&#xE9;serv&#xE9; &#xE0; nos abonn&#xE9;s
+              </h5>
+            <button type="button" class="btn-close fs-7" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+              <div class="text-center title-modal-body">
+                  <object type="image/svg+xml" data="/images/svg/logo-LaFranceAgricole.svg" class="logo-LaFranceAgricole" height="30">
+                    La France Agricole
+                  </object>
+              </div>
+            <div class="content-modal-body"><p>Pour profiter de tous nos services, découvrez vite nos offres d'abonnement.</p></div>
+            <div class="buttons-container-modal m-0 m-md-3">
+                <button class="btn btn-abonne" onclick="window.open('https://abo.lafranceagricole.fr?utm_source=sitefa&amp;utm_medium=BlocageDefault&amp;utm_campaign=CTA-Abo&amp;at_medium=BlocageDefault&amp;at_campaign=CTA-Abo&amp;at_channel=sitefa','_blank')">
+                  Je d&#xE9;couvre les offres &gt;
+                </button>
+            </div>
+              <div class="d-flex justify-content-center mb-2">
+                <div class="modal-footer-content">
+                  <p>Déjà abonné ? <a href="/Account/Signin?urlReferrer=https%3A%2F%2Fwww.lafranceagricole.fr" rel="nofollow">Je me connecte</a></p>
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+</div>  
+</body>
+</html>

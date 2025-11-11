@@ -1,0 +1,3369 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><script></script><script></script>
+<script data-cfasync="false" src="https://cache.consentframework.com/js/pa/26816/c/C7cTD/stub" referrerpolicy="unsafe-url" charset="utf-8" type="text/javascript"></script>
+<script data-cfasync="false" src="https://choices.consentframework.com/js/pa/26816/c/C7cTD/cmp" referrerpolicy="unsafe-url" charset="utf-8" type="text/javascript" async></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R6GEWB8XRZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-R6GEWB8XRZ');
+</script>
+
+
+<!-- PUBLICITES --> 
+<script async src="https://t.seedtag.com/t/0776-7326-01.js"></script>
+<!-- PUBLICITES -->
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta itemprop="articleSection" content="Santé" />
+	<meta itemprop="genre" content="News" />
+	
+	<meta name="apple-itunes-app" content="app-id=669928950">
+	<meta name="google-play-app" content="app-id=com.wat.pourquoidocteur">
+	<meta name="facebook-domain-verification" content="fp5u5w3x3dw5glvnasfimf1aqk13zb" />
+
+	<link rel="apple-touch-icon-precomposed" sizes="57x57" href="https://www.pourquoidocteur.fr/favicons/apple-touch-icon-57x57.png" />
+	<link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://www.pourquoidocteur.fr/favicons/apple-touch-icon-114x114.png" />
+	<link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://www.pourquoidocteur.fr/favicons/apple-touch-icon-72x72.png" />
+	<link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://www.pourquoidocteur.fr/favicons/apple-touch-icon-144x144.png" />
+	<link rel="apple-touch-icon-precomposed" sizes="60x60" href="https://www.pourquoidocteur.fr/favicons/apple-touch-icon-60x60.png" />
+	<link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://www.pourquoidocteur.fr/favicons/apple-touch-icon-120x120.png" />
+	<link rel="apple-touch-icon-precomposed" sizes="76x76" href="https://www.pourquoidocteur.fr/favicons/apple-touch-icon-76x76.png" />
+	<link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://www.pourquoidocteur.fr/favicons/apple-touch-icon-152x152.png" />
+	<link rel="icon" type="image/png" href="https://www.pourquoidocteur.fr/favicons/favicon-196x196.png" sizes="196x196" />
+	<link rel="icon" type="image/png" href="https://www.pourquoidocteur.fr/favicons/favicon-96x96.png" sizes="96x96" />
+	<link rel="icon" type="image/png" href="https://www.pourquoidocteur.fr/favicons/favicon-32x32.png" sizes="32x32" />
+	<link rel="icon" type="image/png" href="https://www.pourquoidocteur.fr/favicons/favicon-16x16.png" sizes="16x16" />
+	<link rel="icon" type="image/png" href="https://www.pourquoidocteur.fr/favicons/favicon-128.png" sizes="128x128" />
+	 
+	<meta name="application-name" content="&nbsp;"/>
+	<meta name="msapplication-TileColor" content="#FFFFFF" />
+	<meta name="msapplication-TileImage" content="https://www.pourquoidocteur.fr/favicons/mstile-144x144.png" />
+	<meta name="msapplication-square70x70logo" content="https://www.pourquoidocteur.fr/favicons/mstile-70x70.png" />
+	<meta name="msapplication-square150x150logo" content="https://www.pourquoidocteur.fr/favicons/mstile-150x150.png" />
+	<meta name="msapplication-wide310x150logo" content="https://www.pourquoidocteur.fr/favicons/mstile-310x150.png" />
+	<meta name="msapplication-square310x310logo" content="https://www.pourquoidocteur.fr/favicons/mstile-310x310.png" />
+	<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
+	<meta name="author" content="pourquoidocteur.fr" />
+	<meta name="theme-color" content="#ffffff">
+	<meta name="referrer" content="no-referrer-when-downgrade">
+	<meta name="google-site-verification" content="Gggei65urP7LP2POOlpi63ELswRAzJeM7BjzBOqRpmc" />
+		<!--  apple Login -->
+		<meta name="appleid-signin-client-id" content="fr.pourquoidocteur.www">
+        <meta name="appleid-signin-scope" content="name email">
+        <meta name="appleid-signin-redirect-uri" content="https://www.pourquoidocteur.fr/appleOauth/appleredirect.php">
+        <meta name="appleid-signin-state" content="stateapple01">
+		<meta name="appleid-signin-use-popup" content="true">
+		<!--  apple Login -->
+<title>Grippe aviaire : un dauphin infecté découvert en Floride</title>
+		 
+		 <meta name="description" content="Des chercheurs de l'universit&eacute; de Floride rapportent avoir d&eacute;couvert un dauphin infect&eacute; par le virus de la grippe aviaire hautement pathog&egrave;ne." />
+		 <link rel="canonical" href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride" />
+		 <meta property="og:title" content="Grippe aviaire : un dauphin infecté découvert en Floride" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride" />
+<link rel="image_src" type="image/jpeg" href="https://www.pourquoidocteur.fr/media/article/istock-1256987005-1714385826.jpg" />
+<meta property="og:image" content="https://www.pourquoidocteur.fr/media/article/istock-1256987005-1714385826.jpg" />
+<meta property="og:site_name" content="www.pourquoidocteur.fr" />
+<meta property="fb:app_id" content="213540372041336" />
+<meta itemprop="headline" content="Grippe aviaire : un dauphin infecté découvert en Floride">
+<meta itemprop="description" content="Des chercheurs de l'universit&eacute; de Floride rapportent avoir d&eacute;couvert un dauphin infect&eacute; par le virus de la grippe aviaire hautement pathog&egrave;ne.">
+<meta itemprop="image" content="https://www.pourquoidocteur.fr/media/article/istock-1256987005-1714385826.jpg" />
+<meta name="keywords" CONTENT="grippe aviaire,transmission,cerveau">
+<meta property="og:description" content="Des chercheurs de l'universit&eacute; de Floride rapportent avoir d&eacute;couvert un dauphin infect&eacute; par le virus de la grippe aviaire hautement pathog&egrave;ne..">
+<meta property="article:publisher" content="https://www.facebook.com/Pourquoidoc"/>
+<meta property="article:tag" content="grippe aviaire,transmission,cerveau"/>
+<meta property="article:section" content="Santé"/>
+<meta property="article:published_time" content="2024-04-29T13:00:00+02:00" />
+<meta property="article:modified_time" content="2024-04-29T13:00:00+02:00" />
+<meta property="al:web:url" content="https://www.pourquoidocteur.fr/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Pourquoidocteur">
+<meta name="twitter:creator" content="@Pourquoidocteur">
+<meta name="twitter:title" content="Grippe aviaire : un dauphin infecté découvert en Floride">
+<meta name="twitter:description" content="Des chercheurs de l'universit&eacute; de Floride rapportent avoir d&eacute;couvert un dauphin infect&eacute; par le virus de la grippe aviaire hautement pathog&egrave;ne..">
+<meta name="twitter:image" content="https://www.pourquoidocteur.fr/media/article/istock-1256987005-1714385826.jpg">
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:image:width" content="472" />
+<meta property="og:image:height" content="345" />
+<meta property="og:country-name" content="France">
+		 	<!--JSON LDP -->
+	<script type="application/ld+json"> 
+		[{
+			"@context": "http:\/\/schema.org",
+			"@type": "Organization",
+			"name": "Pourquoi Docteur",
+			"url": "https:\/\/www.pourquoidocteur.fr\/",
+			"logo": {
+					  "@type": "ImageObject",
+					  "url": "https:\/\/www.pourquoidocteur.fr\/themes\/theme_pqd_2018\/images\/round_logo.png"},
+			"sameAs": [
+			"https:\/\/www.facebook.com\/Pourquoidoc",
+			"https:\/\/twitter.com\/PourquoiDocteur" 
+			]
+		},
+		{
+			"@context": "http:\/\/schema.org",
+			"@type": "WebSite",
+			  "name": "Pourquoi Docteur",
+			  "url": "https:\/\/www.pourquoidocteur.fr\/",
+			"potentialAction": {
+			   "@type": "SearchAction",
+			   "target": "https:\/\/www.pourquoidocteur.fr\/Search\/{query_term}",
+			   "query-input": "required name=query_term"
+			}		
+		}
+		,{
+				 "@context": "https:\/\/schema.org",
+				 "@type": "WebPage",
+				 "name": "Grippe aviaire : un dauphin infect\u00e9 d\u00e9couvert en Floride",				 
+				 "description": "Des chercheurs de l'universit\u00e9 de Floride rapportent avoir d\u00e9couvert un dauphin infect\u00e9 par le virus de la grippe aviaire hautement pathog\u00e8ne.",				
+				 "breadcrumb":{
+				   "@context": "https:\/\/schema.org",
+				   "@type":"BreadcrumbList",
+				   "itemListElement": [{
+						"@type": "ListItem",
+						"position": 1,
+						"name": "Accueil",
+						"item": {
+						  "@id": "https:\/\/www.pourquoidocteur.fr"						 
+						 }
+				    },{
+						"@type": "ListItem",
+						"position": 2,
+						"name": "Question d\u0027actu",
+						"item": {
+						  "@id":  "https:\/\/www.pourquoidocteur.fr\/Question-d-actu"							
+					}
+					}]
+				 }
+				},
+				{
+
+				  "@context": "http:\/\/schema.org",
+				  "@type": "NewsArticle",
+				  "articleSection": "Question d\u0027actu",
+				  "dateModified": "2024-04-29T13:00:00+02:00",
+				  "datePublished": "2024-04-29T13:00:00+02:00",
+				  "description": "Des chercheurs de l'universit\u00e9 de Floride rapportent avoir d\u00e9couvert un dauphin infect\u00e9 par le virus de la grippe aviaire hautement pathog\u00e8ne.",
+				  "headline": "Grippe aviaire : un dauphin infect\u00e9 d\u00e9couvert en Floride",							
+				  "mainEntityOfPage":{
+					"@type":"WebPage",
+					"@id":"https:\/\/www.pourquoidocteur.fr\/Articles\/Question-d-actu\/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride"				  
+				  },
+				  "publisher": {
+				    "@context": "http:\/\/schema.org",
+					"@type": "Organization",
+					"name": "Pourquoi Docteur ? ",
+					"url": "https:\/\/www.pourquoidocteur.fr\/",
+					"logo": {
+					  "@type": "ImageObject",
+					  "url": "https:\/\/www.pourquoidocteur.fr\/themes\/themeprqdoc\/img\/logo_new_185x60.png"					}
+				  },
+			      "url": "https:\/\/www.pourquoidocteur.fr\/Articles\/Question-d-actu\/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride",
+				  "author": {
+					"@type": "Person",
+					"name": "Sophie Raffin",
+					"url": "https:\/\/www.pourquoidocteur.fr\/Auteurs\/146-Sophie-Raffin"					
+					},
+				  "articleBody":  "Alors que la souche H5N1 de la grippe aviaire s\u00e9vit aux USA, les scientifiques s\u2019alarment face \u00e0 la propagation du virus qui touche principalement les oiseaux, \u00e0 de nouvelles esp\u00e8ces. Apr\u00e8s avoir identifi\u00e9 l\u2019agent pathog\u00e8ne dans du lait de vache, une nouvelle d\u00e9couverte se r\u00e9v\u00e8le inqui\u00e9tante.\r\nUne \u00e9quipe de l\u2019universit\u00e9 de Floride rapporte le cas d'un grand dauphin infect\u00e9 par le virus de la grippe aviaire hautement pathog\u00e8ne dans la revue Communications Biology.\r\nGrippe aviaire : une charge virale \u00e9lev\u00e9e dans le cerveau du dauphin\r\nUn grand dauphin (Tursiops truncatus) en d\u00e9tresse a \u00e9t\u00e9 rep\u00e9r\u00e9 pr\u00e8s d\u2019une digue dans le comt\u00e9 de Dixie (Floride), le 29 mars 2022. Malgr\u00e9 les tentatives de sauvetage des personnes pr\u00e9sentes, l\u2019animal est mort. Pour tenter de comprendre les causes de sa mort, les chercheurs de l\u2019universit\u00e9 de Floride ont transport\u00e9 la d\u00e9pouille dans leur laboratoire et r\u00e9alis\u00e9 des examens.\r\nEn plus d\u2019une n\u00e9crose neuronale et d\u2019une inflammation c\u00e9r\u00e9brale, les tests ont r\u00e9v\u00e9l\u00e9 la pr\u00e9sence importante du virus de la grippe aviaire hautement pathog\u00e8ne dans le cerveau du mammif\u00e8re marin. &quot;Il a \u00e9t\u00e9 confirm\u00e9 qu'il s'agissait du virus HPAI A (H5N1) du clade HA 2.3.4.4b&quot;, pr\u00e9cisent les auteurs dans leur communiqu\u00e9.\r\nEn revanche, l\u2019agent pathog\u00e8ne n\u2019a pas \u00e9t\u00e9 retrouv\u00e9 dans les tissus pulmonaires du c\u00e9tac\u00e9 d\u00e9c\u00e9d\u00e9.\r\nLes chercheurs pr\u00e9cisent qu\u2019il s\u2019agit du premier cas de grippe aviaire chez un dauphin rapport\u00e9 dans la litt\u00e9rature scientifique. Grippe aviaire : une transmission au dauphin myst\u00e9rieuse\r\nLes chercheurs ont s\u00e9quenc\u00e9 les g\u00e9nomes des oiseaux locaux et examin\u00e9 les virus des populations de phoques du Nord-Est pour tenter de comprendre l\u2019origine de l\u2019infection du c\u00e9tac\u00e9. Malgr\u00e9 ces nombreuses analyses, la question reste enti\u00e8re. &quot;Nous ne savons toujours pas o\u00f9 le dauphin a contract\u00e9 le virus et des recherches suppl\u00e9mentaires doivent \u00eatre men\u00e9es&quot;, explique Pr Richard Webby, auteur correspondant de l'article et directeur du World Health Organization Collaborating Center for Studies on the Ecology of Influenza in Animals and Birds \u00e0 St. Jude's.\r\nPour l\u2019\u00e9quipe, la d\u00e9couverte souligne &quot;l'importance de suivre des protocoles de bios\u00e9curit\u00e9 appropri\u00e9s lors du travail avec des mammif\u00e8res marins \u00e9chou\u00e9s et de recueillir des tissus c\u00e9r\u00e9braux lors des examens post-mortem des mammif\u00e8res marins, car des charges virales \u00e9lev\u00e9es y ont \u00e9t\u00e9 d\u00e9tect\u00e9es&quot;. Par ailleurs, elle demande que &quot;le d\u00e9pistage des virus de la grippe aviaire devrait faire partie des examens de routine dans les enqu\u00eates sur les \u00e9chouages de mammif\u00e8res marins, en particulier si l'animal pr\u00e9sente des signes neurologiques&quot;. Ces \u00e9l\u00e9ments pourraient \u00e0 terme aider \u00e0 identifier l\u2019incidence de la maladie ainsi que l\u2019origine de la transmission.",			
+				  "associatedMedia": [{
+					"@type": "ImageObject",
+					"url": "https:\/\/www.pourquoidocteur.fr\/media\/article\/istock-1256987005-1714385826.jpg",
+					"caption": "Grippe aviaire : un dauphin infect\u00e9 d\u00e9couvert en Floride"				 
+				 }],
+			      "image": {
+					"@type": "ImageObject",
+					"url": "https:\/\/www.pourquoidocteur.fr\/media\/article\/ggl1200_istock-1256987005-1714385826.jpg",
+					"caption":  "Grippe aviaire : un dauphin infect\u00e9 d\u00e9couvert en Floride",
+					"author": "slowmotiongli\/istock"
+				  },				  
+				  "keywords":  "grippe aviaire, transmission, cerveau"				
+				}]
+			</script>		
+
+		<!-- fin ldp json -->	
+			
+
+    <link rel="shortcut icon" href="https://www.pourquoidocteur.fr/favicons/favicon.ico" />
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/bootstrap.min.css">
+    <!-- Scrollbar css -->
+    <link rel="stylesheet"    href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/jquery.mCustomScrollbar.css" />
+    <link rel="stylesheet"    href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/scrolling-tabs.css" />
+    <!-- Owl Carousel css -->
+    <link rel="stylesheet"    href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/owl-carousel/owl.carousel.css" />
+    <link rel="stylesheet"    href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/owl-carousel/owl.theme.css" />
+    <link rel="stylesheet"    href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/owl-carousel/owl.transitions.css" />
+    <!-- youtube css -->
+    <link rel="stylesheet"    href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/RYPP.css" />
+    <!-- jquery-ui css -->
+    <link rel="stylesheet" href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/jquery-ui.min.css">
+    <!-- animate -->
+    <link rel="stylesheet" href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/animate.min.css">
+    <!-- fonts css -->
+    <link rel="stylesheet" href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/font-awesome/css/font-awesome.min.css">
+
+
+    
+    <link rel="stylesheet"    href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/Pe-icon-7-stroke.css" />
+    <link rel="stylesheet"    href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/flaticon.css" />
+    <!-- custom css -->
+    <link rel="stylesheet" href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/style.css">
+    <link rel="stylesheet" href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/custom.css">
+    <link rel="stylesheet"    href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/newsletter.css" />
+	
+
+  <!-- Taboola Web Push SDK -->
+  <script async src="https://cdn.taboola.com/webpush/publishers/1929001/taboola-push-sdk.js"></script>			
+</head>
+
+<body>
+
+ <!--    <div class="se-pre-con"></div>-->
+<header>
+    <!-- top header -->
+        <div class="top_header">
+            <div class="container">
+                <div class="row vertical-align-center">
+                    <div class="col-sm-6 col-md-6 pull-left">
+                        <div class="top_header_menu_wrap">
+                                                        <ul class="top-header-menu">
+                                
+                                
+						
+							<script type="text/javascript">
+function getusermenu () 
+{
+							$.ajax({
+	// var dataString = 'userIDFront='+  container;
+	// type: "POST",
+	url: "https://www.pourquoidocteur.fr/index.php?op=home&action=getuser",
+	// data: dataString,
+	cache: false,
+	success: function(html)
+	{
+		//alert(html);
+	$("#username").html(html);
+	}
+	});
+}
+
+function saveuservisit () 
+{
+		var page_visite = "https%3A%2F%2Fwww.pourquoidocteur.fr%2FArticles%2FQuestion-d-actu%2F47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride";
+		// var ip_visiteur = "";
+		// var ip_user = "";
+		var ip_serveur = "176.31.223.23";
+	
+		var dataString = 'page_visite='+ page_visite +'&ip_serveur='+ ip_serveur  ;
+	$.ajax({
+	type: "GET",
+	url: "https://www-org.pourquoidocteur.fr/index.php?op=home&action=storeStatsvisit",
+	crossDomain: true,
+	dataType: 'jsonp',
+	data: 'page_visite='+ page_visite +'&ip_serveur='+ ip_serveur,
+	cache: false,
+	success: function(html)
+	{
+	}
+	});
+}
+	
+							</script>
+							<li class="dropdown" id="username">
+
+                                <li><a href="mailto:contact@pourquoi-docteur.fr">CONTACT</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="col-sm-6 col-md-6 pull-right hidden-xs">
+                       <!--- <div class="social">
+                            <ul>
+                                <li><a href="https://www.facebook.com/Pourquoidoc" class="facebook"><i class="fa  fa-facebook"></i><span class="sr-only">Facebook</span>
+                                <li><a href="https://twitter.com/PourquoiDocteur" class="twitter"><i class="fa  fa-twitter"></i><span class="sr-only">Facebook</span>
+                                <li><a href="https://www.youtube.com/channel/UCtNyuN_HFlNYO0-gqXwhLTg" class="youtube"><i class="fa fa-youtube"><span class="sr-only">Facebook</span>
+                            </ul>
+                        </div>---->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="top_banner_wrap navbar navbar-inverse" data-spy="affix" data-offset-top="45">
+            <div class="container">
+                <div class="row vertical-align-center">
+
+
+					<div class="col-lg-4 col-md-4 col-xs-8 col-lg-push-4 col-md-push-4">
+                        <div class="header-logo">
+                            <a href="https://www.pourquoidocteur.fr/">
+                                <img width="100" height="100" loading="lazy" title="Pourquoi Docteur" class="td-retina-data img-responsive" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/images/logo17.png" alt="Pourquoi Docteur?" data-pagespeed-no-transform>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-4 col-xs-4 col-lg-pull-4 col-md-pull-4">
+                        <div id="showLeft" class="nav-icon">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="ml30" style="color: #000">Menu</div>
+                    </div>
+
+                    
+                    
+					
+                    <div class="col-lg-4 col-md-4 col-sm-4 hidden-xs">
+					<style>
+							.gsc-search-button-v2 {
+								font-size: 0;
+								padding: 6px 27px;
+								width: auto;
+								vertical-align: middle;
+								border: 1px solid #666;
+								border-radius: 2px;
+								border-color: #e30613 !important;
+								background-color: #e30613 !important;
+								background-image: linear-gradient(top, #4d90fe, #4787ed);
+							}
+					</style>		
+						<script async src="https://cse.google.com/cse.js?cx=f1973524194f54b94">
+						</script>
+						<div class="gcse-search" enablehistory="false"></div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+            
+        <nav class="mobile-menu" id="mobile-menu">
+
+            <div class="sidebar-nav">
+                <ul class="nav side-menu">
+                    <li id="close-menu" class="pull-right" style="z-index: 99999999">
+                        <i class="fa fa-times-circle fa-2x" style="color: #fff"></i>
+                    </li>
+                    <li class="sidebar-search">
+					 <form action="https://www.pourquoidocteur.fr/Search" method="POST" id="serach_to">
+                         <div class="input-group custom-search-form" style="width: 200px; float: right;">
+                            <input type="text" class="form-control" name="query_term" placeholder="Rechercher...">
+                            <span class="input-group-btn">
+                                <button id="Recherchermenu" aria-label="Rechercher menu" class="btn mobile-menu-btn" type="button" onclick="Javascript:document.getElementById('serach_to').submit();">
+                                    <i class="fa fa-search"></i>
+                                </button>
+                            </span>
+                        </div>
+						</form>
+                        <!-- /input-group -->
+                    </li>
+                    <li>
+                        <a href="https://www.pourquoidocteur.fr/">Accueil</a>
+                    </li>
+                    <li>
+                        <a href="https://www.pourquoidocteur.fr/Rubrique/2-Question-d-actu">Question d'actu</a>
+                    </li>
+                    <li>
+                        <a href="https://www.pourquoidocteur.fr/podcasts">LES PODCASTS</a>
+                    </li>					
+                    <li>
+                        <a href="#">Santé TV<span class="fa arrow"></span></a>
+                        <ul class="nav nav-second-level collapse">
+                            <li>
+                                <a href="https://www.pourquoidocteur.fr/invite-de-la-semaine">L'invité santé</a>
+                            </li>
+                            <li>
+                                <a href="https://www.pourquoidocteur.fr/c-notre-sante-tv">C'est notre santé</a>
+                            </li>
+                            <li>
+                                <a href="https://www.pourquoidocteur.fr/Geste-Sante">Gestes santé</a>
+                            </li>
+                            <li>
+                                <a href="https://www.pourquoidocteur.fr/Sante-TV">Santé TV</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="https://www.pourquoidocteur.fr/Mieux-Vivre">Mieux vivre</a></li>
+                    <li><a href="https://www.pourquoidocteur.fr/Sommaire-Maladie">Maladies</a></li>
+                    <li><a href="https://www.pourquoidocteur.fr/Sommaire-Jaimal">J'ai mal</a></li>
+                    <li><a href="https://www.pourquoidocteur.fr/Jai-Mal/14-J-ai-mal">Symptômes</a></li>
+					<li><a href="https://www.pourquoidocteur.fr/Sommaire-Traitement">Traitements</a></li>
+                    <li><a href="https://www.pourquoidocteur.fr/Medicament-Sommaire/A">Médicaments</a></li>
+                    <li><hr class="menu-separator"></li>
+                    <li><a href="https://www.pourquoidocteur.fr/donnees-personnelles-et-cookies">Données personnelles et cookies</a></li>
+                    <li><a href="https://www.pourquoidocteur.fr/Qui-somme-nous">Qui sommes-nous</a></li>
+                    <li><a href="https://www.pourquoidocteur.fr/Condition-d-utilisation">Conditions d'utilisation</a></li>
+					<li><a href="https://www.pourquoidocteur.fr/Mentions-legales">Mentions Légales</a></li>
+                    <li><a href="mailto:contact@pourquoi-docteur.fr">Nous contacter</a></li>
+                    <li><hr class="menu-separator"></li>
+                    <li>
+                        <div class="social">
+                        <ul>
+                                <li><a aria-label="facebook" href="https://www.facebook.com/Pourquoidoc" class="facebook" title="facebook"><i class="fa  fa-facebook"></i><span class="sr-only">Facebook</span>
+                                <li><a aria-label="twitter" href="https://twitter.com/PourquoiDocteur" class="twitter" title="twitter"><i class="fa  fa-twitter"></i><span class="sr-only">Twitter</span></a></li>
+                                <li><a aria-label="youtube" href="https://www.youtube.com/channel/UCtNyuN_HFlNYO0-gqXwhLTg" class="youtube" title="youtube"><i class="fa  fa-youtube-play"></i><span class="sr-only">Instagram</span></a></li>
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+       
+
+<script type="text/javascript">
+  window._taboola = window._taboola || [];
+  _taboola.push({article:'auto'});
+  !function (e, f, u, i) {
+    if (!document.getElementById(i)){
+      e.async = 1;
+      e.src = u;
+      e.id = i;
+      f.parentNode.insertBefore(e, f);
+    }
+  }(document.createElement('script'),
+  document.getElementsByTagName('script')[0],
+  '//cdn.taboola.com/libtrc/pourquoidocteur-/loader.js',
+  'tb_loader_script');
+  if(window.performance && typeof window.performance.mark == 'function')
+    {window.performance.mark('tbl_ic');}
+</script>
+
+        <!-- navber -->
+    </header>
+	
+
+<!-- PUBLICITES -->
+<div id="132393-47"><script src="//ads.themoneytizer.com/s/gen.js?type=47"></script><script src="//ads.themoneytizer.com/s/requestform.js?siteId=132393&formatId=47"></script></div>
+
+
+<!-- PUBLICITES -->
+
+
+
+
+
+
+   
+ 
+<style>
+#pbtag * {
+  all: unset
+}
+.Content {
+  
+  padding-bottom: 56.5% !important;
+}
+.EmbedFrame {
+  
+  padding-bottom: 56.5% !important;
+}
+			
+</style>
+
+
+
+ <script type="text/javascript" >
+ 
+
+		
+function afficherDiv(divID) {
+		divID = typeof divID !== 'undefined' ? divID : 'commentDiv';
+		$('#'+divID).show('slow');
+	}
+		
+function hideDiv(divID) {
+		divID = typeof divID !== 'undefined' ? divID : 'commentDiv';
+		$('#'+divID).hide('slow');
+	} 
+function getCommentsData () 
+{
+	//Jinteractive = jQuery.noConflict();
+	var html_test = '';
+	linkURL = 'https://www.pourquoidocteur.fr/index.php?op=NewCommentsFeeder&articleID=47612';
+                  jQuery.ajax({ // ajax
+                        url:linkURL, // url de la page à charger
+                        cache: false, // pas de mise en cache
+                        success:function(html){
+                           //alert(html);
+                           html_test = html.replace(/^\s+/g,'').replace(/\s+$/g,'')
+						   document.getElementById('responseDiv').innerHTML = html_test;
+						  
+							},
+                        error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+                        //alert(errorThrows);
+                        }
+                        });
+		return html_test;				
+}
+
+function alerter (commentID) 
+{
+	//Jinteractive = jQuery.noConflict();
+	var html_test = '';
+	var inter = 'alertDiv'+commentID;
+	var interContainer = 'alertDivContainer'+commentID;
+	
+	linkURL = 'https://www-org.pourquoidocteur.fr/index.php?op=NewCommentsFeeder&action=addAlert&commentID='+commentID;
+                  jQuery.ajax({ // ajax
+                        url:linkURL, // url de la page à charger
+                        cache: false, // pas de mise en cache
+                        success:function(html){
+                           //alert(html);
+                           html_test = html.replace(/^\s+/g,'').replace(/\s+$/g,'')
+						   document.getElementById(inter).innerHTML = html_test;
+						  $('#'+interContainer).show('slow');
+							},
+                        error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+                        //alert(errorThrows);
+                        }
+                        });
+		return html_test;				
+}
+
+function addComment (action, commentaire, father) 
+{
+	//Jinteractive = jQuery.noConflict();
+	//alert(commentaire);
+	//alert(document.getElementById(commentaire).value);
+	var html_test = '';
+	//alert(encodeURIComponentdocument.getElementById(commentaire).value));
+	linkURL = 'https://www-org.pourquoidocteur.fr/index.php?op=NewCommentsFeeder&father='+father+'&action='+action+'&articleID=47612&comment='+encodeURIComponent(document.getElementById(commentaire).value);
+                  jQuery.ajax({ // ajax
+                        url:linkURL, // url de la page à charger
+                        cache: false, // pas de mise en cache
+						xhrFields: { withCredentials: true },
+						crossDomain: true,
+                        success:function(html){
+                           //alert(html);
+                           html_test = html.replace(/^\s+/g,'').replace(/\s+$/g,'');
+                           $('#commentDiv').hide('slow');
+                           if(father == 0)
+                           {
+                           	$('#commentDiv').hide('slow');                           	
+						    document.getElementById('greetingDiv').innerHTML = html_test;
+						    $('#greetingDivContainer').show('slow');
+						    
+						   }
+						   else
+						   {
+						   		var inter = 'greetingDiv'+father;
+						   		var interContainer = 'greetingDivContainer'+father;
+						   		var interComment = 'commentDiv'+father;
+						   		$('#'+interComment).hide('slow');
+						   		document.getElementById(inter).innerHTML = html_test;
+						   		$('#'+interContainer).show('slow');
+						   		
+						   }
+						  getCommentsData();
+							},
+                        error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+                        //alert(errorThrows);
+                        }
+                        });
+		return html_test;
+						
+}
+
+function sleep(milliseconds) {
+  var start = new Date().getTime();
+  for (var i = 0; i < 1e7; i++) {
+    if ((new Date().getTime() - start) > milliseconds){
+      break;
+    }
+  }
+}
+
+	 /* $(document).ready(function() {
+	  	
+	$(".various").fancybox({
+		maxWidth	: 800,
+		maxHeight	: 600,
+		fitToView	: false,
+		width		: '70%',
+		height		: '70%',
+		autoSize	: false,
+		closeClick	: false,
+		openEffect	: 'none',
+		closeEffect	: 'none'
+	});
+});*/
+	  function plus_font_size()
+ {
+var size_plus=parseInt(document.getElementById('text_size').value)+1;
+if(size_plus < 41)
+{
+document.getElementById('text_size').value=size_plus;
+$('.content > p').css('font-size',size_plus+2+'px');	 
+$('.article-upper-title').css('font-size',size_plus+'px');	 
+$('.mt10').css('font-size',size_plus+'px');	 
+$('.mt0 mb20 chapo').css('font-size',size_plus+'px');	 
+$('.related-links-container').css('font-size',size_plus+'px');	 
+}
+}
+ function moins_font_size()
+ {
+var size_plus=parseInt(document.getElementById('text_size').value)-1;
+if(size_plus > 6)
+{
+	//new_size=20;
+document.getElementById('text_size').value=size_plus;
+$('.content > p').css('font-size',size_plus+'px');	 
+$('.article-upper-title').css('font-size',size_plus+'px');	 
+$('.mt10').css('font-size',size_plus+'px');	 
+$('.mt0 mb20 chapo').css('font-size',size_plus+'px');	 
+$('.related-links-container').css('font-size',size_plus+'px');	}
+}
+
+
+ 
+	  
+	  </script>
+<script>
+	
+ 
+function printDiv_article()
+{
+
+
+  var divToPrint=document.getElementById('texte_contenu').innerHTML;
+  var printer=	document.getElementById('printer_eliminer').innerHTML;
+  //var mail=	document.getElementById('mail_eliminer').innerHTML;
+  var A=	document.getElementById('A_eliminer').innerHTML;
+  var all_recommandons=	document.getElementById('newsletterDivAbonn').innerHTML;
+  /*var responseDiv=	document.getElementById('responseDiv').innerHTML;
+  var all_b_recomm=	document.getElementById('all_b_recomm').innerHTML;
+  var Imgprint=document.getElementById('Imgprint').innerHTML;
+  */
+  divToPrint=divToPrint.replace(printer, "");
+   //divToPrint=divToPrint.replace(mail, "");
+    divToPrint=divToPrint.replace(A, "");
+	divToPrint=divToPrint.replace(all_recommandons, "");
+	/*divToPrint=divToPrint.replace(responseDiv, "");
+	divToPrint=divToPrint.replace(all_b_recomm, "");
+	divToPrint=divToPrint.replace(Imgprint, "");*/
+	  
+
+ var reg=new RegExp("(<a)", "g");
+	var reg1=new RegExp("(/a )", "g");
+    divToPrint = divToPrint.replace(reg, "<span");
+divToPrint = divToPrint.replace(reg1, "/span");
+  var newWin=window.open('gfdfg','Print-Window','width=1200,height=1000,scrollbars=yes');
+
+  newWin.document.open();
+   newWin.document.write('<title>Grippe aviaire : un dauphin infecté découvert en Floride</title>');
+     newWin.document.write('<link href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/bootstrap.min.css" rel="stylesheet">');
+     newWin.document.write('<link rel="stylesheet" href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/font-awesome/css/font-awesome.min.css">');
+     
+     newWin.document.write('<link href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/style.css" rel="stylesheet" type="text/css">');
+     newWin.document.write('<link href="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/css/custom.css" rel="stylesheet" type="text/css">');
+	
+
+	newWin.document.write('<body onload="window.print()" style="overflow-x:hidden;min-height:1000px;overflow-y: auto;" > <div class="header-logo"> <img class="td-retina-data img-responsive" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/images/logo17.png" alt=""> </a> <br><hr> </div><div style="margin:5%">');
+     newWin.document.write(''+divToPrint+'');
+    newWin.document.write('</div>');
+
+
+  newWin.document.close();
+
+ 
+
+}
+</script>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <!-- newsfeed Area -->
+    <section>
+        <div class="container">
+            <div class="">
+			
+			
+                <div class="col-md-9">
+				<input id="text_size" value="14" type="hidden">
+				
+					<div class="row">
+
+                    <!-- Left column -->
+                     <div class="col-md- col-sm-2 sticky hidden-xs">
+
+                        <div class="row text-center">
+                            <div class="utils-container">
+
+                                <div class="utils-item">
+                                   <a  onclick="javascript:window.open('https://www.facebook.com/sharer/sharer.php?kid_directed_site=0&sdk=joey&u=https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride&display=popup&ref=plugin&src=share_button','','width=600,height=600')">
+                                        <div class="widget-icon bg-color-facebook">
+                                            <i class="fa fa-facebook fa-lg" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="widget-tip bg-color-facebook color-white">
+                                            Partager avec Facebook
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="utils-item">
+                                    <a onclick="window.open(this.href,'', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;" href="http://twitter.com/share?url=https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride">
+										<div class="widget-icon bg-color-twitter" style="padding-top: 8px;background: #000 !important;">                                           
+										  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+											<path d="M20.66 3H17.4L12.64 9.15L7.98 3H2L9.6 12.47L2.36 21H5.63L10.73 14.45L15.69 21H21.63L13.6 10.05L20.66 3Z"></path>
+										  </svg>
+										</div>
+                                        <div class="widget-tip bg-color-twitter color-white" style="background: #000 !important;">
+                                            Partager avec X
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="utils-item">
+                                    <a onclick="window.open(this.href,'', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;" href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride">
+                                        <div class="widget-icon bg-color-linkedin">
+                                            <i class="fa fa-linkedin fa-lg" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="widget-tip bg-color-linkedin color-white">
+                                            Partager avec Linkedin
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="utils-item">
+                                    <a data-target="#basicModal" data-toggle="modal" href="#"> 
+                                        <div class="widget-icon bg-color-orange">
+                                            <i class="fa fa-paper-plane fa-lg" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="widget-tip bg-color-orange color-white">
+                                            Envoyer par mail
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="utils-item">
+                                    <a onclick="plus_font_size()" style="cursor:pointer" title="Agrandir le texte">
+                                        <div class="widget-icon bg-color-light-gray">
+                                            <i class="fa fa-search-plus fa-lg color-dark-gray" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="widget-tip bg-color-light-gray color-dark-gray">
+                                            Agrandir le texte
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="utils-item">
+                                    <a onclick="moins_font_size()" style="cursor:pointer">
+                                        <div class="widget-icon bg-color-light-gray">
+                                            <i class="fa fa-search-minus fa-lg color-dark-gray" aria-hidden="true"></i>
+                                        </div>
+                                        <div class="widget-tip bg-color-light-gray color-dark-gray">
+                                            Réduire le texte
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="utils-item">
+                                    <a href="https://www.pourquoidocteur.fr/ApplicationMobile" target="_blank">
+                                        <div class="widget-icon bg-color-blue">
+                                            <i class="fa fa-mobile fa-2x" aria-hidden="true" style="margin-top: -7px;"></i>
+                                        </div>
+                                        <div class="widget-tip bg-color-blue color-white">
+                                            Nos applis
+                                        </div>
+                                    </a>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <!-- Center column -->
+                    <div class="col-md-10 col-sm-10">
+
+                        <!-- QA -->
+						
+						                        <section>
+                            <h3 class="category-headding "><a href="https://www.pourquoidocteur.fr/Rubrique/2-Question-d-actu">QUESTION D'ACTU</a></h3>
+                            <div class="headding-border"></div>
+                            <div id="texte_contenu">
+                            <div class="article-upper-title">H5N1</div>
+							
+															   
+							   
+							   <style>
+							   .bg-color-whatsapp{background:#01a85a !important;
+							   
+							   }
+							   .bg-color-google{background:#d14836 !important;
+							   
+							   }
+							   </style>
+							
+                            <h1 class="mt10" title="Grippe aviaire : un dauphin infecté découvert en Floride">Grippe aviaire : un dauphin infecté découvert en Floride</h1>
+							
+                            <div class="date">
+                                <ul class="mb20">
+                                    <li>Par <a  href="https://www.pourquoidocteur.fr/Auteurs/146-Sophie-Raffin" alt="Sophie Raffin" title="Sophie Raffin"><span class="pl5">Sophie Raffin</span></a></li>
+                                </ul>
+                            </div>
+							 
+                            <h4 class="mt0 mb20 chapo">Des chercheurs de l'universit&eacute; de Floride rapportent avoir d&eacute;couvert un dauphin infect&eacute; par le virus de la grippe aviaire hautement pathog&egrave;ne.</h4>
+							                            <div class="row mb20">
+                                <div class="col-md-10 col-sm-10 col-md-offset-1 col-sm-offset-1" style="width: 95%;margin: 0;">
+                                    <img alt="Grippe aviaire : un dauphin infecté découvert en Floride" 
+									     title="Grippe aviaire : un dauphin infecté découvert en Floride" 
+										 src="https://www.pourquoidocteur.fr/media/article/COPY_istock-1256987005-1714385826.jpg" class="img-responsive post-image" >
+                                  
+                                          <span class="credits">slowmotiongli/istock</span>                                    
+                                </div>
+                            </div>
+														
+							
+							 <hr>
+			
+					<div class="date mb10" style="text-align:center">
+							<ul class="mb0">
+							
+							<li>							
+							<div class="widget-icon bg-color-facebook" style="height:40px; width:40px">
+							 <a  onclick="javascript:window.open('https://www.facebook.com/sharer/sharer.php?kid_directed_site=0&sdk=joey&u=https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride%3Futm_source%3DFacebook%26utm_medium%3DW%26utm_campaign%3Dpourquoidocteur%2Bsharing&display=popup&ref=plugin&src=share_button','','width=600,height=600' )" style="color:#fff;cursor:pointer">
+								<i class="fa fa-facebook fa-lg" aria-hidden="true"></i>
+								
+								</a>
+							</div>
+							</li>						
+							
+							<li>
+							<div class="widget-icon bg-color-twitter" style="height:40px; width:40px">
+							<a onclick="window.open(this.href,'', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;" href="http://twitter.com/share?url=https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride%3Futm_source%3DTwitter%26utm_medium%3DW%26utm_campaign%3Dpourquoidocteur%2Bsharing" style="color:#fff;cursor:pointer">
+							<i class="fa fa-twitter fa-lg" aria-hidden="true"></i>
+							</a>
+							</div>
+							</li>
+							
+							<li>
+							<div class="widget-icon " style="height:40px; width:40px">
+							 <a data-target="#basicModal" data-toggle="modal" href="#" style="color:#fff;cursor:pointer">
+							<i class="fa fa-envelope fa-lg" aria-hidden="true"></i>
+							</a>
+							</div>
+							</li>
+							
+							<li>
+							<div class="widget-icon bg-color-whatsapp" style="height:40px; width:40px" >
+							<a href="whatsapp://send?text=https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride" style="color:#fff;cursor:pointer">
+							<i class="fa fa-whatsapp fa-lg" aria-hidden="true"></i></a>
+							</div>
+							</li>
+							
+							<li>
+							</li>
+							
+							<li>
+							<div class="widget-icon bg-color-linkedin" style="height:40px; width:40px">
+							<a onclick="window.open(this.href,'', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;" href="https://www.linkedin.com/shareArticle?mini=true&url=https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride" style="color:#fff;cursor:pointer">
+							<i class="fa fa-linkedin fa-lg" aria-hidden="true"></i>
+							</a>
+							</div>
+							</li>
+							
+							
+							</ul>
+
+					</div>
+
+
+                            <hr>
+
+                            <div class="date mb10">
+                                <ul class="mb0">
+                                    <li>
+                                        <i class="fa fa-edit"></i> Publié le 29.04.2024 à 13h00                                    </li>
+                                    |
+                                    <li>
+                                        <i class="fa fa-clock-o"></i>                                     </li>
+                                    |
+                                    
+                                    <li>
+									<div id="printer_eliminer">
+                                        <i class="fa fa-print"  onClick="printDiv_article()"></i> 
+										</div>
+                                    </li>
+                                    |
+                                    <li>
+                                       <a data-target="#basicModal" data-toggle="modal" href="#"> <i class="fa fa-envelope-o"></i></a>
+                                    </li>
+                                    |
+                                    <li>
+                                        <i class="fa fa-search-plus pr5" onclick="plus_font_size()"></i>
+                                        <i class="fa fa-search-minus" onclick="moins_font_size()"></i>
+                                    </li>
+									|
+                                    <li>
+									<a href="#responseDiv" > Commenter
+                                        <i class="fa fa-comment-o fa-lg"></i>
+									</a>	
+                                    </li>
+                                    </div>
+                                </ul>
+                        
+
+                            <hr>
+
+                            <!-- TAGS -->
+							
+                            <div class="tags">
+                                <ul>
+                                    <li><i class="fa fa-tags pr5"></i>Mots clés : </li>
+									<li><a href="https://www.pourquoidocteur.fr/Dossier/17762-grippe-aviaire"  title="grippe aviaire">grippe aviaire</a></li><li><a href="https://www.pourquoidocteur.fr/Dossier/7160-transmission"  title="transmission">transmission</a></li><li><a href="https://www.pourquoidocteur.fr/Dossier/11781-cerveau"  title="cerveau">cerveau</a></li>   
+                                    
+                            </div>
+							
+                            <hr>
+							<div>
+                            <article class="content">
+                               <div class="essentiel">
+                		<div class="titre_essentiel">L'ESSENTIEL</div>
+						<ul>
+						<li class="li_essentiel"> Des chercheurs ont découvert le cas d'un grand dauphin infecté par la grippe aviaire.	</li>								<li class="li_essentiel"> Des taux élevés de virus H5N1 ont été détectés dans son cerveau.	</li>								<li class="li_essentiel"> Il s'agit du premier cas de grippe aviaire détecté chez un dauphin. Outre les oiseaux, le virus a été repéré chez des furets, des vaches, des chats, des chiens, des renards roux ou encore des ratons laveurs.	</li>								    
+						</ul>
+				</div>								
+<p>Alors que la souche H5N1 de la grippe aviaire s&eacute;vit aux USA, les scientifiques s&rsquo;alarment face &agrave; la propagation du virus qui touche principalement les oiseaux, &agrave; de nouvelles esp&egrave;ces. Apr&egrave;s avoir identifi&eacute; l&rsquo;agent pathog&egrave;ne dans du lait de vache, une nouvelle d&eacute;couverte se r&eacute;v&egrave;le inqui&eacute;tante.</p>
+<p>Une &eacute;quipe de l&rsquo;universit&eacute; de Floride rapporte le cas d'un grand dauphin infect&eacute; par le virus de la grippe aviaire hautement pathog&egrave;ne dans la revue <a href="https://www.nature.com/articles/s42003-024-06173-x" target="_blank" rel="noopener"><em>Communications Biology.</em></a></p>
+<script data-wid="auto" type="text/javascript" src="https://content.viralize.tv/display/?zid=AAEglwJQG7Iimwx5&schain=1.0,1!moneytag.fr,1323,1,,,"></script><h3>Grippe aviaire : une charge virale &eacute;lev&eacute;e dans le cerveau du dauphin</h3>
+<p>Un grand dauphin (<em>Tursiops truncatus</em>) en d&eacute;tresse a &eacute;t&eacute; rep&eacute;r&eacute; pr&egrave;s d&rsquo;une digue dans le comt&eacute; de Dixie (Floride), le 29 mars 2022. Malgr&eacute; les tentatives de sauvetage des personnes pr&eacute;sentes, l&rsquo;animal est mort. Pour tenter de comprendre les causes de sa mort, les chercheurs de l&rsquo;universit&eacute; de Floride ont transport&eacute; la d&eacute;pouille dans leur laboratoire et r&eacute;alis&eacute; des examens.</p>
+<p>En plus d&rsquo;une n&eacute;crose neuronale et d&rsquo;une inflammation c&eacute;r&eacute;brale, les tests ont r&eacute;v&eacute;l&eacute; la pr&eacute;sence importante du virus de la grippe aviaire hautement pathog&egrave;ne dans le cerveau du mammif&egrave;re marin. <em>"Il a &eacute;t&eacute; confirm&eacute; qu'il s'agissait du virus HPAI A (H5N1) du clade HA 2.3.4.4b"</em>, pr&eacute;cisent les auteurs dans leur <a href="https://www.vetmed.ufl.edu/2024/04/26/report-recounts-florida-dolphin-found-with-highly-pathogenic-avian-flu/" target="_blank" rel="noopener">communiqu&eacute;</a>.</p>
+<p>En revanche, l&rsquo;agent pathog&egrave;ne n&rsquo;a pas &eacute;t&eacute; retrouv&eacute; dans les tissus pulmonaires du c&eacute;tac&eacute; d&eacute;c&eacute;d&eacute;.</p>
+<p>Les chercheurs pr&eacute;cisent qu&rsquo;il s&rsquo;agit du premier cas de grippe aviaire chez un dauphin rapport&eacute; dans la litt&eacute;rature scientifique.</p>
+
+
+
+
+								                                <div class="related-links-container">
+                                    <h3 class="category-headding">SUR LE MÊME THÈME</h3>
+                                    <div class="headding-border bg-color-light-blue"></div>
+
+                                    <ul class="unorder-list">
+										 <li class="color-blue"><a   href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/47491-Grippe-aviaire-transmission-d-une-nouvelle-souche-l-Homme-inquiete-l-OMS">Grippe aviaire : la transmission d’une nouvelle souche à l’Homme inquiète l’OMS</a></li> <li class="color-blue"><a   href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/47287-Grippe-aviaire-infectee-une-vache-laitiere-Etats-Unis">Grippe aviaire : une personne infectée par une vache laitière aux États-Unis</a></li> <li class="color-blue"><a   href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/46473-Grippe-aviaire-eviter-transmission-l-humain">Grippe aviaire : comment éviter toute transmission à l'humain ? </a></li> <li class="color-blue"><a   href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/41702-Les-dauphins-maladie-d-Alzheimer">Les dauphins aussi peuvent avoir la maladie d'Alzheimer</a></li>                                        
+                                    </ul>
+                                </div>
+
+<h3>Grippe aviaire : une transmission au dauphin myst&eacute;rieuse</h3>
+<p>Les chercheurs ont s&eacute;quenc&eacute; les g&eacute;nomes des oiseaux locaux et examin&eacute; les virus des populations de phoques du Nord-Est pour tenter de comprendre l&rsquo;origine de l&rsquo;infection du c&eacute;tac&eacute;. Malgr&eacute; ces nombreuses analyses, la question reste enti&egrave;re. "<em>Nous ne savons toujours pas o&ugrave; le dauphin a contract&eacute; le virus et des recherches suppl&eacute;mentaires doivent &ecirc;tre men&eacute;es"</em>, explique Pr Richard Webby, auteur correspondant de l'article et directeur du World Health Organization Collaborating Center for Studies on the Ecology of Influenza in Animals and Birds &agrave; St. Jude's.</p>
+<p>Pour l&rsquo;&eacute;quipe, la d&eacute;couverte souligne <em>"l'importance de suivre des protocoles de bios&eacute;curit&eacute; appropri&eacute;s lors du travail avec des mammif&egrave;res marins &eacute;chou&eacute;s et de recueillir des tissus c&eacute;r&eacute;braux lors des examens post-mortem des mammif&egrave;res marins, car des charges virales &eacute;lev&eacute;es y ont &eacute;t&eacute; d&eacute;tect&eacute;es"</em>. Par ailleurs, elle demande que <em>"le d&eacute;pistage des virus de la grippe aviaire devrait faire partie des examens de routine dans les enqu&ecirc;tes sur les &eacute;chouages de mammif&egrave;res marins, en particulier si l'animal pr&eacute;sente des signes neurologiques"</em>. Ces &eacute;l&eacute;ments pourraient &agrave; terme aider &agrave; identifier l&rsquo;incidence de la maladie ainsi que l&rsquo;origine de la transmission.</p>	
+								
+								<!-- pub tag -->
+								 																			 
+																			 
+																			
+																 									
+									
+									 									
+									
+                
+                
+								<!-- fin pub tag -->
+
+							
+							
+                
+                            </article>
+<div id="taboola_desktop" name="taboola_desktop" style="display: block">
+
+<div id="taboola-below-article-thumbnails"></div>
+<script type="text/javascript">
+  window._taboola = window._taboola || [];
+  _taboola.push({
+    mode: 'alternating-thumbnails-a',
+    container: 'taboola-below-article-thumbnails',
+    placement: 'Below Article Thumbnails',
+    target_type: 'mix'
+  });
+</script>
+
+</div>								
+							</div>
+							</div>
+                        </section>
+						<div id="newsletterDivAbonn">
+                        <!-- NEWSLETTER BLOCK -->
+						 <script > 
+
+						 function Do_inscrire_NL_ART() 
+						  {
+							
+							valide=false;
+							
+							
+								var mailnl=$('#email_NL_art').val();//document.getElementById("emailnl").value();
+								//alert(mailnl);
+								
+								var mailformat = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/; 
+								if(mailnl.match(mailformat))
+								{	
+						$.ajax({ // ajax
+						//url: 'index.php?op=MaladiesHome&action=save&maladie=91&email='+mailnl, // url de la page à charger
+						url: 'https://www.pourquoidocteur.fr/index.php?op=MaladiesSommaire&action=save&email='+mailnl, // url de la page à charger
+						cache: false, // pas de mise en cache
+						success:function(html){
+						 $('#error_message_NL_art').html(html);
+						$('#error_message_NL_art').show('slow');
+						  $('#email_NL_art').val('');
+						 },
+						error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+						 $('#error_message_NL_art').html('Erreur');
+						$('#error_message_NL_art').show('slow');  
+						}
+						 
+						});
+								}	
+								
+								else
+								{
+									  $('#error_message_NL_art').html('Mail invalide');
+						$('#error_message_NL_art').show('slow');  
+								}
+						}  
+					  </script>
+                        <section>
+                            <div class="row bg-color-light-gray  m0">
+                                <div class="col-md-4 col-sm-4 col-xs-12 text-center p10">
+                                    <h5>Vous aimez cet article ? Abonnez-vous à la newsletter !</h5>
+                                </div>
+                                <div class="col-md-8 col-sm-8 col-xs-12">
+									<div id="error_message_NL_art" style="color:#f60d2b;"></div>
+                                    <div class="input-group search-area" style="margin:3% !important">
+									
+                                        <form action="#" method="POST">
+                                            <input type="text"  class="form-control search2_right" id="email_NL_art" name="email_art" placeholder="Votre adresse mail.." style="outline: none;color: #2C5D77;">
+                                        </form>
+                                        <div class="input-group-btn">
+                                            <button class="btn btn-search" onclick="Do_inscrire_NL_ART()">S'inscrire
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+ <!-- NOUS VOUS RECOMMANDONS -->
+ 
+ <script  charset="ISO-8859-1" type="text/javascript">
+	window.addEventListener("load", function(){
+  
+
+	if (document.body) {
+			
+		var width = (document.body.clientWidth);
+		var height = (document.body.clientHeight);
+		
+	}
+	
+	else {
+		
+		var width = (window.innerWidth);
+		var height = (window.innerHeight);
+		
+	}
+
+
+    var recommendand_phone = document.getElementById("recommendand_phone"); 
+    var recommendand_desktop = document.getElementById("recommendand_desktop"); 
+	if(width < 728) {
+			
+		 
+			recommendand_phone.style.display = "block";
+			recommendand_desktop.style.display = "none";
+		  
+	} else {
+		
+			recommendand_phone.style.display = "none";
+			recommendand_desktop.style.display = "block";
+	}
+});				
+</script>
+ 
+<div class="col-md-3 col-sm-3 bg-color-light-gray mt-10" id="recommendand_phone" name="recommendand_phone" style="display:none;">
+	                        
+	                        <!-- ED -->
+							<section class="pt10 en-directe">
+                            <h2 class="category-headding">NOUS VOUS RECOMMANDONS</h2>
+                            <div class="headding-border"></div>
+                            <div class="post-title-author-details">
+																	 <div class="item">
+																	<div class="row rn_block"><h3 style="font-size:14px; margin-top:10px"><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53088-Depression-600000-cas-supplementaires-lies-l-usage-reseaux-sociaux-ados" title="Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados">Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados</a></h3><hr>  <h3 style="font-size:14px; margin-top:10px"><a href="https://www.pourquoidocteur.fr/Mieux-Vivre/53076-La-meditation-a-t-elle-effets-secondaires" title="La méditation a-t-elle des effets secondaires ? ">La méditation a-t-elle des effets secondaires ? </a></h3><hr>  <h3 style="font-size:14px; margin-top:10px"><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53082-Un-enfant-surpoids-en-Europe-alerte-l-OMS" title="Un enfant sur quatre en surpoids en Europe, alerte l’OMS">Un enfant sur quatre en surpoids en Europe, alerte l’OMS</a></h3><hr>  <h3 style="font-size:14px; margin-top:10px"><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53083-Prise-poids-maladie-est-atteinte-Super-Nanny" title="Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? ">Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? </a></h3><hr>                                
+							
+</div></section>
+
+	                    </div>
+
+                        <section class="mt50" id="recommendand_desktop" name="recommendand_desktop" style="display:none;">
+
+                            <div class="related-news-inner">
+                                <h3 class="category-headding ">NOUS VOUS RECOMMANDONS</h3>
+                                <div class="headding-border"></div>
+                                <div class="row">
+                                    <div id="content-slide-5" class="owl-carousel">
+                                        <!-- item-1 -->
+										 <div class="item">
+																	<div class="row rn_block"> <div class="col-xs-12 col-md-4 col-sm-4 padd">
+																				<div class="post-wrapper wow fadeIn" data-wow-duration="2s">
+																					<!-- image -->
+																					<div class="post-thumb">
+																					   <a  href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53088-Depression-600000-cas-supplementaires-lies-l-usage-reseaux-sociaux-ados">
+																							<img class="img-responsive" src="https://www.pourquoidocteur.fr/media/article/thunbs/medium_istock-1465477772-1762527583.jpg"  title="Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados" alt="Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados">
+																						</a>
+																					</div>
+																				</div>
+																				<div class="post-title-author-details">
+																					<h5><a  href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53088-Depression-600000-cas-supplementaires-lies-l-usage-reseaux-sociaux-ados">Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados</a></h5>
+																				</div>
+																			</div> <div class="col-xs-12 col-md-4 col-sm-4 padd">
+																				<div class="post-wrapper wow fadeIn" data-wow-duration="2s">
+																					<!-- image -->
+																					<div class="post-thumb">
+																					   <a  href="https://www.pourquoidocteur.fr/Mieux-Vivre/53076-La-meditation-a-t-elle-effets-secondaires">
+																							<img class="img-responsive" src="https://www.pourquoidocteur.fr/media/article/thunbs/medium_istock-1829890644-1762457713.jpg"  title="La méditation a-t-elle des effets secondaires ? " alt="La méditation a-t-elle des effets secondaires ? ">
+																						</a>
+																					</div>
+																				</div>
+																				<div class="post-title-author-details">
+																					<h5><a  href="https://www.pourquoidocteur.fr/Mieux-Vivre/53076-La-meditation-a-t-elle-effets-secondaires">La méditation a-t-elle des effets secondaires ? </a></h5>
+																				</div>
+																			</div> <div class="col-xs-12 col-md-4 col-sm-4 padd">
+																				<div class="post-wrapper wow fadeIn" data-wow-duration="2s">
+																					<!-- image -->
+																					<div class="post-thumb">
+																					   <a  href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53082-Un-enfant-surpoids-en-Europe-alerte-l-OMS">
+																							<img class="img-responsive" src="https://www.pourquoidocteur.fr/media/article/thunbs/medium_istock-945662570-1762516336.jpg"  title="Un enfant sur quatre en surpoids en Europe, alerte l’OMS" alt="Un enfant sur quatre en surpoids en Europe, alerte l’OMS">
+																						</a>
+																					</div>
+																				</div>
+																				<div class="post-title-author-details">
+																					<h5><a  href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53082-Un-enfant-surpoids-en-Europe-alerte-l-OMS">Un enfant sur quatre en surpoids en Europe, alerte l’OMS</a></h5>
+																				</div>
+																			</div>  </div>
+                                                                     </div> <div class="col-xs-12 col-md-4 col-sm-4 padd">
+																				<div class="post-wrapper wow fadeIn" data-wow-duration="2s">
+																					<!-- image -->
+																					<div class="post-thumb">
+																					   <a  href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53083-Prise-poids-maladie-est-atteinte-Super-Nanny">
+																							<img class="img-responsive" src="https://www.pourquoidocteur.fr/media/article/thunbs/medium_istock-2024884788-1762522860.jpg"  title="Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? " alt="Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? ">
+																						</a>
+																					</div>
+																				</div>
+																				<div class="post-title-author-details">
+																					<h5><a  href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53083-Prise-poids-maladie-est-atteinte-Super-Nanny">Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? </a></h5>
+																				</div>
+																			</div>                                        <!-- item-2 -->
+                                        <!-- item-1 -->
+                                  
+                                    </div>
+                                </div>
+                            </div>
+
+                        </section>
+		
+                        <div id="responseDiv" style=""></div>
+
+                    </div>
+					
+                    </div>
+                    </div>
+                    
+
+
+                </div>
+				
+				
+				
+				
+				
+<!-- envoyer à un ami -->
+
+<div class="modal fade" id="basicModal"  role="dialog" aria-labelledby="basicModal" aria-hidden="true" style="z-index:9999999" >
+    <div class="modal-dialog">
+        <div class="modal-content" style="z-index:9999999" >
+            <div class="modal-header">
+                            <h4 class="modal-title" id="myModalLabel" style="color:#000;">Envoyer à un ami</h4>
+            </div>
+            <div class="modal-body" style="color:#000;">
+			<div id="error_message" style="color:#668487;"></div>
+			<table>
+			<tr >
+			<td style="height:50px">
+               Votre Nom : </td><td><input class="form-control" id="yourname" type="text" placeholder="votre nom..." >
+			   </td>
+			   </tr>
+			   <tr>
+			<td style="height:50px">
+			   Votre Email :</td><td><input class="form-control" id="yourmail" type="text" placeholder="votre adresse mail..." >
+			   </td>
+			   </tr>
+			   <tr>
+			<td style="height:50px">
+			   Email de votre ami:</td><td><input class="form-control" id="friendmail" type="text" placeholder="adresse mail de votre ami...">
+			   </td>
+			   </tr>
+			   <tr>
+			<td style="height:50px">
+			   Nom de votre ami:</td><td><input class="form-control" id="friendname" type="text" placeholder="nom de votre ami...">
+			   </td>
+			   </tr>
+			   <tr>
+			<td style="height:50px">
+			   Laisser votre message:</td><td><textarea class="form-control" id="yourmessage" placeholder="laisser votre message..." ></textarea>
+			   </td>
+			   </tr>
+			   <tr>
+			<td style="height:50px">
+			    Combien font 5 + 10 ? :</td><td> <input type="text" id="capchar" value="" name="capchar" class="form-control" placeholder="la somme..."/>
+            </td>
+			   </tr>
+			   <tr>
+			<td>
+			</table>
+			</div>
+            <div class="modal-footer">
+			
+								<button type="button" class="btn btn-style" data-dismiss="modal" id="close_send_to_friend" >Fermer</button>
+								<button type="button" class="btn btn-style" onclick="send_this_page_tofirend();">Envoyer</button>
+								
+								
+             
+                
+        </div>
+    </div>
+  </div>
+</div>
+
+<input type="hidden" id="la-somme-est" value="15">
+
+  <script>
+   function closedialogpriner()
+  {
+  $('#close_send_to_friend').click();
+  }
+  function send_this_page_tofirend()
+  {
+  var name=$('#yourname').val();
+  var email=$('#yourmail').val();
+  var emailf=$('#friendmail').val();
+  var namef=$('#friendname').val();
+  var message=$('#yourmessage').val();
+   var capchar=$('#capchar').val();
+   var somme=$('#la-somme-est').val();
+
+  var urlsended='https://www.pourquoidocteur.fr/Articles/Question-d-actu/47612-Grippe-aviaire-dauphin-infecte-decouvert-Floride';
+  //alert(urlsended);
+  $.ajax({ // ajax
+ type: "GET",
+ data: {name: name, email: email,namef: namef, emailf: emailf,message: message,urlsended:urlsended,somme:somme,capchar:capchar},
+url: 'https://www-org.pourquoidocteur.fr/index.php?op=Home&action=SendToFriendA', // url de la page à charger
+cache: false, 
+// pas de mise en cache
+success:function(html){
+if(html!='001100')
+{
+$('#error_message').hide();
+$('#error_message').html(html);
+$('#error_message').show('slow');
+}
+else
+{
+$('#error_message').hide();
+$('#error_message').html('<span style="font-size:16px; ">Votre email a bien été envoyé</span>');
+$('#error_message').show('slow');
+setTimeout(closedialogpriner, 1000); 
+
+}
+ },
+error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+
+}
+ 
+  });
+  }
+  
+  // gtag('event','read_article', {
+    // "author":"Sophie Raffin",
+// });
+gtag('set', {'author': 'Sophie Raffin'});
+  </script>
+  
+  <!-- envoyer à un ami --><style>
+.sticky{
+top:100px !important;
+}
+</style>
+		
+
+
+
+
+
+
+
+
+
+
+
+   <!----------- Right column ------->
+   
+   
+   
+                <div class="col-md-3 col-xs-12">
+					    <!--Visuel droit avec piano brancher dans le footer.php -->
+<section class="visuel-droite">
+<div class="block5 hide-mobile "  style="margin-top:0px !important">
+
+
+ <div style="position:relative; clear:both">
+	 	<a target='_blank'  href='https://www.pourquoidocteur.fr/Dossier/9989-acces-aux-soins'>		 <img src="https://www.pourquoidocteur.fr/media/image_visuel/acces_soins-1751988089.jpeg" style="width:100%;" class="img-responsive img100"  name="visueldroite" width="100" height="100" alt="Visuel droit publicité" title="Visuel droit publicité" id="PubRight-119"  ></div> 
+		 <span class='sr-only'>Publicité</span></a>	  	
+</div>
+</section>			
+					 <style>
+	 	.social_media img {
+	 		max-width: 80%
+	 	}
+	 </style>
+
+	 <section>
+	 <div class="row">
+	 		<div class="col-md-2 col-xs-1"></div>
+	 		<div class="col-md-3 col-xs-3">
+	 			<a aria-label="facebook" href="https://www.facebook.com/Pourquoidoc" class="social_media" target="_blanck">
+	 				<img width="100" height="100" loading="lazy" class="td-retina-data img-responsive" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/images/iconFB.png" alt="facebook" title="facebook"> <span class="sr-only">Facebook</span> 
+
+</a>
+	 		</div>
+	 		<div class="col-md-3 col-xs-3">
+	 			<a aria-label="twitter" href="https://twitter.com/PourquoiDocteur" class="social_media" target="_blanck">
+	 				<img width="100" height="100" loading="lazy" class="td-retina-data img-responsive" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/images/logo-twitter.png" alt="twitter" title="twitter"><span class="sr-only">Twitter</span> 
+
+
+
+	 			</a>
+	 		</div>
+	 		<div class="col-md-3 col-xs-3">
+	 			<a aria-label="instagram" href="https://www.instagram.com/pourquoidocteur/" class="social_media" target="_blanck">
+	 				<img width="100" height="100" loading="lazy" class="td-retina-data img-responsive" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/images/iconInsta.png" alt="instagram" title="instagram"><span class="sr-only">Instagram</span> 
+
+
+
+	 			</a>
+	 		</div>
+	 		<div class="col-md-1 col-xs-3"></div>
+	 	</div>
+	 </section>
+
+
+ 					     
+             
+                    
+
+ <section>
+ 	<div class="widget-slider-inner">
+ 		<h2 class="category-headding ">EN DIRECT</h2>
+ 		<div class="headding-border"></div>
+ 		<div id="widget-slider" class="owl-carousel owl-theme">
+ 			<!-- widget item -->
+
+ 			 <div class="item"> 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53088-Depression-600000-cas-supplementaires-lies-l-usage-reseaux-sociaux-ados" rel="bookmark" title="Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-1465477772-1762527583.jpg" alt="Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados" 	title="Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53088-Depression-600000-cas-supplementaires-lies-l-usage-reseaux-sociaux-ados" title="Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados">Dépression : près de 600.000 cas supplémentaires liés à l’usage des réseaux sociaux chez les ados</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Mieux-Vivre/53076-La-meditation-a-t-elle-effets-secondaires" rel="bookmark" title="La méditation a-t-elle des effets secondaires ? ">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-1829890644-1762457713.jpg" alt="La méditation a-t-elle des effets secondaires ? " 	title="La méditation a-t-elle des effets secondaires ? ">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Mieux-Vivre/53076-La-meditation-a-t-elle-effets-secondaires" title="La méditation a-t-elle des effets secondaires ? ">La méditation a-t-elle des effets secondaires ? </a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53082-Un-enfant-surpoids-en-Europe-alerte-l-OMS" rel="bookmark" title="Un enfant sur quatre en surpoids en Europe, alerte l’OMS">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-945662570-1762516336.jpg" alt="Un enfant sur quatre en surpoids en Europe, alerte l’OMS" 	title="Un enfant sur quatre en surpoids en Europe, alerte l’OMS">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53082-Un-enfant-surpoids-en-Europe-alerte-l-OMS" title="Un enfant sur quatre en surpoids en Europe, alerte l’OMS">Un enfant sur quatre en surpoids en Europe, alerte l’OMS</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 </div > <div class="item"> 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53083-Prise-poids-maladie-est-atteinte-Super-Nanny" rel="bookmark" title="Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? ">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-2024884788-1762522860.jpg" alt="Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? " 	title="Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? ">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53083-Prise-poids-maladie-est-atteinte-Super-Nanny" title="Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? ">Prise de poids : quelle est la maladie dont est atteinte Super Nanny ? </a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Mieux-Vivre/53077-Pommes-eviter-consommer-fruits-traites-pesticides" rel="bookmark" title="Pommes : comment éviter de consommer des fruits traités aux pesticides">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-2220763317-1762509349.jpg" alt="Pommes : comment éviter de consommer des fruits traités aux pesticides" 	title="Pommes : comment éviter de consommer des fruits traités aux pesticides">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Mieux-Vivre/53077-Pommes-eviter-consommer-fruits-traites-pesticides" title="Pommes : comment éviter de consommer des fruits traités aux pesticides">Pommes : comment éviter de consommer des fruits traités aux pesticides</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53080-Rythme-circadien-deregle-signe-d-Alzheimer" rel="bookmark" title="Rythme circadien déréglé : un signe d’Alzheimer ?">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-1353969632-1762513721.jpg" alt="Rythme circadien déréglé : un signe d’Alzheimer ?" 	title="Rythme circadien déréglé : un signe d’Alzheimer ?">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53080-Rythme-circadien-deregle-signe-d-Alzheimer" title="Rythme circadien déréglé : un signe d’Alzheimer ?">Rythme circadien déréglé : un signe d’Alzheimer ?</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 </div > <div class="item"> 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53079-Faire-entrer-nature-ville-reduit-hospitalisations-troubles-mentaux" rel="bookmark" title="Faire entrer la nature en ville réduit les hospitalisations pour troubles mentaux">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-1389713219-1762513526.jpg" alt="Faire entrer la nature en ville réduit les hospitalisations pour troubles mentaux" 	title="Faire entrer la nature en ville réduit les hospitalisations pour troubles mentaux">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53079-Faire-entrer-nature-ville-reduit-hospitalisations-troubles-mentaux" title="Faire entrer la nature en ville réduit les hospitalisations pour troubles mentaux">Faire entrer la nature en ville réduit les hospitalisations pour troubles mentaux</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53078-Epilepsie-l-exposition-paternelle-valproate-liee-au-risque-troubles-developpement-l-enfant" rel="bookmark" title="Épilepsie : l’exposition paternelle au valproate est liée au risque de troubles du développement chez l’enfant">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-511735380-1762513116.jpg" alt="Épilepsie : l’exposition paternelle au valproate est liée au risque de troubles du développement chez l’enfant" 	title="Épilepsie : l’exposition paternelle au valproate est liée au risque de troubles du développement chez l’enfant">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53078-Epilepsie-l-exposition-paternelle-valproate-liee-au-risque-troubles-developpement-l-enfant" title="Épilepsie : l’exposition paternelle au valproate est liée au risque de troubles du développement chez l’enfant">Épilepsie : l’exposition paternelle au valproate est liée au risque de troubles du développement chez l’enfant</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53072-Infarctus-insuffisance-cardiaque-gene-specifique-aider-coeur-reparer" rel="bookmark" title="Infarctus, insuffisance cardiaque : un gène spécifique peut aider le cœur à se réparer">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-2104013405-1762441822.jpg" alt="Infarctus, insuffisance cardiaque : un gène spécifique peut aider le cœur à se réparer" 	title="Infarctus, insuffisance cardiaque : un gène spécifique peut aider le cœur à se réparer">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53072-Infarctus-insuffisance-cardiaque-gene-specifique-aider-coeur-reparer" title="Infarctus, insuffisance cardiaque : un gène spécifique peut aider le cœur à se réparer">Infarctus, insuffisance cardiaque : un gène spécifique peut aider le cœur à se réparer</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 </div > <div class="item"> 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53071-Ail-brocoli-viande-aliments-changent-odeur-et-votre-sex-appeal" rel="bookmark" title="Ail, brocoli, viande : les aliments qui changent votre odeur (et votre sex-appeal)">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-1331592415-1762433249.jpg" alt="Ail, brocoli, viande : les aliments qui changent votre odeur (et votre sex-appeal)" 	title="Ail, brocoli, viande : les aliments qui changent votre odeur (et votre sex-appeal)">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53071-Ail-brocoli-viande-aliments-changent-odeur-et-votre-sex-appeal" title="Ail, brocoli, viande : les aliments qui changent votre odeur (et votre sex-appeal)">Ail, brocoli, viande : les aliments qui changent votre odeur (et votre sex-appeal)</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53068-Et-controler-tension-meilleur-moyen-d-eviter-demence" rel="bookmark" title="Et si contrôler sa tension était le meilleur moyen d'éviter la démence ?">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-885976836-1762427791.jpg" alt="Et si contrôler sa tension était le meilleur moyen d&#039;éviter la démence ?" 	title="Et si contrôler sa tension était le meilleur moyen d'éviter la démence ?">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53068-Et-controler-tension-meilleur-moyen-d-eviter-demence" title="Et si contrôler sa tension était le meilleur moyen d'éviter la démence ?">Et si contrôler sa tension était le meilleur moyen d'éviter la démence ?</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53067-Dents-nouveau-gel-capable-restaurer-l-email" rel="bookmark" title="Dents : un nouveau gel est capable de restaurer l'émail">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-2210803664-1762431872.jpg" alt="Dents : un nouveau gel est capable de restaurer l&#039;émail" 	title="Dents : un nouveau gel est capable de restaurer l'émail">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53067-Dents-nouveau-gel-capable-restaurer-l-email" title="Dents : un nouveau gel est capable de restaurer l'émail">Dents : un nouveau gel est capable de restaurer l'émail</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 </div > <div class="item"> 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Mieux-Vivre/53070-Les-lesions-moelle-epiniere-augmentent-risque-de-troubles-chroniques" rel="bookmark" title="Les lésions de la moelle épinière augmentent le risque de troubles chroniques">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-2229871395-1762436397.jpg" alt="Les lésions de la moelle épinière augmentent le risque de troubles chroniques" 	title="Les lésions de la moelle épinière augmentent le risque de troubles chroniques">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Mieux-Vivre/53070-Les-lesions-moelle-epiniere-augmentent-risque-de-troubles-chroniques" title="Les lésions de la moelle épinière augmentent le risque de troubles chroniques">Les lésions de la moelle épinière augmentent le risque de troubles chroniques</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53058-Psoriasis-sucre-reguler-l-inflammation" rel="bookmark" title="Psoriasis : comment le sucre peut réguler l’inflammation">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-1127255820-1762344430.jpg" alt="Psoriasis : comment le sucre peut réguler l’inflammation" 	title="Psoriasis : comment le sucre peut réguler l’inflammation">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53058-Psoriasis-sucre-reguler-l-inflammation" title="Psoriasis : comment le sucre peut réguler l’inflammation">Psoriasis : comment le sucre peut réguler l’inflammation</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53069-Toilettes-publiques-deja-evite-utiliser-cause-de-etat" rel="bookmark" title="Toilettes publiques : une personne sur deux a déjà évité de les utiliser à cause de leur état">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-530420240-1762437892.jpg" alt="Toilettes publiques : une personne sur deux a déjà évité de les utiliser à cause de leur état" 	title="Toilettes publiques : une personne sur deux a déjà évité de les utiliser à cause de leur état">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53069-Toilettes-publiques-deja-evite-utiliser-cause-de-etat" title="Toilettes publiques : une personne sur deux a déjà évité de les utiliser à cause de leur état">Toilettes publiques : une personne sur deux a déjà évité de les utiliser à cause de leur état</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 </div > <div class="item"> 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Mieux-Vivre/53066-Maladie-d-Alzheimer-effets-prometteurs-d-un-traitement-experimental" rel="bookmark" title="Maladie d’Alzheimer : les effets prometteurs d’un traitement expérimental ">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-2192104739-1762427954.jpg" alt="Maladie d’Alzheimer : les effets prometteurs d’un traitement expérimental " 	title="Maladie d’Alzheimer : les effets prometteurs d’un traitement expérimental ">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Mieux-Vivre/53066-Maladie-d-Alzheimer-effets-prometteurs-d-un-traitement-experimental" title="Maladie d’Alzheimer : les effets prometteurs d’un traitement expérimental ">Maladie d’Alzheimer : les effets prometteurs d’un traitement expérimental </a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53065-Microhemorragies-cerebrales-risque-cas-d-apnee-sommeil-moderee-severe" rel="bookmark" title="Microhémorragies cérébrales : plus de risque en cas d’apnée du sommeil modérée à sévère">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-1292254104-1762431729.jpg" alt="Microhémorragies cérébrales : plus de risque en cas d’apnée du sommeil modérée à sévère" 	title="Microhémorragies cérébrales : plus de risque en cas d’apnée du sommeil modérée à sévère">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53065-Microhemorragies-cerebrales-risque-cas-d-apnee-sommeil-moderee-severe" title="Microhémorragies cérébrales : plus de risque en cas d’apnée du sommeil modérée à sévère">Microhémorragies cérébrales : plus de risque en cas d’apnée du sommeil modérée à sévère</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53064-Les-antibiotiques-pourront-ils-sauver-20-ans" rel="bookmark" title="Les antibiotiques pourront-ils encore nous sauver dans 20 ans ?">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-1160737672-1762424396.jpg" alt="Les antibiotiques pourront-ils encore nous sauver dans 20 ans ?" 	title="Les antibiotiques pourront-ils encore nous sauver dans 20 ans ?">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53064-Les-antibiotiques-pourront-ils-sauver-20-ans" title="Les antibiotiques pourront-ils encore nous sauver dans 20 ans ?">Les antibiotiques pourront-ils encore nous sauver dans 20 ans ?</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 </div > <div class="item"> 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53063-Boire-nombre-verres-d-alcool-jour-conduire-faire-AVC-11-ans-tot" rel="bookmark" title="Boire ce nombre de verres d’alcool par jour peut conduire à faire un AVC 11 ans plus tôt">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-490361136-1762427396.jpg" alt="Boire ce nombre de verres d’alcool par jour peut conduire à faire un AVC 11 ans plus tôt" 	title="Boire ce nombre de verres d’alcool par jour peut conduire à faire un AVC 11 ans plus tôt">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53063-Boire-nombre-verres-d-alcool-jour-conduire-faire-AVC-11-ans-tot" title="Boire ce nombre de verres d’alcool par jour peut conduire à faire un AVC 11 ans plus tôt">Boire ce nombre de verres d’alcool par jour peut conduire à faire un AVC 11 ans plus tôt</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53057-Schizophrenie-antibiotique-courant-pourrait-reduire-risque" rel="bookmark" title="Schizophrénie : un antibiotique courant pourrait réduire le risque">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-998968992-1762354629.jpg" alt="Schizophrénie : un antibiotique courant pourrait réduire le risque" 	title="Schizophrénie : un antibiotique courant pourrait réduire le risque">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53057-Schizophrenie-antibiotique-courant-pourrait-reduire-risque" title="Schizophrénie : un antibiotique courant pourrait réduire le risque">Schizophrénie : un antibiotique courant pourrait réduire le risque</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53062-La-pollution-l-air-augmente-risque-leucemie-l-enfant" rel="bookmark" title="La pollution de l’air augmente le risque de leucémie chez l’enfant">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-660852288-1762422876.jpg" alt="La pollution de l’air augmente le risque de leucémie chez l’enfant" 	title="La pollution de l’air augmente le risque de leucémie chez l’enfant">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53062-La-pollution-l-air-augmente-risque-leucemie-l-enfant" title="La pollution de l’air augmente le risque de leucémie chez l’enfant">La pollution de l’air augmente le risque de leucémie chez l’enfant</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 </div > <div class="item"> 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53053-Diabete-infarctus-Alzheimer-augmente-risques-troubles-metaboliques-cardiaques" rel="bookmark" title="Diabète, infarctus : Alzheimer augmente les risques des troubles métaboliques et cardiaques">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-2180811184-1762342153.jpg" alt="Diabète, infarctus : Alzheimer augmente les risques des troubles métaboliques et cardiaques" 	title="Diabète, infarctus : Alzheimer augmente les risques des troubles métaboliques et cardiaques">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53053-Diabete-infarctus-Alzheimer-augmente-risques-troubles-metaboliques-cardiaques" title="Diabète, infarctus : Alzheimer augmente les risques des troubles métaboliques et cardiaques">Diabète, infarctus : Alzheimer augmente les risques des troubles métaboliques et cardiaques</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53056-La-cerveau-controle-douleur-pourrait-permettre-la-traiter-naturellement" rel="bookmark" title="La façon dont le cerveau contrôle la douleur pourrait permettre de la traiter plus naturellement">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-2186755041-1762353831.jpg" alt="La façon dont le cerveau contrôle la douleur pourrait permettre de la traiter plus naturellement" 	title="La façon dont le cerveau contrôle la douleur pourrait permettre de la traiter plus naturellement">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53056-La-cerveau-controle-douleur-pourrait-permettre-la-traiter-naturellement" title="La façon dont le cerveau contrôle la douleur pourrait permettre de la traiter plus naturellement">La façon dont le cerveau contrôle la douleur pourrait permettre de la traiter plus naturellement</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 				<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+ 					<div class="img-thumb">
+ 						<a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53054-Voter-voter-influencait-esperance-vie" rel="bookmark" title="Voter ou ne pas voter : et si cela influençait votre espérance de vie ?">
+ 							 								<img width="100" height="100" loading="lazy" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/article/thunbs/small_istock-2181646567-1762340999.jpg" alt="Voter ou ne pas voter : et si cela influençait votre espérance de vie ?" 	title="Voter ou ne pas voter : et si cela influençait votre espérance de vie ?">
+ 							 						</a>
+ 					</div>
+ 					<div class="item-details">
+ 						<h5><a href="https://www.pourquoidocteur.fr/Articles/Question-d-actu/53054-Voter-voter-influencait-esperance-vie" title="Voter ou ne pas voter : et si cela influençait votre espérance de vie ?">Voter ou ne pas voter : et si cela influençait votre espérance de vie ?</a></h5>
+ 					</div>
+ 				</div>
+
+
+
+ 			 </div > 
+
+
+ 		</div>
+ 	</div>
+ </section>
+				   
+				     <!-- AD -->
+					
+                    <section class="ad-container-right">
+                        <div class="ad">
+                            
+                        </div>
+                    </section>
+					 <!-- Videos -->
+					 					
+					<section>
+    <div class="widget-slider-inner">
+        <div class="row vertical-align-center">
+            <div class="col-sm-8">
+                <h2 class="category-headding "><a aria-label="LA CHAINE SANTE" href="https://www.youtube.com/channel/UCGDKRnFUmmorHeL04SYxZyw" target="_blank">LA CHAÎNE SANTÉ</a></h2>
+            </div>
+            <div class="col-sm-4">
+                <a aria-label="chaine youtube" href="https://www.youtube.com/channel/UCGDKRnFUmmorHeL04SYxZyw" target="_blank">
+                <img width="100" height="100" loading="lazy" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/images/Logo_of_YouTube.png" class="img-responsive" alt="chaine youtube" title="chaine youtube" style="width: 65px; position: relative; bottom: 7px;"><span class="sr-only">Youtube</span></a>
+            </div>
+
+        </div>
+        <div class="headding-border"></div>
+        <div class="widget-slider-inner img-archive-medium article">
+            <div id="widget-slider2" class="owl-carousel owl-theme">
+                <!-- widget item -->
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="COUP DE FOOD sur le diabète" target="_blank" href="https://www.youtube.com/watch?v=z1xyn9Mlp-8" rel="bookmark" title="COUP DE FOOD sur le diabète">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/z1xyn9Mlp-8/mqdefault.jpg" alt="COUP DE FOOD sur le diabète" title="COUP DE FOOD sur le diabète" style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="COUP DE FOOD sur le diabète" target="_blank" href="https://www.youtube.com/watch?v=z1xyn9Mlp-8" title="COUP DE FOOD sur le diabète">COUP DE FOOD sur le diabète<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>Coup de food sur le diabète, c'est votre nouveau rendez-vous culinaire qui bouscule les idées reçues ! Dans cet épisode, une ...</p>
+                    </div>
+
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="Quand l’entreprise mise sur le bien être global" target="_blank" href="https://www.youtube.com/watch?v=7Oc36Jg28N0" rel="bookmark" title="Quand l’entreprise mise sur le bien être global">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/7Oc36Jg28N0/mqdefault.jpg" alt="Quand l’entreprise mise sur le bien être global" title="Quand l’entreprise mise sur le bien être global" style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="Quand l’entreprise mise sur le bien être global" target="_blank" href="https://www.youtube.com/watch?v=7Oc36Jg28N0" title="Quand l’entreprise mise sur le bien être global">Quand l’entreprise mise sur le bien être global<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>"Les rendez-vous de la santé et de la qualité de vie au travail" de Pourquoi Docteur reçoivent Régis Blugeon, DRH et directeur ...</p>
+                    </div>
+
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="Eczéma chronique des mains : au quotidien (3/3)" target="_blank" href="https://www.youtube.com/watch?v=1NCqjPKWDGU" rel="bookmark" title="Eczéma chronique des mains : au quotidien (3/3)">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/1NCqjPKWDGU/mqdefault.jpg" alt="Eczéma chronique des mains : au quotidien (3/3)" title="Eczéma chronique des mains : au quotidien (3/3)" style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="Eczéma chronique des mains : au quotidien (3/3)" target="_blank" href="https://www.youtube.com/watch?v=1NCqjPKWDGU" title="Eczéma chronique des mains : au quotidien (3/3)">Eczéma chronique des mains : au quotidien (3/3)<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>Dans cette vidéo, le Dr Inès Zaraa, dermatologue à Paris, vous explique comment protéger vos mains au quotidien et éviter les ...</p>
+                    </div>
+
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="Eczéma chronique des mains : les symptômes (2/3)" target="_blank" href="https://www.youtube.com/watch?v=RP6JXy1GzSM" rel="bookmark" title="Eczéma chronique des mains : les symptômes (2/3)">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/RP6JXy1GzSM/mqdefault.jpg" alt="Eczéma chronique des mains : les symptômes (2/3)" title="Eczéma chronique des mains : les symptômes (2/3)" style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="Eczéma chronique des mains : les symptômes (2/3)" target="_blank" href="https://www.youtube.com/watch?v=RP6JXy1GzSM" title="Eczéma chronique des mains : les symptômes (2/3)">Eczéma chronique des mains : les symptômes (2/3)<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>Une plaque rouge qui gratte, une peau sèche qui tiraille, une démangeaison persistante… Et si ce n'était pas juste une irritation ...</p>
+                    </div>
+
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="Eczéma chronique des mains : qu’est ce que c’est ? (1/3)" target="_blank" href="https://www.youtube.com/watch?v=LB8Y1pUXgKQ" rel="bookmark" title="Eczéma chronique des mains : qu’est ce que c’est ? (1/3)">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/LB8Y1pUXgKQ/mqdefault.jpg" alt="Eczéma chronique des mains : qu’est ce que c’est ? (1/3)" title="Eczéma chronique des mains : qu’est ce que c’est ? (1/3)" style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="Eczéma chronique des mains : qu’est ce que c’est ? (1/3)" target="_blank" href="https://www.youtube.com/watch?v=LB8Y1pUXgKQ" title="Eczéma chronique des mains : qu’est ce que c’est ? (1/3)">Eczéma chronique des mains : qu’est ce que c’est ? (1/3)<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>« Le terme « eczéma » est souvent utilisé à tort pour désigner n'importe quelle plaque rouge qui gratte. Pourtant, il recouvre ...</p>
+                    </div>
+
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="Chez Enedis, la qualité de vie au travail dans « une usine à ciel ouvert »" target="_blank" href="https://www.youtube.com/watch?v=I2UHN00dbaM" rel="bookmark" title="Chez Enedis, la qualité de vie au travail dans « une usine à ciel ouvert »">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/I2UHN00dbaM/mqdefault.jpg" alt="Chez Enedis, la qualité de vie au travail dans « une usine à ciel ouvert »" title="Chez Enedis, la qualité de vie au travail dans « une usine à ciel ouvert »" style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="Chez Enedis, la qualité de vie au travail dans « une usine à ciel ouvert »" target="_blank" href="https://www.youtube.com/watch?v=I2UHN00dbaM" title="Chez Enedis, la qualité de vie au travail dans « une usine à ciel ouvert »">Chez Enedis, la qualité de vie au travail dans « une usine à ciel ouvert »<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>"Les rendez-vous de la santé et de la qualité de vie au travail" de Pourquoi Docteur reçoivent Olivier Terral, directeur prévention ...</p>
+                    </div>
+
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="Diabète &amp; Ramadan 2025" target="_blank" href="https://www.youtube.com/watch?v=Tv0rXr_JxqM" rel="bookmark" title="Diabète &amp; Ramadan 2025">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/Tv0rXr_JxqM/mqdefault.jpg" alt="Diabète &amp; Ramadan 2025" title="Diabète &amp; Ramadan 2025" style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="Diabète &amp; Ramadan 2025" target="_blank" href="https://www.youtube.com/watch?v=Tv0rXr_JxqM" title="Diabète &amp; Ramadan 2025">Diabète &amp; Ramadan 2025<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>Retrouvez les conseils précieux et les réponses à vos questions de nos Médecins Experts sur la gestion du diabète pendant le ...</p>
+                    </div>
+
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="Diabète &amp; Ramadan" target="_blank" href="https://www.youtube.com/watch?v=rOUC_U9PCb0" rel="bookmark" title="Diabète &amp; Ramadan">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/rOUC_U9PCb0/mqdefault_live.jpg" alt="Diabète &amp; Ramadan" title="Diabète &amp; Ramadan" style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="Diabète &amp; Ramadan" target="_blank" href="https://www.youtube.com/watch?v=rOUC_U9PCb0" title="Diabète &amp; Ramadan">Diabète &amp; Ramadan<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>Le Ramadan approche, et, pour de nombreuses personnes atteintes de diabète, c'est une période de questions, de défis, mais ...</p>
+                    </div>
+
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="Accompagner les aidants de patients SEP : ressources et soutien." target="_blank" href="https://www.youtube.com/watch?v=I88KjiRJWqA" rel="bookmark" title="Accompagner les aidants de patients SEP : ressources et soutien.">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/I88KjiRJWqA/mqdefault.jpg" alt="Accompagner les aidants de patients SEP : ressources et soutien." title="Accompagner les aidants de patients SEP : ressources et soutien." style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="Accompagner les aidants de patients SEP : ressources et soutien." target="_blank" href="https://www.youtube.com/watch?v=I88KjiRJWqA" title="Accompagner les aidants de patients SEP : ressources et soutien.">Accompagner les aidants de patients SEP : ressources et soutien.<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>Le Dr Julien Poupart, neurologue à l'Hôpital Saint Vincent de Paul - GHICL, Mme Lise Declercq, infirmière au GHICL et Mme ...</p>
+                    </div>
+
+
+                                    <div class="item">
+                        <div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+
+                            <a aria-label="Prothèses de membres : orthoprothésiste et médecin de rééducation, un binôme indispensable" target="_blank" href="https://www.youtube.com/watch?v=6nXuad1rk6Q" rel="bookmark" title="Prothèses de membres : orthoprothésiste et médecin de rééducation, un binôme indispensable">
+                                <img width="100" height="100" loading="lazy" src="https://i.ytimg.com/vi/6nXuad1rk6Q/mqdefault.jpg" alt="Prothèses de membres : orthoprothésiste et médecin de rééducation, un binôme indispensable" title="Prothèses de membres : orthoprothésiste et médecin de rééducation, un binôme indispensable" style="width:100% !important;">
+                                <span class="sr-only">Youtube</span>
+                            </a>
+                            <h3 style=" font-size: 18px; "><a aria-label="Prothèses de membres : orthoprothésiste et médecin de rééducation, un binôme indispensable" target="_blank" href="https://www.youtube.com/watch?v=6nXuad1rk6Q" title="Prothèses de membres : orthoprothésiste et médecin de rééducation, un binôme indispensable">Prothèses de membres : orthoprothésiste et médecin de rééducation, un binôme indispensable<span class="sr-only">Youtube</span></a></h3>
+
+                        </div>
+                        <p>Véritable élément d'autonomie et d'acception du handicap, les prothèses de membres concernent l'enfant et l'adulte, et plusieurs ...</p>
+                    </div>
+
+
+                
+
+            </div>
+        </div>
+    </div>
+</section>
+                    <!-- ML 2 -->
+						<section class="les-maladies">
+		<h2 class="category-headding "><a href="https://www.pourquoidocteur.fr/Sommaire-Maladie">LES MALADIES</a></h2>
+		<div class="headding-border bg-color-blue"></div>
+
+		
+
+
+			<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+				<div class="img-thumb">
+					<a href="https://www.pourquoidocteur.fr/MaladiesPkoidoc/1216-Hypotension-orthostatique-pression-arterielle-chute-lever" title="Hypotension orthostatique : quand la pression artérielle chute au lever" rel="bookmark">
+						<img loading="lazy" title="Hypotension orthostatique : quand la pression artérielle chute au lever" alt="Hypotension orthostatique : quand la pression artérielle chute au lever" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/image_maladie/thunbs/small_istock-1326331500-1741956991.jpg" height="70" width="100">
+					</a>
+				</div>
+				<div class="item-details">
+					<h3 style="font-size:14px;margin:10px 0 10px"><a href="https://www.pourquoidocteur.fr/MaladiesPkoidoc/1216-Hypotension-orthostatique-pression-arterielle-chute-lever" title="Hypotension orthostatique : quand la pression artérielle chute au lever">Hypotension orthostatique : quand la pression artérielle chute au lever</a></h3>
+				</div>
+			</div>
+		
+
+
+			<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+				<div class="img-thumb">
+					<a href="https://www.pourquoidocteur.fr/MaladiesPkoidoc/1215-Drepanocytose-deformation-globules-rouges-consequences-graves" title="Drépanocytose : une déformation des globules rouges aux conséquences graves" rel="bookmark">
+						<img loading="lazy" title="Drépanocytose : une déformation des globules rouges aux conséquences graves" alt="Drépanocytose : une déformation des globules rouges aux conséquences graves" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/image_maladie/thunbs/small_istock-1358938963-1721633792.jpeg" height="70" width="100">
+					</a>
+				</div>
+				<div class="item-details">
+					<h3 style="font-size:14px;margin:10px 0 10px"><a href="https://www.pourquoidocteur.fr/MaladiesPkoidoc/1215-Drepanocytose-deformation-globules-rouges-consequences-graves" title="Drépanocytose : une déformation des globules rouges aux conséquences graves">Drépanocytose : une déformation des globules rouges aux conséquences graves</a></h3>
+				</div>
+			</div>
+		
+
+
+			<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+				<div class="img-thumb">
+					<a href="https://www.pourquoidocteur.fr/MaladiesPkoidoc/1214-Maladie-Charcot-Sclerose-laterale-amyotrophique" title="Maladie de Charcot (Sclérose latérale amyotrophique)" rel="bookmark">
+						<img loading="lazy" title="Maladie de Charcot (Sclérose latérale amyotrophique)" alt="Maladie de Charcot (Sclérose latérale amyotrophique)" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/image_maladie/thunbs/small_istock-1055880072-1712193912.jpg" height="70" width="100">
+					</a>
+				</div>
+				<div class="item-details">
+					<h3 style="font-size:14px;margin:10px 0 10px"><a href="https://www.pourquoidocteur.fr/MaladiesPkoidoc/1214-Maladie-Charcot-Sclerose-laterale-amyotrophique" title="Maladie de Charcot (Sclérose latérale amyotrophique)">Maladie de Charcot (Sclérose latérale amyotrophique)</a></h3>
+				</div>
+			</div>
+		
+		<div class="input-group search-area" style="width: 100%;">
+			<!-- search area -->
+
+
+			<form action="https://www.pourquoidocteur.fr/Search-Maladie" method="POST" id="serach_to_mald_right">
+				<input type="text" name="mots_maladie" class="form-control search2_right" id="searchid2_right" placeholder="Rechercher" style="outline: none;color: #2C5D77;">
+			</form>
+			<div id="result2_right">
+			</div>
+			<div class="input-group-btn" style="width: 35px;">
+				<button id="Rechercherlesmaladies" aria-label="Rechercher les maladies" class="btn btn-search" onclick="Javascript:document.getElementById('serach_to_mald_right').submit();" type="submit" style="position:absolute;top:0;right:0"><i class="fa fa-search" aria-hidden="true"></i></button>
+			</div>
+		</div>
+
+	</section>
+                   
+
+                  
+
+                    <!-- JM -->
+							
+		<style>
+		  .map_new {
+		    background-color: #ccc;
+		    border-radius: 118px;
+		    height: 235px;
+		    margin: 5% auto;
+		    padding-top: 27px;
+		    width: 235px;
+		  }
+		  .mapModule {
+		    background: url(https://www.pourquoidocteur.fr/themes/themeprqdoc/img/homme2.png) left top no-repeat;
+		    height: 181px;
+		    margin-left: auto;
+		    margin-right: auto;
+		    position: relative;
+		    width: 64px;
+		  }
+		  .mapModule .overlay_h {
+		    width: 64px;
+		    height: 181px;
+		    background: url(https://www.pourquoidocteur.fr/themes/themeprqdoc/img/homme2_hover3.png) 94px top no-repeat;
+		    position: absolute;
+		    top: 0;
+		    left: 0;
+		    z-index: 1;
+		  }
+		  .mapModule img {
+		    position: absolute;
+		    top: 0;
+		    left: 0;
+		    z-index: 2;
+		    margin: 0;
+		  }
+		  .mapModule .info {
+		    position: fixed;
+		    background: #D4D4D4;
+		    color: #8E8E8E;
+		    font-family: Arial;
+		    font-size: 12px;
+		    border-radius: 3px;
+		    padding: 0 10px;
+		    display: inline;
+		    top: 0;
+		    left: 0;
+		    z-index: 3;
+		  }
+		</style>
+		<section class="j-ai-mal">
+		  <h3 class="category-headding "><a href="https://www.pourquoidocteur.fr/Jai-Mal/14-J-ai-mal">J'AI MAL</a></h3>
+		  <div class="headding-border bg-color-blue"></div>
+		  <div id="JaiMal" class="map_new">
+		    <div class="mapModule">
+		      <img loading="lazy" src="https://www.pourquoidocteur.fr/themes/themeprqdoc/img/void.png" width="64" height="266" alt="J ai Mal" title="J ai Mal" rel="nofollow" usemap="#homme2">
+		      <map name="homme2">
+		        <area shape="poly" coords="16,63,45,64,46,76,47,88,32,96,15,88,18,74" href="#"><area shape="poly" coords="14,102,17,56,12,75,7,88,9,104,3,103,3,71,9,47,10,37,16,32," href="#" alt="Bras et mains">
+		        <area shape="poly" coords="44,29,54,36,56,53,60,74,60,106,56,103,57,96,52,76,48,62" href="#" alt="Bras et mains">
+		        <area shape="poly" coords="26,3,36,3,40,13,36,24,26,23,24,12,25,3" href="#" alt="Tête et cou">
+		        <area shape="poly" coords="26,24,37,24,45,29,46,64,17,63,18,31" href="#" alt="Torse et haut du dos">
+		        <area shape="poly" coords="33,96,48,88,51,104,51,121,57,149,55,169,54,176,46,177,48,166,45,142,33,102,29,121,20,164,20,175,8,176,13,166,10,143,15,129,14,102,15,88" href="#" alt="Jambes et pied">
+		      </map>
+		    </div>
+		  </div>
+		</section>                   
+
+                    <!-- SY -->
+					
+	<section class="symptomes">
+		<h2 class="category-headding "><a href="https://www.pourquoidocteur.fr/Jai-Mal/14-J-ai-mal">SYMPTÔMES</a></h2>
+		<div class="headding-border bg-color-blue"></div>
+		
+
+
+			<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+				<div class="img-thumb">
+					<a href="https://www.pourquoidocteur.fr/Symptome/83-Douleurs-de-l-avant-pied-des-metatarsalgies-a-90-liees-a-probleme-d-appui" title="Douleurs de l’avant-pied : des métatarsalgies à 90 % liées à problème d’appui" rel="bookmark">
+						<img loading="lazy" title="Douleurs de l’avant-pied : des métatarsalgies à 90 % liées à problème d’appui" alt="Douleurs de l’avant-pied : des métatarsalgies à 90 % liées à problème d’appui" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/image_symptome/thunbs/small_istock-1409099850-1673358523.jpeg" height="70" width="100">
+					</a>
+				</div>
+				<div class="item-details">
+					<h3 style="font-size:14px;margin:10px 0 10px"><a href="https://www.pourquoidocteur.fr/Symptome/83-Douleurs-de-l-avant-pied-des-metatarsalgies-a-90-liees-a-probleme-d-appui" title="Douleurs de l’avant-pied : des métatarsalgies à 90 % liées à problème d’appui">Douleurs de l’avant-pied : des métatarsalgies à 90 % liées à problème d’appui</a></h3>
+				</div>
+			</div>
+		
+
+
+			<div class="box-item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+				<div class="img-thumb">
+					<a href="https://www.pourquoidocteur.fr/Symptome/22-Mauvaise-haleine-il-faut-ameliorer-l-hygiene-bucco-dentaire" title="Mauvaise haleine : il faut améliorer l’hygiène bucco-dentaire" rel="bookmark">
+						<img loading="lazy" title="Mauvaise haleine : il faut améliorer l’hygiène bucco-dentaire" alt="Mauvaise haleine : il faut améliorer l’hygiène bucco-dentaire" class="entry-thumb" src="https://www.pourquoidocteur.fr/media/image_symptome/thunbs/small_istock-1279766485-1670930116.jpg" height="70" width="100">
+					</a>
+				</div>
+				<div class="item-details">
+					<h3 style="font-size:14px;margin:10px 0 10px"><a href="https://www.pourquoidocteur.fr/Symptome/22-Mauvaise-haleine-il-faut-ameliorer-l-hygiene-bucco-dentaire" title="Mauvaise haleine : il faut améliorer l’hygiène bucco-dentaire">Mauvaise haleine : il faut améliorer l’hygiène bucco-dentaire</a></h3>
+				</div>
+			</div>
+				<div class="input-group search-area" style="width: 100%;">
+			<!-- search area -->
+			<form action="https://www.pourquoidocteur.fr/Search-Maladie" method="POST" id="serach_to_mald_right2">
+				<input placeholder="Rechercher" class="form-control form-control_mld search4_right" id="searchid4_right" name="mots_maladie" type="text" style="outline: none;color: #2C5D77;">
+			</form>
+			<div id="result4_right">
+			</div>
+			<div class="input-group-btn" style="width: 35px;">
+				<button id="Recherchersymptomes" aria-label="Rechercher symptomes" class="btn btn-search" onclick="Javascript:document.getElementById('serach_to_mald_right2').submit();" type="submit" style="position:absolute;top:0;right:0"><i class="fa fa-search" aria-hidden="true"></i></button>
+			</div>
+		</div>
+
+	</section>
+
+
+
+
+
+
+                     
+
+
+
+
+
+
+
+
+                  </div>
+
+            </div>
+			        </div>
+    </section>
+ <!-- ****** Oauth2 Google  ********** -->
+
+
+
+<!-- check if the user is not logged in -->
+ 
+    <!-- display the login prompt -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <div id="g_id_onload"
+        data-client_id="1019110223158-glhag6hqo89qj2f1534sq6f15q17ksoq.apps.googleusercontent.com"
+        data-context="signin"
+        data-callback="googleLoginEndpoint"
+        data-close_on_tap_outside="false">
+    </div>
+	
+	<script>
+    // callback function that will be called when the user is successfully logged-in with Google
+    function googleLoginEndpoint(googleUser) {
+        // get user information from Google
+		
+        console.log(googleUser);
+ 
+        // send an AJAX request to register the user in your website
+        var ajax = new XMLHttpRequest();
+ 
+        // path of server file
+        ajax.open("POST", "../../oauth2-google/OneTap/google-sign-in.php", true);
+ 
+        // callback when the status of AJAX is changed
+        ajax.onreadystatechange = function () {
+ 
+            // when the request is completed
+            if (this.readyState == 4) {
+ 
+                // when the response is okay
+                if (this.status == 200) {
+					
+                    
+					window.location.reload();
+					
+                }
+ 
+                // if there is any server error
+                if (this.status == 500) {
+					
+                    console.log(this.responseText);
+                }
+            }
+        };
+ 
+        // send google credentials in the AJAX request
+        var formData = new FormData();
+        formData.append("id_token", googleUser.credential);
+        ajax.send(formData);
+    }
+</script>
+     
+
+<!-- ****** Oauth2 google  ********** --> 
+
+
+    <footer>
+	    
+	    <div id="newsletter-box" class="pqd-newsletter top-right hidden-xs" style="top: 350px; display: none;">
+  <div class="pqd-newsletter-tag">
+    <div class="pqd-service">
+      <div class="pqd-service-close">
+        <svg class="svg-close" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+          <path d="M18.984 6.422l-5.578 5.578 5.578 5.578-1.406 1.406-5.578-5.578-5.578 5.578-1.406-1.406 5.578-5.578-5.578-5.578 1.406-1.406 5.578 5.578 5.578-5.578z"></path>
+        </svg>
+      </div>
+      <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78 90" Width="64px" height="74px">
+        <defs>
+          <style>
+            .cls-1 {
+              fill: #bfdbef;
+            }
+
+            .cls-2 {
+              fill: #ee1c32;
+            }
+
+            .cls-3 {
+              fill: #a3081f;
+            }
+
+            .cls-4 {
+              fill: #d6e7fc;
+            }
+          </style>
+        </defs>
+        <polygon class="cls-1" points="53 0 53 11 64 11 53 0" />
+        <polygon class="cls-2" points="0 39 0 90 36 64 0 39" />
+        <polygon class="cls-2" points="78 90 78 39 42 64 78 90" />
+        <polygon class="cls-2" points="5 90 73 90 39 66 5 90" />
+        <polygon class="cls-3" points="11 28 0 36 11 43 11 28" />
+        <polygon class="cls-3" points="67 28 67 43 78 36 67 28" />
+        <path class="cls-4" d="M75,50V18H62V5H25V50L50,67ZM31,14H49v4H31Zm0,8H69V38H31Zm0,19H69v4H31Z" transform="translate(-11 -5)" />
+      </svg>
+
+      <p class="pqd-service-description" data-pqd-service-description="">Restez connecté à toute l’actualité de la Santé</p>
+
+      <input id="newsletter-email-input" type="text" class="pqd-service-email" placeholder="Votre adresse e-mail">
+
+      <a href="#" id="newsletter-submit-button" class="pqd-button pqd-service-button config-standard not-active" type="button">
+        S'inscrire à la newsletter
+      </a>
+
+      <p id="pqd-success-message" class="pqd-success-message" style="display: none">
+
+      </p>
+
+      <p id="pqd-error-message" class="pqd-error-message" style="display: none">
+
+      </p>
+
+      <p class="pqd-service-cgu">
+        En vous abonnant à la newsletter de Pourquoi Docteur, vous recevrez chaque jour une information exclusive en avant-première, vous bénéficierez de notre couverture quotidienne de l’actualité de la Santé et vous aurez accès à toutes nos émissions en direct, nos vidéos, nos fiches pratiques, nos dossiers et enquêtes.
+
+        <br><br>
+
+        <a href="https://www.pourquoidocteur.fr/Charte-sur-les-donnees-personnelles-et-cookies">Charte sur les données personnelles.</a>
+
+      </p>
+    </div>
+    <div class="pqd-service-description-mobile config-standard visible"></div>
+  </div>
+</div>	    
+        <div class="container">
+            <div class="row">
+			<div class="col-sm-4">
+    <div class="footer-box footer-logo-address">
+        <img width="100" height="100" loading="lazy" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/images/logo_white.png" class="img-responsive" alt="pourqouidocteur.fr" title="pourqouidocteur.fr">
+        <address>
+            Le site santé de référence avec chaque jour toute l'actualité médicale decryptée par des médecins en exercice et les conseils des meilleurs spécialistes.
+        </address>
+    </div>
+</div>			 <div class="col-sm-3">
+     <div class="footer-box">
+         <h3 class="category-headding">À PROPOS</h3>
+         <div class="headding-border bg-color-4"></div>
+         <ul>
+             <li><i class="fa fa-dot-circle-o"></i><a href="https://www.pourquoidocteur.fr/donnees-personnelles-et-cookies" title="Données personnelles et cookies">Données personnelles et cookies</a></li>
+             <li><i class="fa fa-dot-circle-o"></i><a href="https://www.pourquoidocteur.fr/Qui-somme-nous" title="Charte éditoriale">Qui sommes-nous</a></li>
+             <li><i class="fa fa-dot-circle-o"></i><a href="https://www.pourquoidocteur.fr/Condition-d-utilisation" title="Conditions d'utilisation">Conditions d'utilisation</a></li>
+             <li><i class="fa fa-dot-circle-o"></i><a href="https://www.pourquoidocteur.fr/Sitemap" title="Plan du site">Plan du site</a></li>
+             <li><i class="fa fa-dot-circle-o"></i><a href="https://www.pourquoidocteur.fr/Mentions-legales" title="Mentions Légales">Mentions Légales</a></li>
+             <li><i class="fa fa-dot-circle-o"></i><a href="mailto:contact@pourquoi-docteur.fr">Nous contacter</a></li>
+         </ul>
+     </div>
+ </div>			   <script>
+     function Do_inscrire_NL() {
+       valide = false;
+       var mailnl = $('#email_NL').val(); 
+       var mailformat = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
+       if (mailnl.match(mailformat)) {
+         $.ajax({ 
+           url: 'https://www-org.pourquoidocteur.fr/index.php?op=MaladiesSommaire&action=save&email=' + mailnl, 
+           cache: false, // pas de mise en cache
+           success: function(html) {
+             $('#error_message_sec___________NL').html(html);
+             $('#error_message_sec___________NL').show('slow');
+             $('#email_NL').val('');
+           },
+           error: function(XMLHttpRequest, textStatus, errorThrows) { 
+             $('#error_message_sec___________NL').html('Erreur');
+             $('#error_message_sec___________NL').show('slow');
+           }
+
+         });
+       } else {
+         $('#error_message_sec___________NL').html('Mail invalide');
+         $('#error_message_sec___________NL').show('slow');
+       }
+     }
+   </script>
+   <div class="col-sm-3">
+     <div class="footer-box">
+       <div class="newsletter-inner" id="newsletter_bloc">
+         <h3 class="category-headding ">NEWSLETTER</h3>
+         <div class="headding-border"></div>
+         <p>Recevez toutes les semaines les meilleures infos santé</p>
+         <div id="error_message_sec___________NL" style="color:#f60d2b;"></div>
+         <input type="text" class="form-control" id="email_NL" name="email" placeholder="Votre adresse mail..." required>
+         <button type="button" class="btn btn-style" onclick="Do_inscrire_NL()">S'INSCRIRE</button>
+       </div>
+
+
+     </div>
+   </div>			
+               
+               
+               
+                
+            </div>
+        </div>
+    </footer>
+	<div class="sub-footer">
+    <div class="container">
+        <div class="row vertical-align-center">
+            <div class="col-sm-6 col-sx-12">
+                <p><a href="#" class="color-1 pr5">Pourquoi Docteur </a> Tous droits réservés, 2025</p>
+            </div>
+            <div class="col-sm-6 pull-right hidden-xs">
+                <div class="social">
+                    <ul>
+                        <li><a aria-label="facebook" href="https://www.facebook.com/Pourquoidoc" class="facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                                <span class="sr-only">Facebook</span>  </a></li>
+                        <li><a aria-label="twitter" href="https://twitter.com/PourquoiDocteur" class="twitter">
+                                <i class="fa-brands fa-x-twitter"></i>
+                                <span class="sr-only">Twitter</span> </a></li>
+                        <li><a aria-label="youtube" href="https://www.youtube.com/channel/UCtNyuN_HFlNYO0-gqXwhLTg" class="youtube">
+                                <i class="fa-brands fa-youtube"></i>
+                                <span class="sr-only">Instagram</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>    
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/jquery.min.js"></script>
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/jquery.ajax-cross-origin.min.js"></script>
+    <!-- Include all compiled plugins (below), or include individual files as needed -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/bootstrap.min.js"></script>
+    <!-- Metis Menu Plugin JavaScript -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/metisMenu.min.js"></script>
+    <!-- Scrollbar js -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/jquery.mCustomScrollbar.concat.min.js"></script>
+    <!-- animate js -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/wow.min.js"></script>
+    <!-- Newstricker js -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/jquery.newsTicker.js"></script>
+    <!--  classify JavaScript -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/classie.js"></script>
+    <!-- owl carousel js -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/owl-carousel/owl.carousel.min.js"></script>
+    <!-- youtube js -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/RYPP.js"></script>
+    <!-- jquery ui js -->
+     <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/jquery-ui.min.js"></script>
+    <!-- form -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/form-classie.js"></script>
+    <!-- custom js -->
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/custom.js"></script>
+    <script  src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/scrolling-tabs.js"></script>
+    
+    <script type="text/javascript" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/newsletter.js"></script>
+
+    <script type="text/javascript" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/jquery.cookie.js"></script>
+    
+    
+	<link href="https://www.pourquoidocteur.fr/themes/themeprqdoc/css/lity.min.css" rel="stylesheet" media="screen">
+	<script type="text/javascript" src="https://www.pourquoidocteur.fr/themes/themeprqdoc/js/lity.min.js"></script> 
+	<!-- custom js -->
+    <script type="text/javascript" src="https://www.pourquoidocteur.fr/themes/theme_pqd_2018/js/viewonlive.js"></script>
+						<script>
+						if(typeof tagPub !== 'undefined' && tagPub!='')
+							var lightbox = lity(tagPub);
+							
+						</script>  
+	 <script >
+    ;(function() {
+  'use strict';
+
+
+  $(activate);
+
+
+  function activate() {
+
+    $('.nav-tabs').scrollingTabs();
+
+  }
+}());
+
+</script>  
+	<!-- recherche dans les maladies, medicaments et "j'ai mal" ... -->
+	   <script  >
+				  
+	function getpatient(key,id)
+	{
+	var dataString = 'key='+ key;
+	$.ajax({
+	type: "POST",
+	url: "https://www.pourquoidocteur.fr/index.php?op=NewHome&action=homepatient",
+	data: dataString,
+	cache: false,
+	success: function(html)
+	{
+	$("#espacepatient").children("div").removeClass('tab-pane fade in active').addClass('tab-pane fade in');
+	$("#espacepatient").append(html).show();
+	$("#linkpatient_"+id).removeAttr('onclick');
+	$("#linkpatient_"+id).attr("href", "#espt-"+id);	
+	 setTimeout(function(){ // just being safe
+	$('.carousel').carousel();
+    },10);
+	}
+	});
+	}
+
+
+	$(".search").keyup(function() 
+{ 
+var searchid = $(this).val();
+var dataString = 'search='+ searchid;
+if(searchid!='')
+{
+	$.ajax({
+	type: "POST",
+	url: "https://www.pourquoidocteur.fr/index.php?op=MedicamentSommaire&action=autoSearch",
+	data: dataString,
+	cache: false,
+	success: function(html)
+	{
+		//alert(html);
+	$("#result").html(html).show();
+	}
+	});
+}return false;    
+});
+
+$("#result").on("click",function(e){ 
+	var $clicked = $(e.target);
+	var $name = $clicked.find('.name').html();
+	var decoded = $("<div/>").html($name).text();
+	$('#searchid').val(decoded);
+});
+$(document).on("click", function(e) { 
+	var $clicked = $(e.target);
+	if (! $clicked.hasClass("search")){
+	$("#result").fadeOut(); 
+	}
+});
+$('#searchid').on("click",function(){
+	$("#result").fadeIn();
+});
+
+
+
+
+
+
+$(".search_right").keyup(function() 
+{ 
+var searchid = $(this).val();
+var dataString = 'search='+ searchid;
+if(searchid!='')
+{
+	$.ajax({
+	type: "POST",
+	url: "https://www.pourquoidocteur.fr/index.php?op=MedicamentSommaire&action=autoSearch",
+	data: dataString,
+	cache: false,
+	success: function(html)
+	{
+		//alert(html);
+	$("#result_right").html(html).show();
+	}
+	});
+}return false;    
+});
+
+$("#result_right").on("click",function(e){ 
+	var $clicked = $(e.target);
+	var $name = $clicked.find('.name').html();
+	var decoded = $("<div/>").html($name).text();
+	$('#searchid_right').val(decoded);
+});
+$(document).on("click", function(e) { 
+	var $clicked = $(e.target);
+	if (! $clicked.hasClass("search_right")){
+	$("#result_right").fadeOut(); 
+	}
+});
+$('#searchid_right').on("click",function(){
+	$("#result_right").fadeIn();
+});
+
+
+
+
+
+		
+		
+		
+				  $(".search2").keyup(function() 
+{ 
+var searchid = $(this).val();
+var dataString = 'search='+ searchid;
+if(searchid!='')
+{
+	$.ajax({
+	type: "POST",
+	url: "https://www.pourquoidocteur.fr/index.php?op=MaladiesSommaire&action=autoSearch",
+	data: dataString,
+	cache: false,
+	success: function(html)
+	{
+		//alert(html);
+	$("#result2").html(html).show();
+	}
+	});
+}return false;    
+});
+
+$("#result2").on("click",function(e){ 
+	var $clicked = $(e.target);
+	var $name = $clicked.find('.name').html();
+	var decoded = $("<div/>").html($name).text();
+	$('#searchid2').val(decoded);
+});
+$(document).on("click", function(e) { 
+	var $clicked = $(e.target);
+	if (! $clicked.hasClass("search2")){
+	$("#result2").fadeOut(); 
+	}
+});
+$('#searchid2').on("click",function(){
+	$("#result2").fadeIn();
+});
+		  
+		  
+		  
+	$(".search2_right").keyup(function() 
+{ 
+	
+var searchid = $(this).val();
+var dataString = 'search='+ searchid;
+if(searchid!='')
+{
+	$.ajax({
+	type: "POST",
+	url: "https://www.pourquoidocteur.fr/index.php?op=MaladiesSommaire&action=autoSearch",
+	data: dataString,
+	cache: false,
+	success: function(html)
+	{
+		//alert(html);
+	$("#result2_right").html(html).show();
+	}
+	});
+}return false;    
+});
+
+$("#result2_right").on("click",function(e){ 
+	var $clicked = $(e.target);
+	var $name = $clicked.find('.name').html();
+	var decoded = $("<div/>").html($name).text();
+	$('#searchid2_right').val(decoded);
+});
+$(document).on("click", function(e) { 
+	var $clicked = $(e.target);
+	if (! $clicked.hasClass("search2_right")){
+	$("#result2_right").fadeOut(); 
+	}
+});
+$('#searchid2_right').on("click",function(){
+	$("#result2_right").fadeIn();
+});	  
+
+
+
+
+
+
+$(".search4_right").keyup(function() 
+{ 
+	
+var searchid = $(this).val();
+var dataString = 'search='+ searchid;
+if(searchid!='')
+{
+	$.ajax({
+	type: "POST",
+	url: "https://www.pourquoidocteur.fr/index.php?op=MaladiesSommaire&action=autoSearchSymptomes",
+	data: dataString,
+	cache: false,
+	success: function(html)
+	{
+		//alert(html);
+	$("#result4_right").html(html).show();
+	}
+	});
+}return false;    
+});
+
+$("#result4_right").on("click",function(e){ 
+	var $clicked = $(e.target);
+	var $name = $clicked.find('.name').html();
+	var decoded = $("<div/>").html($name).text();
+	$('#searchid4_right').val(decoded);
+});
+$(document).on("click", function(e) { 
+	var $clicked = $(e.target);
+	if (! $clicked.hasClass("search4_right")){
+	$("#result4_right").fadeOut(); 
+	}
+});
+$('#searchid4_right').on("click",function(){
+	$("#result4_right").fadeIn();
+});	  
+
+
+
+
+
+		  
+		  
+	$(".search3").keyup(function() 
+{ 
+var searchid = $(this).val();
+var dataString = 'search='+ searchid;
+if(searchid!='')
+{
+	$.ajax({
+	type: "POST",
+	url: "https://www.pourquoidocteur.fr/index.php?op=MedicamentSommaire&action=autoSearch",
+	data: dataString,
+	cache: false,
+	success: function(html)
+	{
+		//alert(html);
+	$("#result3").html(html).show();
+	}
+	});
+}return false;    
+});
+
+$("#result3").on("click",function(e){ 
+	var $clicked = $(e.target);
+	var $name = $clicked.find('.name').html();
+	var decoded = $("<div/>").html($name).text();
+	$('#searchid3').val(decoded);
+});
+$(document).on("click", function(e) { 
+	var $clicked = $(e.target);
+	if (! $clicked.hasClass("search3")){
+	$("#result3").fadeOut(); 
+	}
+});
+$('#searchid3').on("click",function(){
+	$("#result3").fadeIn();
+});
+		
+		
+		
+				  $(".search4").keyup(function() 
+{ 
+var searchid = $(this).val();
+var dataString = 'search='+ searchid;
+if(searchid!='')
+{
+	$.ajax({
+	type: "POST",
+	url: "https://www.pourquoidocteur.fr/index.php?op=MaladiesSommaire&action=autoSearch",
+	data: dataString,
+	cache: false,
+	success: function(html)
+	{
+		//alert(html);
+	$("#result4").html(html).show();
+	}
+	});
+}return false;    
+});
+
+$("#result4").on("click",function(e){ 
+	var $clicked = $(e.target);
+	var $name = $clicked.find('.name').html();
+	var decoded = $("<div/>").html($name).text();
+	$('#searchid4').val(decoded);
+});
+$(document).on("click", function(e) { 
+	var $clicked = $(e.target);
+	if (! $clicked.hasClass("search4")){
+	$("#result4").fadeOut(); 
+	}
+});
+$('#searchid4').on("click",function(){
+	$("#result4").fadeIn();
+});
+if(typeof(getCommentsData) != "undefined")		
+		getCommentsData();
+		
+if(typeof(getusermenu) != "undefined")		
+		getusermenu();	
+	
+	//	if(typeof(saveuservisit) != "undefined")		
+	//	saveuservisit();
+
+	   </script>
+	
+
+	<!-- facebook twitter connexion -->
+	<script  >
+
+	function Tcheck_inscriptions()
+	{
+		 var email_inscrire=$('#email_inscrire').val();
+		 var pseudo_inscrire=$('#pseudo_inscrire').val();
+		 var password_inscrire=$('#password_inscrire').val();
+		 var repassword_inscrire=$('#repassword_inscrire').val();
+		 var random_number=$('#random_number').val();
+		 var hidden_random_number=$('#hidden_random_number').val();
+		 if($('#newsletter_inscrire').is(':checked') )
+		 var newsletter_inscrire=1;
+		 else
+		 var newsletter_inscrire=0;
+		 //alert(newsletter_inscrire);
+		 
+		 $.ajax({ // ajax
+			 type: "GET",
+			 data: {email_inscrire: email_inscrire, pseudo_inscrire: pseudo_inscrire, repassword_inscrire: repassword_inscrire, password_inscrire: password_inscrire, newsletter_inscrire: newsletter_inscrire , random_number : random_number,hidden_random_number : hidden_random_number},
+			 url: 'https://www.pourquoidocteur.fr/index.php?op=Home&action=Inscription', 
+			 cache: false, 
+			 dataType: 'html',
+			 // pas de mise en cache
+			 
+			 success:function(html){
+				 $('#error_message_sec___________3').hide();
+				 $('#error_message_sec___________3').html(html);
+				 $('#error_message_sec___________3').show('slow');
+
+				},
+				error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+
+			}
+	 
+	  });
+	}
+
+	//inscription jfl 
+	
+	function Tcheck_inscriptions_JFL()
+	{
+		 var email_inscrire=$('#email_inscrire_jfl').val();
+		 var last_name=$('#last_name_jfl').val();
+		 var first_name=$('#first_name_jfl').val();
+		 var itemID=$('#itemID').val();
+		 var newsletter_inscrire=1;
+		 
+		// alert(email_inscrire);
+		 
+		 $.ajax({ // ajax
+			 type: "GET",
+			 data: {email_inscrire: email_inscrire, first_name: first_name, last_name: last_name, newsletter_inscrire: newsletter_inscrire , itemID: itemID },
+			 url: 'https://www.pourquoidocteur.fr/index.php?op=NewHome&action=InscriptionJfl', 
+			 cache: false, 
+			 // pas de mise en cache
+			 success:function(html){
+				var  position = html.indexOf("index.php?op=Paypal&action=articles&userID=");
+				 if(html.indexOf("index.php?op=Paypal&action=articles&userID=")!=-1){
+				window.location.replace(html);
+				 }else{
+					 $('#error_message_jfl').hide();
+					 $('#error_message_jfl').html(html);
+					 $('#error_message_jfl').show('slow');
+				 }
+
+				},
+				error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+
+			}
+	 
+	  });
+	}
+ 
+ 
+ 
+	function Do_Forget()
+	{
+				var email_forget=$('#email_forget').val();
+			 
+				$.ajax({ // ajax
+					type: "POST",
+					data: {email_forget: email_forget},
+					url: 'https://www.pourquoidocteur.fr/index.php?op=Home&action=Doforget', // url de la page à charger
+					cache: false, 
+					// pas de mise en cache
+					success:function(html){
+
+					$('#error_message_sec___________4').hide();
+					$('#error_message_sec___________4').html(html);
+					$('#error_message_sec___________4').show('slow');
+
+
+					},
+					error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+
+					}
+			 
+				});
+	}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+	function Do_Connecte_()
+	{
+		var pseudo_connexion=$('#pseudo_connexion').val();
+		var password_connexion=$('#password_connexion').val();
+		var supp=$('#supp').val();
+		var url_supp=$('#url_supp').val();
+
+		$.ajax({ // ajax
+			type: "POST",
+			data: {pseudo_connexion: pseudo_connexion, password_connexion: password_connexion},
+			url: 'https://www.pourquoidocteur.fr/Doconnection', // url de la page à charger
+			cache: false, 
+			// pas de mise en cache
+			success:function(html){
+			if(html=='0000')
+			{				
+				$('#close_sec___________1').click();
+				if(supp!='')
+					//window.location = ""+url_supp+"";
+				window.location.reload();	
+				else
+					window.location.reload();	
+			}
+			else if(html=='1212')
+			{				
+				$('#close_sec___________1').click();
+				
+				if(supp!='')
+					//window.location = ""+url_supp+"";
+				window.location.reload();	
+				else
+					$('#confirm-delete').modal('show');				
+
+			}
+			else
+			{
+				$('#error_message_sec___________1').hide();
+				$('#error_message_sec___________1').html(html);
+				$('#error_message_sec___________1').show('slow');
+			}
+			 },
+			error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+
+			}
+		 
+		});
+	}
+	function show_div_choise(id)
+	 {
+	 for(var i=1;i<=4;i++)
+	 {
+	 $('#sec___________'+i).hide();
+	 }
+	  $('#sec___________'+id).show('slow');
+	 }
+		$("#CloseConnexionDialog").click(function() {
+								   $("#ConnexionLink").dropdown("toggle");
+								});
+
+
+
+$(document).ready(function() {
+	$('mapModule').append('<div class="overlay">');
+	$('.mapModule area').mouseover(function(){
+	
+	
+	});
+	
+	});
+
+
+   	//partie map module jai mal
+	
+	 $('.mapModule').append('<div class="overlay_h">').append('<div class="info">text</div>').append('<div class="nom_partie1" style="  color: #7d7d7d; float: left; font-family: arial; font-size: 14px; left: -95px; position: relative; text-align: center; top: -49px; width: 400%;"></div>');
+		$('.mapModule .info').hide();
+		var partie=[
+		
+					{name:'Ventre, bas du dos et appareil génital', slug:'Partie-Corps/5-Ventre-bas-du-dos-et-appareil-genital'},
+					{name:'Bras et mains', slug:'Partie-Corps/1-Bras-et-mains'},
+					{name:'Bras et mains', slug:'Partie-Corps/1-Bras-et-mains'},
+					{name:'Tête et cou', slug:'Partie-Corps/3-Tete-et-cou'},
+					{name:'Torse et haut du dos', slug:'Partie-Corps/4-Torse-et-haut-du-dos'},
+					{name:'Jambes et pied', slug:'Partie-Corps/2-Jambes-et-pied'},
+		
+		];
+		
+		//info suit souris
+		$(document).mousemove(function(e)
+		
+		{
+			$('.mapModule .info').css({
+				top:e.pageY-$('.mapModule .info').height()-300,
+				left:e.pageX-$('.mapModule .info').width()/2-10
+				});
+			}
+		)
+		//lien de chaque prtie
+		
+		$('.mapModule area').each(function() {
+            
+			var index=$(this).index();
+			$(this).attr('href','https://www.pourquoidocteur.fr/'+partie[index].slug);
+        });
+		
+		
+		
+				
+		
+		//on passe sur l'homme (affichage de l'info)
+		
+		
+		$('.mapModule area').mouseover(function(){
+			
+			var index=$(this).index();
+			var left = -index*64-64;
+			//$('.mapModule .info').html(partie[index].name).stop().fadeTo(500,0.8);
+			$('.mapModule .nom_partie1').html(partie[index].name);
+			$('.lien_ok').attr('href','https://www.pourquoidocteur.fr/'+partie[index].slug);
+			$('.lien_ok').attr('alt',partie[index].name);
+			$('.lien_ok').attr('title',partie[index].name);
+			$('.mapModule .overlay_h').css({
+				backgroundPosition: left+"px 0px"
+				
+				});
+			
+			});	
+			
+	 //on sort de l'homme
+			$('.mapModule').mouseout(function(){
+				$('.mapModule .nom_partie1').html(" ");
+				$('.mapModule .overlay_h').css({
+					
+					backgroundPosition:"64px 0px"}
+				);
+				$('.mapModule .info').stop().fadeTo(500,0);
+				
+				});
+
+   </script>   
+	<!--modal connexion -->
+	  <div class="modal fade" id="ConnexionModal" style="top:60px;"  role="dialog" aria-labelledby="basicModal" aria-hidden="true"  >
+    <div class="modal-dialog">
+        <div class="modal-content" style="z-index:999">
+            <div class="modal-header">
+            
+            <h4 class="modal-title" id="myModalLabel" style="color:#000;"><span id="sec1" style="cursor:pointer;" >Se connecter</span></h4>
+            </div>
+			<div id="sec_1">
+            <div class="modal-body" style="color:#000;">
+			 <div class="login-reg-inner">
+                       <div class="login-form-inner" >
+                        <form>
+						<div id="error_message_sec_1" style="color:#f60d2b;"></div>
+						
+						                            <label>Nom d'utilisateur <sup>*</sup></label>
+                            <input type="text" class="form-control" id="pseudo_connexion_comment" name="username" placeholder="nom d'utilisateur...">
+                            <label>Mot de passe <sup>*</sup></label>
+                            <input type="password" class="form-control" id="password_connexion_comment" name="pass" placeholder="mot de passe...">
+                            <label class="checkbox-inline">
+                                <input type="checkbox" value="">Se souvenir de moi</label>
+                           <div style="margin-bottom:2%"> <button type="button" class="btn btn-style" onclick="Do_Connecte_1()">Se connecter</button></div>
+                           <div class="foeget">  <a href="#" onclick="show_div_choise_comments(4);" >Mot de passe oublié ?</a></div></br>
+                           <div class="row">
+								<div class="col-sm-12">
+									<div class="social_icon">
+                       
+							<button class="btn-style100" style="width :100%; height: 100%;" onclick='window.open("https://accounts.google.com/o/oauth2/auth?response_type=code&access_type=online&client_id=1019110223158-glhag6hqo89qj2f1534sq6f15q17ksoq.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fwww.pourquoidocteur.fr%2Foauth2-google%2Fwelcome.php&state&scope=email%20profile&approval_prompt=auto", "", "popup=true,toolbar=no,menubar=no,width=600,height=700,top=100,left=100")' type="button" class="btn btn-danger">
+								<img src="https://pourquoidocteur.fr/themes/theme_pqd_2018/images/GGL_logo_googleg_18.png" style="margin-right: 6px;">	
+								<span>Continuer avec Google</span>
+							</button>
+                       
+									</div>
+								</div>
+							</div>
+							
+							
+							
+							
+							
+							
+							<div
+								id = "appleid-signin"
+								data-mode="center-align"
+								data-type="continue"
+								data-color="black"
+								data-border="true"
+								data-border-radius="4"
+								data-width="100%"
+								data-height="42"
+								data-logo-size="large"
+								style="width: 100%;  background: #000; cursor:pointer; display: flex; align-items: center;justify-content: center;"
+							></div>
+							
+                           
+							<!-- apple -->
+<script type="text/javascript" src="https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/fr_FR/appleid.auth.js"></script>
+        <script type="text/javascript">
+		// Listen for authorization success.
+document.addEventListener("AppleIDSignInOnSuccess", (event) => {
+    // Handle successful response.
+    console.log(event.detail);
+	console.log("success");
+	
+        // get user information from Google
+		
+        console.log(event.detail);
+ 
+        // send an AJAX request to register the user in your website
+        var ajax = new XMLHttpRequest();
+ 
+        // path of server file
+        ajax.open("POST", "https://www.pourquoidocteur.fr/appleOauth/appleredirect.php", true);
+ 
+        // callback when the status of AJAX is changed
+        ajax.onreadystatechange = function () {
+ 
+            // when the request is completed
+            if (this.readyState == 4) {
+ 
+                // when the response is okay
+                if (this.status == 200) {
+					
+                    
+					// window.location.reload();
+					
+                }
+ 
+                // if there is any server error
+                if (this.status == 500) {
+					
+                    console.log(this.responseText);
+                }
+            }
+        };
+ 
+        // send google credentials in the AJAX request
+        var formData = new FormData();
+			formData.append("code", event.detail.authorization.code);
+		if(event.detail.user){
+			formData.append("first_name", event.detail.user.name.firstName);
+			formData.append("last_name", event.detail.user.name.lastName);
+			formData.append("email", event.detail.user.email);
+		}
+		
+        ajax.send(formData);
+		
+    window.location.reload();
+	
+});
+
+// Listen for authorization failures.
+document.addEventListener("AppleIDSignInOnFailure", (event) => {
+     // Handle error.
+     console.log(event.detail.error);
+	 console.log("Failed");
+});
+		</script>
+<!-- apple -->
+							
+							
+							
+							
+							
+							
+							
+							                        </form>
+                    </div>
+
+                    </div>
+					</div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-style" data-dismiss="modal" id="close_sec_1">Fermer</button>
+       
+        </div>
+		</div>
+
+
+		
+		
+		
+		
+		
+		
+		
+		
+	    <div id="sec_4" style="display:none;">
+            <div class="modal-body" style="color:#000;">
+		
+			
+
+				<div class="login-form-inner"  >
+                        <form>
+						<div id="error_message_sec_4" style="color:#f60d2b;"></div>
+						
+						
+                             <div class="foeget" style="color: #f60d2b; font-size: 14px; font-weight: 500;"> Mot de passe oublié ?</div>
+                           
+                            <label>Veuillez renseigner votre email d'inscription svp<sup>*</sup>
+                            <input type="text" class="form-control"  id="email_forget_comment" name="name_email" placeholder="adresse mail..."></label>
+                            <div>
+		
+							</div>
+						
+                        </form>
+                    </div>
+			
+			
+			
+			
+			
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-style"   onclick="show_div_choise_comments(1);">Retour</button>
+                 <button type="button" class="btn btn-style"  onclick="Do_Forget_1()">Reinitialiser</button>
+        </div>
+		</div>
+        	
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+    </div>
+  </div>
+</div>
+<script >
+ function show_div_choise_comments(id)
+	 {
+	 for(var i=1;i<=4;i++)
+	 {
+	 $('#sec_'+i).hide();
+	 }
+	  $('#sec_'+id).show('slow');
+	 }
+	 
+	 
+	 
+	   function Do_Connecte_1()
+  {
+  var pseudo_connexion=$('#pseudo_connexion_comment').val();
+  var password_connexion=$('#password_connexion_comment').val();
+  var supp=$('#supp').val();
+   var url_supp=$('#url_supp').val();
+
+  $.ajax({ // ajax
+ type: "POST",
+ data: {pseudo_connexion: pseudo_connexion, password_connexion: password_connexion},
+url: 'https://www.pourquoidocteur.fr/index.php?op=Home&action=Docennect', // url de la page à charger
+cache: false, 
+// pas de mise en cache
+success:function(html){
+if(html=='0000')
+{
+	
+$('#close_sec_1').click();
+
+window.location.reload();	
+	
+
+}
+else if(html=='1212')
+{
+	
+	$('#close_sec_1').click();
+	
+	window.location.reload();	
+	
+	
+
+}
+else
+{
+$('#error_message_sec_1').hide();
+$('#error_message_sec_1').html(html);
+$('#error_message_sec_1').show('slow');
+}
+ },
+error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+
+}
+ 
+  });
+  }
+	function Do_Forget_1()
+	{
+				var email_forget=$('#email_forget_comment').val();
+			 
+				$.ajax({ // ajax
+					type: "GET",
+					data: {email_forget: email_forget},
+					url: 'https://www.pourquoidocteur.fr/index.php?op=Home&action=Doforget', // url de la page à charger
+					cache: false, 
+					// pas de mise en cache
+					success:function(html){
+
+					$('#error_message_sec_4').hide();
+					$('#error_message_sec_4').html(html);
+					$('#error_message_sec_4').show('slow');
+
+
+					},
+					error:function(XMLHttpRequest, textStatus, errorThrows){ // erreur durant la requete
+
+					}
+			 
+				});
+	}	 
+	 
+</script>
+
+	
+	<!--fin modal connexion -->
+	
+
+
+
+
+<script type="text/javascript">
+        function searchaction() {
+            var recherchevalue = $('#query_term').val();
+            // Replace spaces with '+'
+            var searchterm = recherchevalue.replace(/ /g, '+');
+            // Encode other characters
+            searchterm = searchterm.split('+').map(encodeURIComponent).join('+');
+            // Construct the link
+            var link = 'https://www.pourquoidocteur.fr/Search/' + searchterm;
+            // Set the form action
+            $('#serach_to_1').attr('action', link);
+        }
+		
+		
+
+</script>
+<!-- pub -->
+<script type="text/javascript">
+  window._taboola = window._taboola || [];
+  _taboola.push({flush: true});
+</script>
+<!-- end  pub -->
+
+
+
+<!-- PIANO -->
+
+    <!-- Script ATInternet -->
+    <script type="text/javascript" src="https://tag.aticdn.net/piano-analytics.js"></script>
+    <script type="text/javascript">
+
+function getMetaKeywords() {
+    const metaTag = document.querySelector('meta[name="keywords"]');
+    if (metaTag) {
+        const content = metaTag.getAttribute('content');
+        return content ? content.split(',').map(keyword => keyword.trim()).join(', ') : '';
+    }
+    return 'Aucun';
+}
+
+const keywordsString = getMetaKeywords();
+console.log('Keywords String:', keywordsString);
+
+// Fonction pour décoder les caractères Unicode (\u00e9 -> é)
+function decodeUnicode(str) {
+    return str.replace(/\\u[\dA-F]{4}/gi, (match) => {
+        return String.fromCharCode(parseInt(match.replace(/\\u/g, ''), 16));
+    });
+}
+
+// Fonction pour récupérer le nom de l'auteur depuis le JSON-LD
+function getAuthorNameFromJsonLd() {
+    const jsonLdScripts = document.querySelectorAll('script[type="application/ld+json"]');
+    for (const script of jsonLdScripts) {
+        try {
+            const jsonData = JSON.parse(script.textContent);
+            console.log('JSON-LD analysé :', jsonData);
+
+            // Recherche récursive dans les propriétés
+            function findAuthor(data) {
+                if (data && typeof data === 'object') {
+                    if (data['@type'] === 'Person' && data.name) {
+                        // Décoder correctement les caractères Unicode dans le nom
+                        return decodeUnicode(data.name);
+                    }
+                    for (const key in data) {
+                        const result = findAuthor(data[key]);
+                        if (result) return result;
+                    }
+                }
+                return null;
+            }
+
+            const author = findAuthor(jsonData);
+            if (author) return author;
+
+        } catch (error) {
+            console.error('Erreur lors de l\'analyse du JSON-LD:', error);
+        }
+    }
+    return '';
+}
+
+// Exécutez la fonction
+console.log(getAuthorNameFromJsonLd());
+
+
+        // Configuration de Piano Analytics
+        pa.setConfigurations({
+            site: 556850,  // ID du site Pourquoi Docteur
+            collectDomain: "a.pourquoidocteur.fr" 
+        });
+
+        // Envoyer un événement avec un ID utilisateur fixé
+        
+        const userId = "0"; // En cas d'absence de userIDFront, mettre null
+        const typeContent = "Question-d-actu";
+        const typePage = "ARTICLE";
+		const keywordsContent = getMetaKeywords();
+        const authorName = getAuthorNameFromJsonLd();
+
+
+        pa.sendEvent("page.display", {
+            user_id: userId, 
+            type_content: typeContent,
+            type_page: typePage,
+			keywordsdata: keywordsContent,
+            author_name: authorName
+
+        });
+
+
+    </script>
+<!-- CLIC Visuel Image -->
+
+<script>
+  // Fonction pour gérer le clic sur l'image
+  function handleImageClick(VisuelDroiteId) {
+    console.log("Clic capturé sur l'image avec ID :", VisuelDroiteId); // Étape de test
+    // Vous pouvez ajouter ici la logique pour l'envoi vers Piano
+    return VisuelDroiteId; // Retourner l'ID pour l'utiliser ailleurs
+  }
+
+  // Ajouter un gestionnaire de clic une fois le DOM chargé
+  document.addEventListener('DOMContentLoaded', function () {
+    // Sélectionner l'image via l'attribut name
+    const image = document.querySelector('[name="visueldroite"]');
+
+    if (image) {
+      image.addEventListener('click', function (e) {
+        const VisuelDroiteId = image.getAttribute('id') || 'ID non défini'; // Récupérer l'ID ou un message par défaut
+		console.log("Type de visuel_droite_id : ", typeof VisuelDroiteId);  // Pour vérifier le type
+        const capturedId = handleImageClick(VisuelDroiteId); // Passer l'ID à la fonction et récupérer le retour
+
+        // Envoyer un événement de clic sur une navigation
+        const userId = "0"; // En cas d'absence de userIDFront, mettre 0
+        const typeContent = "Question-d-actu";
+        const typePage = "ARTICLE";
+        const keywordsContent = getMetaKeywords();
+        const authorName = getAuthorNameFromJsonLd();
+
+        pa.sendEvent("click.navigation", {
+            user_id: userId, 
+            type_content: typeContent,
+            type_page: typePage,
+            keywordsdata: keywordsContent,
+            author_name: authorName,
+			click: capturedId, // Passer l'ID récupéré
+            visuel_droite_id: capturedId // Passer l'ID récupéré
+        });
+
+        // Permettre la poursuite de l'action par défaut
+        setTimeout(() => {
+          console.log("Lien suivi après le clic."); // Message de confirmation
+        }, 0); // Facultatif : permet au code d'abord de s'exécuter avant la redirection.
+      });
+    } else {
+        handleImageClick("Aucun Clic"); // Si aucune image n'est trouvée
+    }
+  });
+</script>
+
+</body>
+
+</html>

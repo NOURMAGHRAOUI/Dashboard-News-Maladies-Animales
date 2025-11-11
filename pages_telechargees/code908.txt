@@ -1,0 +1,1129 @@
+                                <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <script>var dataLayer = [{"env":"prod","siteCode":"mdl","siteFamily":"jdm","tags":["mdl-11897992","sante","thema","alimentation","actu","education","enseignement-et-formation","home"],"tagsSuffix":["sante-famille","thema-topic","alimentation-topic","enseignement-et-formation-topic","education-topic","actu-famille","home-topic"],"insee":[],"ville":[],"dept":[],"deptLabel":[],"bassin":[],"region":[],"pagetype":"article","platform":"web","restriction":1,"thema":"sante","topic":"sante","topicN2":"sante","topics":["sante","alimentation","enseignement-et-formation","education","actu","home"],"article":{"id":"mdl-11897992","date":"20240418","author":"Manon Lozano","authorTeam":"MDL-Desk-Numerique","correspondant":0,"pepite":0,"source":"web","originalId":"","nativeType":"ART:","hp":false},"search":{"query":"","page":""},"dfp":{"publisherid":"31755961,22570934450","bloc1":"mm_midilibre","bloc2":"desktop","bloc3":"article","bloc4":"","pagetype":"article"},"piano":{"site":78691,"site_level2":"Information","page_chapter1":"contenu","page_chapter2":"mdl","page_chapter3":"pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle","page":"11897992","topic":"sante","sous_topic":"sante","format":"article","famille":"sante","ville":"","departement_1":"","bassin_de_vie":"","region":"","gratuit_payant":"gratuit","id_contenu":"mdl-11897992","date-publi":"20240418","source_prod":"web","equipe_auteur":"MDL-Desk-Numerique","art_ranking":"","tags_array":["sante","alimentation","enseignement-et-formation","education","actu","home"]}}];</script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5NFGMPZ');</script>
+    <!-- End Google Tag Manager -->
+                                <title>Près de 24 enfants sont concernés : ils mangent à la cantine de leur école et finissent contaminés à la salmonelle - midilibre.fr</title>
+            <meta name="description" content="Dans une école de Loire-Atlantique, 24 écoliers ont été contaminés à la salmonelle après avoir mangé à la cantine de leur établissement.">
+<meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=443410419">
+<meta name="google-play-app" content="app-id=com.midilibre.android">
+<meta property="fb:pages" content="183518182558">
+<meta property="fb:app_id" content="207707432590302">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://www.midilibre.fr/assets/tdm-policy.json">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ed1c24">
+<meta name="msapplication-TileColor" content="#b41a20">
+    <meta name="theme-color" content="#ed1c24">
+
+                                        <meta property="og:url" content="https://www.midilibre.fr/2024/04/18/pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php">
+                                                            <meta property="og:site_name" content="midilibre.fr">
+                                                            <meta property="og:type" content="article">
+                                                            <meta property="og:title" content="Près de 24 enfants sont concernés : ils mangent à la cantine de leur école et finissent contaminés à la salmonelle">
+                                                            <meta property="og:description" content="Dans une école de Loire-Atlantique, 24 écoliers ont été contaminés à la salmonelle après avoir mangé à la cantine de leur établissement.">
+                                                            <meta property="og:image" content="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/hd/image.jpg?v=1">
+                                                            <meta property="twitter:card" content="summary_large_image">
+                                                            <meta property="twitter:description" content="Dans une école de Loire-Atlantique, 24 écoliers ont été contaminés à la salmonelle après avoir mangé à la cantine de leur établissement.">
+                                                            <meta property="twitter:title" content="Près de 24 enfants sont concernés : ils mangent à la cantine de leur école et finissent contaminés à la salmonelle">
+                                                            <meta property="twitter:url" content="https://www.midilibre.fr/2024/04/18/pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php">
+                                                            <meta property="twitter:creator" content="@Midilibre">
+                                                            <meta property="twitter:site" content="@Midilibre">
+                                                            <meta property="twitter:image" content="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/large/image.jpg?v=1">
+                                                            <meta property="article:content_tier" content="free">
+                                                            <meta property="article:opinion" content="false">
+                                                                                                                        <link rel="preload" href="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/medium/image.jpg?v=1" as="image" media="(max-width: 435px)">
+                <link rel="preload" href="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/large/image.jpg?v=1" as="image" media="(min-width: 436px) and (max-width: 992px)">
+                <link rel="preload" href="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/large/image.jpg?v=1" as="image" media="(min-width: 993px)">
+                            <link rel="canonical" href="https://www.midilibre.fr/2024/04/18/pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php">
+    <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="preconnect dns-prefetch" href="https://assets.midilibre.fr">
+<link rel="preconnect dns-prefetch" href="https://images.midilibre.fr">
+<link rel="dns-prefetch" href="//adservice.google.fr">
+
+<link rel="preload" href="https://assets.midilibre.fr/css/materialize.css?e11799c6" as="style">
+<link rel="preload" href="https://assets.midilibre.fr/css/template.css?576a16b1" as="style">
+<link rel="preload" href="https://assets.midilibre.fr/fonts/icon/icomoon.woff2?20251022" as="font" type="font/woff2" crossorigin="anonymous">
+
+
+    <link rel="preload" href="https://assets.midilibre.fr/fonts/hindsiliguri/hindsiliguri-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="https://assets.midilibre.fr/fonts/hindsiliguri/hindsiliguri-medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="https://assets.midilibre.fr/fonts/hindsiliguri/hindsiliguri-semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+
+
+
+<link rel="stylesheet" href="https://assets.midilibre.fr/css/materialize.css?e11799c6">
+<link rel="stylesheet" href="https://assets.midilibre.fr/css/template.css?576a16b1">
+<link rel="stylesheet" href="https://assets.midilibre.fr/css/print.css?cceee73e" media="print">
+
+        <script type="application/ld+json">
+        {"@context":"http://schema.org","@type":"NewsArticle","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.midilibre.fr/2024/04/18/pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php"},"headline":"Pr\u00e8s de 24 enfants sont concern\u00e9s\u00a0: ils mangent \u00e0 la cantine de leur \u00e9cole et finissent contamin\u00e9s \u00e0 la salmon","description":"Dans une \u00e9cole de Loire-Atlantique, 24 \u00e9coliers ont \u00e9t\u00e9 contamin\u00e9s \u00e0 la salmonelle apr\u00e8s avoir mang\u00e9 \u00e0 la cantine de leur \u00e9tablissement.","articleBody":"\u00c0 l&rsquo;\u00e9cole La Chevroli\u00e8re en Loire Atlantique, les cas de salmonelle se sont multipli\u00e9s depuis la fin des vacances de f\u00e9vrier. Plusieurs parents ont alert\u00e9 l&rsquo;agence r\u00e9gionale de sant\u00e9 (ARS) de plusieurs cas d&rsquo;intoxication alimentaire chez leurs enfants, rapporte Ouest-France.\n\nUn enfant hospitalis\u00e9\n\nLe 11&nbsp;avril, la Direction d\u00e9partementale de la protection des populations (DDPP) a alors proc\u00e9d\u00e9 \u00e0 une inspection de la cantine, g\u00e9r\u00e9e par la municipalit\u00e9. Plusieurs aliments ont \u00e9t\u00e9 pr\u00e9lev\u00e9s pour une analyse et le 15&nbsp;avril, les r\u00e9sultats confirmaient la pr\u00e9sence de salmonelle dans un fromage au lait cru servi aux enfants.\n\nLe 12&nbsp;avril, l&rsquo;agence r\u00e9gionale de sant\u00e9 (ARS) d\u00e9nombrait 24 cas d&rsquo;infection \u00e0 la salmonelle. Un des enfants a m\u00eame d\u00fb \u00eatre hospitalis\u00e9 mais heureusement, &quot;il va bien aujourd&rsquo;hui&quot;, d&rsquo;apr\u00e8s le maire de la commune, Johann Boblin, \u00e0 Ouest-France.\n\nLe produit a \u00e9t\u00e9 retir\u00e9 du restaurant scolaire qui a subi une d\u00e9sinfection compl\u00e8te&nbsp;: &quot;La commune a suivi le protocole de l&rsquo;ARS [&hellip;] Aujourd&rsquo;hui encore, nous restons vigilants&quot;, a pr\u00e9cis\u00e9 l&rsquo;\u00e9dile \u00e0 nos confr\u00e8res.\n\nLes aliments crus ou insuffisamment cuits sont les plus concern\u00e9s\n\nComme le relate l&rsquo;Agence nationale de s\u00e9curit\u00e9 sanitaire de l&rsquo;alimentation, de l&rsquo;environnement et du travail (Anses), &quot;les infections par des bact\u00e9ries du genre Salmonella repr\u00e9sentent la deuxi\u00e8me cause de maladies d&rsquo;origine alimentaire en Europe&quot;.\n\nLes salmonelles sont responsables de toxi-infections alimentaires et se traduisent par des troubles gastro-intestinaux (diarrh\u00e9e\u0301e, vomissements) d&rsquo;apparition brutale souvent accompagne\u0301s de fie\u0300vre et de maux de te\u0302te. Ces sympt\u00f4mes surviennent ge\u0301ne\u0301ralement 6h a\u0300 72h apre\u0300s la consommation des produits contamine\u0301s. Ils peuvent e\u0302tre plus prononce\u0301s chez les jeunes enfants, les femmes enceintes, les personnes \u00e2g\u00e9es ou immunode\u0301prime\u0301s.\n\n&quot;Les aliments crus ou insuffisamment cuits, surtout d&rsquo;origine animale, sont les plus concern\u00e9s&nbsp;: les \u0153ufs et les produits \u00e0 base d&rsquo;\u0153ufs crus, les viandes (bovines, porcines, incluant les produits de charcuterie crue, et de volailles), les fromages au lait cru&quot;, selon l&rsquo;agence Anses.","wordCount":393,"datePublished":"2024-04-18T04:49:52+00:00","dateModified":"2024-04-18T04:49:52+00:00","author":{"@type":"Person","name":"Manon Lozano"},"publisher":{"@type":"Organization","name":"midilibre.fr","logo":{"@type":"ImageObject","url":"https://www.midilibre.fr/img/logos/logo-amp.png","width":600,"height":60}},"keywords":"sante","articleSection":["midilibre.fr","sante"],"image":{"@type":"ImageObject","url":"https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/hd/image.jpg?v=1","width":1200,"height":500,"name":"Les salmonelles sont responsables de toxi-infections alimentaires et se traduisent par des troubles gastro-intestinaux.","author":{"@type":"Person","name":"MAXPPP"}}}
+    </script>
+    
+    <script async src="https://accounts.google.com/gsi/client" defer></script>
+
+
+            
+</head>
+<body class="body--article">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5NFGMPZ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- At Internet "noscript" Tag -->
+    <noscript><img width="1" height="1" alt="" src="https://logs4.xiti.com/hit.xiti?s=78691&s2=&p=::::::11897992&di=&x1=web-noscript" ></noscript>
+                            
+<header class="navbar" rel="js-header-container">
+            <nav class="navbar-main" rel="js-main-nav">
+    <ul class="navbar-main__main browser-default">
+                                <li class="navbar-main__main-item">
+                <a class="navbar-main__main-link mod-full-width"
+                   href="/communes/"
+                   data-xiti-action="thema-sante::header::menu::ma-ville,N">Ma ville</a>
+            </li>
+            <li class="navbar-main__main-item">
+                <a class="navbar-main__main-link mod-full-width"
+                   href="/sport/"
+                   data-xiti-action="thema-sante::header::menu::sport,N">Sport</a>
+            </li>
+            <li class="navbar-main__main-item">
+                <a class="navbar-main__main-link mod-full-width"
+                   href="/faits-divers/"
+                   data-xiti-action="thema-sante::header::menu::faits-divers,N">Faits divers</a>
+            </li>
+            <li class="navbar-main__main-item">
+                <a class="navbar-main__main-link mod-full-width"
+                   href="/actu/"
+                   data-xiti-action="thema-sante::header::menu::actu,N">Actu</a>
+            </li>
+            <li class="navbar-main__main-item">
+                <a class="navbar-main__main-link mod-full-width"
+                   href="/agenda/"
+                   data-xiti-action="thema-sante::header::menu::culture-loisirs,N">Loisirs</a>
+            </li>
+            <li class="navbar-main__main-item navbar-main__main-item--annonces">
+                <a class="navbar-main__main-link mod-full-width"
+                   href="/annonces/"
+                   data-xiti-action="thema-sante::header::menu::annonces,N">Annonces</a>
+            </li>
+                <li class="navbar-main__main-item">
+            <a href="https://avis-deces.midilibre.fr" target="_blank"
+               class="navbar-main__main-link mod-full-width"
+               data-xiti-action="thema-sante::header::menu::carnets,N">
+                Avis de décès
+            </a>
+        </li>
+        <li class="navbar-main__main-item hide-on-med-and-down">
+                <label class="navbar-main__main-link mod-btn-more icon-more" data-xiti-action="thema-sante::header::menu::plus,N"
+                      for="side-nav-toggler"></label>
+        </li>
+        <li class="navbar-main__search desktop-search hide-on-med-and-down" rel="js-desktop-search">
+            <form action="https://www.midilibre.fr/recherche" method="get" class="desktop-search-form"
+                  rel="js-header-search-form">
+                <input name="q" type="text" class="desktop-search-input" placeholder="Recherche"
+                       autocomplete="off">
+            </form>
+            <a role="button" class="navbar-main__main-link mod-search desktop-search-btn" rel="js-desktop-search-toggle"><i
+                        class="desktop-search-btn-icon icon-"></i>Recherche</a>
+        </li>
+            </ul>
+</nav>
+        <nav class="navbar-top">
+    <div class="navbar-top__container">
+                    <a href="https://kiosque.midilibre.fr/"
+               data-xiti-action="thema-sante::header::abonnement::une,N"
+               class="navbar-top__newspaper hide-on-med-and-down">
+                <img data-src="https://static.milibris.com/thumbnail/title/d64bc564-bc73-4832-a52d-8d58c5c35b2a/front/catalog-cover.png"
+                     class="navbar-top__newspaper-img responsive-img">
+                <span class="navbar-top__nav-link navbar-top__nav-link--newspaper"><i
+                            class="icon-newspaper"></i>Mon journal</span>
+            </a>
+                <label class="navbar-top__menu hide-on-large-only" for="side-nav-toggler">
+            <i class="navbar-top__menu-icon icon-menu"></i>
+            <span class="navbar-top__menu-label">Menu</span>
+        </label>
+        <div class="navbar-top__brand">
+                                        <div class="navbar-top__brand-title">                <a href="/" data-xiti-action="thema-sante::header::transverse::logo,N">
+                    <img src="https://assets.midilibre.fr/img/logos/logo.png?d313dee2" alt="Pr&#x00E8;s&#x20;de&#x20;24&#x20;enfants&#x20;sont&#x20;concern&#x00E9;s&#x00A0;&#x3A;&#x20;ils&#x20;mangent&#x20;&#x00E0;&#x20;la&#x20;cantine&#x20;de&#x20;leur&#x20;&#x00E9;cole&#x20;et&#x20;finissent&#x20;contamin&#x00E9;s&#x20;&#x00E0;&#x20;la&#x20;salmonelle" class="responsive-img">
+                </a>
+            </div>
+                    </div>
+        <ul class="navbar-top__nav">
+            <li class="navbar-top__nav-item">
+                <a href="https://profil.midilibre.fr/login/?SSO_Context=https%3A%2F%2Fwww.midilibre.fr%2F2024%2F04%2F18%2Fpres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php"
+                   data-xiti-action="thema-sante::header::transverse::moncompte,N"
+                   class="navbar-top__nav-link"
+                   rel="js-profile-link">
+                    <i class="icon-user"></i><span class="navbar-top__nav-link-username truncate hide-on-med-and-down">Mon compte</span></a>
+            </li>
+            <li class="navbar-top__nav-item">
+                <a class="navbar-top__nav-btn btn btn--sub"
+                   href="https://abonnement.midilibre.fr/"
+                   rel="js-header-sub"
+                   target="_blank"
+                   data-href-tracking="?src=edito&url=https%3A%2F%2Fwww.midilibre.fr%2F2024%2F04%2F18%2Fpres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php#at_medium=Sites&amp;src_editeur=mdl&amp;src_contexte=article_gratuit_standard&amp;src_position=header&amp;src_point_d_entree=pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle::11897992"
+                   data-funnel-entry="header"
+                   data-subscriber-href="https://clubabonnes.midilibre.fr/#at_medium=Campagnes_fid_on_site&amp;at_campaign=fid_Clubabo&amp;at_objectif=fid_jeu&amp;at_dispositif=site_edito_cta_header&amp;at_action_date=2025-11-08&amp;at_operation=club_abo_mdl&amp;at_message=hp_club_abo"
+                   data-subscriber-text="&lt;i class=&quot;icon-club-abo&quot;&gt;&lt;/i&gt;"
+                   data-xiti-action="thema-sante::header::transverse::sabonner,N"
+                >S'abonner</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+                        <div class="outer-cb-expiration">
+    <template id="scenario-cb-futureExpiration-template">
+        <div id="scenario-cb-futureExpiration" class="cb-expiration cb-expiration--danger-light"
+             data-tracking-props="{&quot;onsitead_campaign&quot;:&quot;fid_Display&quot;,&quot;onsitead_category&quot;:&quot;fid_pay&quot;,&quot;onsitead_creation&quot;:&quot;GES_ECB&quot;,&quot;onsitead_format&quot;:&quot;bandeau_expiration_future&quot;,&quot;onsitead_variant&quot;:&quot;maj_cb&quot;}"
+        >
+            <div class="cb-expiration__container">
+                <span class="cb-expiration__icon"><i class="icon-info"></i></span>
+                <p class="cb-expiration__text">
+                    <strong class="cb-expiration__title">Votre carte bancaire arrive à expiration.</strong>
+                    <a class="alert-link"
+                       href="https://abonnement.midilibre.fr/site/midilibrev2/default/fr/compte3/paiement-factures.html#at_medium=Campagnes_fid_on_site&amp;at_campaign=fid_Display&amp;at_objectif=fid_pay&amp;at_dispositif=GES_ECB&amp;at_action_date=2025-11-08&amp;at_operation=maj_cb&amp;at_message=bandeau_expiration_future"
+                       data-dismiss="alert"
+                       data-xiti-action="transverse::header::bandeau_expiration_future::mettre_a_jour_cb,A"
+                    >Cliquez ici</a> pour la mettre à jour et continuer à profiter de votre abonnement.
+                </p>
+                <a class="cb-expiration__btn btn btn-light"
+                   href="https://abonnement.midilibre.fr/site/midilibrev2/default/fr/compte3/paiement-factures.html#at_medium=Campagnes_fid_on_site&amp;at_campaign=fid_Display&amp;at_objectif=fid_pay&amp;at_dispositif=GES_ECB&amp;at_action_date=2025-11-08&amp;at_operation=maj_cb&amp;at_message=bandeau_expiration_future"
+                   data-dismiss="alert"
+                   data-xiti-action="transverse::header::bandeau_expiration_future::mettre_a_jour_cb,A"
+                >Mettre à jour</a>
+                <button type="button" class="close btn-flat"
+                        data-dismiss="alert"
+                        aria-label="Close"
+                        data-xiti-action="transverse::header::bandeau_expiration_future::fermer_bandeau,A"
+                >
+                    <span class="icon-close" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </template>
+    <template id="scenario-cb-passedExpiration-template">
+        <div id="scenario-cb-passedExpiration" class="cb-expiration cb-expiration--danger"
+             data-tracking-props="{&quot;onsitead_campaign&quot;:&quot;fid_Display&quot;,&quot;onsitead_category&quot;:&quot;fid_pay&quot;,&quot;onsitead_creation&quot;:&quot;GES_ECB&quot;,&quot;onsitead_format&quot;:&quot;bandeau_cb_expiree&quot;,&quot;onsitead_variant&quot;:&quot;maj_cb&quot;}"
+        >
+            <div class="cb-expiration__container">
+                <span class="cb-expiration__icon"><i class="icon-info"></i></span>
+                <p class="cb-expiration__text">
+                    <strong class="cb-expiration__title">Votre carte bancaire a expiré.</strong>
+                    Sans action de votre part, votre abonnement risque d’être interrompu et vous perdrez tous vos avantages.
+                </p>
+                <a class="cb-expiration__btn btn btn-light"
+                   href="https://abonnement.midilibre.fr/site/midilibrev2/default/fr/compte3/paiement-factures.html#at_medium=Campagnes_fid_on_site&amp;at_campaign=fid_Display&amp;at_objectif=fid_pay&amp;at_dispositif=GES_ECB&amp;at_action_date=2025-11-08&amp;at_operation=maj_cb&amp;at_message=bandeau_cb_expiree"
+                   data-dismiss="alert"
+                   data-xiti-action="transverse::header::bandeau_cb_expiree::mettre_a_jour_cb,A"
+                >Mettre à jour</a>
+                <button type="button"
+                        class="close btn-flat"
+                        data-dismiss="alert"
+                        aria-label="Close"
+                        data-xiti-action="transverse::header::bandeau_cb_expiree::fermer_bandeau,A"
+                >
+                    <span class="icon-close" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </template>
+    <template id="scenario-cb-passedExpirationCbSepa-template">
+        <div id="scenario-cb-passedExpirationCbSepa" class="cb-expiration cb-expiration--danger-warning"
+             data-tracking-props="{&quot;onsitead_campaign&quot;:&quot;fid_Display&quot;,&quot;onsitead_category&quot;:&quot;fid_pay&quot;,&quot;onsitead_creation&quot;:&quot;GES_ECB&quot;,&quot;onsitead_format&quot;:&quot;bandeau_expiration_future_cb_sepa&quot;,&quot;onsitead_variant&quot;:&quot;cb2rib&quot;}"
+        >
+            <div class="cb-expiration__container">
+                <span class="cb-expiration__icon"><i class="icon-info"></i></span>
+                <p class="cb-expiration__text">
+                    <strong class="cb-expiration__title">Votre carte bancaire expire à la fin du mois.</strong>
+                    <a class="alert-link" href="https://abonnement.midilibre.fr/site/midilibrev2/default/fr/compte3/paiement-factures.html#at_medium=Campagnes_fid_on_site&amp;at_campaign=fid_Display&amp;at_objectif=fid_pay&amp;at_dispositif=GES_ECB&amp;at_action_date=2025-11-08&amp;at_operation=cb2rib&amp;at_message=bandeau_expiration_future_cb_sepa"
+                       data-coreui-dismiss="alert"
+                       data-xiti-action="transverse::header::bandeau_expiration_future_cb_sepa::prelevement_sepa,A"
+                    >
+                        Optez pour le prélèvement SEPA
+                    </a>&nbsp;pour continuer à profiter de votre abonnement.
+                </p>
+                <button type="button"
+                        class="close btn-flat"
+                        data-dismiss="alert"
+                        aria-label="Close"
+                        data-xiti-action="transverse::header::bandeau_expiration_future_cb_sepa::fermer_bandeau,A"
+                >
+                    <span class="icon-close" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+    </template>
+</div>    </header>
+            
+<div id="habillagepub">
+                                                                    <!-- Pub DFP Position [banniere_haute] -->
+
+    <div class="ad ad--banniere_haute  center-align"
+         id="pub_dfp_banniere_haute"
+                           data-iab-tag="pos_banniere_haute"></div>
+        <div class="main-content">
+        <div class="container">
+                            
+    <ul class="breadcrumb-container browser-default breadcrumb-container--article">
+                                <li class="breadcrumb ">
+                                    <a href="/">Accueil</a>
+                            </li>
+                                <li class="breadcrumb ">
+                                    <a href="/sante/">Santé</a>
+                            </li>
+            </ul>
+    <script type="application/ld+json">{"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.midilibre.fr/sante/","name":"Sant\u00e9"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.midilibre.fr/2024/04/18/pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php","name":"Pr\u00e8s de 24 enfants sont concern\u00e9s\u00a0: ils mangent \u00e0 la cantine de leur \u00e9cole et finissent contamin\u00e9s \u00e0 la salmonelle"}}]}</script>
+                        <div data-article-id="11897992" data-article-id-elt="11897992" data-nl-topic="Santé" data-nl-type="article">
+                                    <div class="grid-l">
+                        <div class="section">
+                                                        <main>
+    <article class="article-full">
+        <h1 class="article-full__title">Près de 24 enfants sont concernés : ils mangent à la cantine de leur école et finissent contaminés à la salmonelle</h1>
+        <div class="article-full__media-wrapper fullscreen-s">
+                                        <div class="ratio ratio-medium ratio-large--xs">
+                    <div class="article-full__media ratio-target">
+                                                <ul class="article-full__media-slider"  data-gallery="true">
+                                                                                                                                    <li data-title="Les salmonelles sont responsables de toxi-infections alimentaires et se traduisent par des troubles gastro-intestinaux."
+                                        data-src="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/original/image.jpg?v=1"
+                                        data-author="MAXPPP - Sebastien JARRY"
+                                        >
+                                        <figure>
+                                                                                            <picture>
+                                                    <source media="(min-width: 993px)" srcset="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/large/image.jpg?v=1">
+                                                    <source media="(min-width: 436px)" srcset="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/large/image.jpg?v=1">
+                                                    <source media="(max-width: 435px)" srcset="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/medium/image.jpg?v=1">
+                                                    <img class="responsive-img"
+                                                         src="https://images.midilibre.fr/api/v1/images/view/6620a5135e5f724b903231a8/large/image.jpg?v=1"
+                                                         alt="Les salmonelles sont responsables de toxi-infections alimentaires et se traduisent par des troubles gastro-intestinaux.">
+                                                </picture>
+                                                                                        <figcaption class="article-full__media-infos">
+                                                <span class="article-full__media-legend">Les salmonelles sont responsables de toxi-infections alimentaires et se traduisent par des troubles gastro-intestinaux.</span>
+                                                <span class="article-full__media-author">MAXPPP - Sebastien JARRY</span>
+                                            </figcaption>
+                                        </figure>
+                                    </li>
+                                                                                    </ul>
+                    </div>
+                </div>
+                    </div>
+        <div class="grid-m justify-content-center" >
+            <div class="article-full__left-col">
+                <div class="article-full__section-1">
+                    <div class="article-full__infos">
+                                                                                    <div class="article-full__share">
+                                    <ul class="social-icons mod-detail-article mod-round" rel="js-share">
+    <li class="social-icons-icon">
+        <span class="icon-facebook" data-toggle="hit-share" data-xiti-action="article::partage::mdl-11897992::pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle,N"></span>
+    </li>
+    <li class="social-icons-icon">
+        <span class="icon-twitter" data-toggle="hit-share" data-xiti-action="article::partage::mdl-11897992::pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle,N"></span>
+    </li>
+    <li class="social-icons-icon">
+        <span class="icon-mail" data-toggle="hit-share" data-xiti-action="article::partage::mdl-11897992::pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle,N"></span>
+    </li>
+            <li class="social-icons-icon">
+            <span class="icon-printer"></span>
+        </li>
+    </ul>
+                                </div>
+                                                        <div class="article-full__infos-topics">
+                                                <span class="article-tags">
+                            <a href="/sante/">Santé</a>,                            <a href="/sante/alimentation/">Alimentation</a>,                            <a href="/actu/education/enseignement-et-formation/">Enseignement et formation</a>                    </span>
+                                </div>
+                            <div class="article-full__infos-dates">
+                                                                    <span>Publié le <time content="2024-04-18T06:49:52+02:00">18/04/2024 à 06:49</time></span>
+                                                                                                </div>
+                                                                            
+<div class="author">
+                                    
+                        <span class="author-name">
+                            <a href="/auteur/manon-lozano">Manon Lozano</a>
+    
+            </span>
+                        </div>
+                                            </div>
+                                        <div class="article-full__body">
+                                                    <p class="article-full__chapo ">
+                                                                Dans une école de Loire-Atlantique, 24 écoliers ont été contaminés à la salmonelle après avoir mangé à la cantine de leur établissement.
+                            </p>
+                                                                        <div class="article-full__body-content article-paywall p402_premium"
+                             rel="js-article-content"
+                                                                                >
+                                                                                                                            <!-- Pub DFP Position [outstream] -->
+
+    <div class="ad ad--outstream  center-align"
+         id="pub_dfp_outstream"
+                           data-iab-tag="pos_outstream"></div>
+
+<p>&Agrave; l&rsquo;&eacute;cole La Chevroli&egrave;re en Loire Atlantique, les cas de salmonelle se sont multipli&eacute;s depuis la fin des vacances de f&eacute;vrier. Plusieurs parents ont alert&eacute; l&rsquo;agence r&eacute;gionale de sant&eacute; (ARS) de plusieurs cas d&rsquo;intoxication alimentaire chez leurs enfants, rapporte <em><a href="https://www.ouest-france.fr/pays-de-la-loire/la-chevroliere-44118/a-la-chevroliere-des-ecoliers-victimes-de-salmonellose-8c1e9264-fbcc-11ee-9b3d-44ca7a681769" target="_self">Ouest-France</a></em>.</p><!-- Pub DFP Position [article] -->
+    
+    <div class="ad ad--article  center-align"
+         id="pub_dfp_article"
+                           data-iab-tag="pos_article"></div>
+
+
+<h2 class="txt-int">Un enfant hospitalis&eacute;</h2>
+
+<p>Le 11&nbsp;avril, la Direction d&eacute;partementale de la protection des populations (DDPP) a alors proc&eacute;d&eacute; &agrave; une inspection de la cantine, g&eacute;r&eacute;e par la municipalit&eacute;. Plusieurs aliments ont &eacute;t&eacute; pr&eacute;lev&eacute;s pour une analyse et le 15&nbsp;avril, les r&eacute;sultats confirmaient la pr&eacute;sence de salmonelle dans un fromage au lait cru servi aux enfants.</p><div id="ultimedia_wrapper" class="ultimedia_wrapper "></div>
+
+<p>Le 12&nbsp;avril, l&rsquo;agence r&eacute;gionale de sant&eacute; (ARS) d&eacute;nombrait 24 cas d&rsquo;infection &agrave; la salmonelle. Un des enfants a m&ecirc;me d&ucirc; &ecirc;tre hospitalis&eacute; mais heureusement, "<em>il va bien aujourd&rsquo;hui</em>", d&rsquo;apr&egrave;s le maire de la commune, Johann Boblin, &agrave; <em><a href="https://www.ouest-france.fr/pays-de-la-loire/la-chevroliere-44118/a-la-chevroliere-des-ecoliers-victimes-de-salmonellose-8c1e9264-fbcc-11ee-9b3d-44ca7a681769" target="_self">Ouest-France</a></em>.</p>
+
+<p>Le produit a &eacute;t&eacute; retir&eacute; du restaurant scolaire qui a subi une d&eacute;sinfection compl&egrave;te&nbsp;: "<em>La commune a suivi le protocole de l&rsquo;ARS [&hellip;] Aujourd&rsquo;hui encore, nous restons vigilants</em>", a pr&eacute;cis&eacute; l&rsquo;&eacute;dile &agrave; nos confr&egrave;res.</p>
+
+<h2 class="txt-int">Les aliments crus ou insuffisamment cuits sont les plus concern&eacute;s</h2>
+
+<p>Comme le relate l&rsquo;Agence nationale de s&eacute;curit&eacute; sanitaire de l&rsquo;alimentation, de l&rsquo;environnement et du travail (Anses), "<em>les infections par des bact&eacute;ries du genre Salmonella repr&eacute;sentent la deuxi&egrave;me cause de maladies d&rsquo;origine alimentaire en Europe</em>".</p>
+
+<p>Les salmonelles sont responsables de toxi-infections alimentaires et se traduisent par des troubles gastro-intestinaux (diarrh&eacute;e&#769;e, vomissements) d&rsquo;apparition brutale souvent accompagne&#769;s de fie&#768;vre et de maux de te&#770;te. Ces sympt&ocirc;mes surviennent ge&#769;ne&#769;ralement 6h a&#768; 72h apre&#768;s la consommation des produits contamine&#769;s. Ils peuvent e&#770;tre plus prononce&#769;s chez les jeunes enfants, les femmes enceintes, les personnes &acirc;g&eacute;es ou immunode&#769;prime&#769;s.</p>
+
+<p>"<em>Les aliments crus ou insuffisamment cuits, surtout d&rsquo;origine animale, sont les plus concern&eacute;s&nbsp;: les &oelig;ufs et les produits &agrave; base d&rsquo;&oelig;ufs crus, les viandes (bovines, porcines, incluant les produits de charcuterie crue, et de volailles), les fromages au lait cru</em>", selon l&rsquo;agence Anses.</p>
+
+                                                                                                                                                                                                        </div>
+                                                                    </div>
+                    <div class="article-full__footer">
+                                                                                                    <a href="#commentaires" rel="js-anchor" class="btn btn-primary">Voir les commentaires</a>
+                                            </div>
+                </div>
+                                    <div class="article-full__section-2">
+                        <div class="article-full__childs">
+                </div>
+                    </div>
+                                <div class="article-full__section-1 article-full__section-1--footer">
+                                            <div id="taboola-below-article-thumbnails"></div>
+                        <div id="dfp-slot1-taboola"></div>
+                        <div id="dfp-slot2-taboola"></div>
+                        <!-- Pub DFP Position [mobile_droite_haute] -->
+
+    <div class="ad ad--mobile_droite_haute  center-align hide-on-large-only"
+         id="pub_dfp_mobile_droite_haute"
+                           data-iab-tag="pos_mobile_droite_haute"></div>
+                                                    <div id="commentaires" class="bloc-comment">
+        <a name="reagir"></a>
+                    <section class="u-mb-15 hide" rel="js-comment-anonymous">
+                <header class="u-section-header">
+                    <span class="u-section-title mod-login">Envie de donner votre avis ?
+                                                    <span class="u-small-title">(1 commentaire)</span>
+                                            </span>
+                </header>
+                <div class="row u-same-height-container">
+                    <div class="col m6 s12 center-align login">
+                        <i class="icon-user-light"></i>
+                            <p class="login-p">J'ai déjà un compte</p>
+                            <a href="https://profil.midilibre.fr/login/?SSO_Context=https%3A%2F%2Fwww.midilibre.fr%2F2024%2F04%2F18%2Fpres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php" class="login-btn btn">Je me connecte</a>
+                    </div>
+                    <div class="col m6 s12 center-align signin">
+                        <span class="icon-edit-light"><span class="path1"></span><span class="path2"></span></span>
+                        <p class="signin-p">Je n'ai pas de compte</p>
+                        <a href="https://profil.midilibre.fr/login/?SSO_Context=https%3A%2F%2Fwww.midilibre.fr%2F2024%2F04%2F18%2Fpres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php" class="signin-btn btn mod-dark">Je m'inscris gratuitement</a>
+                    </div>
+                </div>
+            </section>
+                            <div id="follow-message" class="react-alert red" hidden>Une erreur est survenue.</div>
+                <div class="follow-thread hide">
+                    <p class="follow-thread__title">Vous souhaitez suivre ce fil de discussion ?</p>
+                    <a href="#"
+                       class="btn"
+                       rel="js-follow-thread"
+                       data-article-id="11897992"
+                       data-alt-text="Ne plus suivre ce fil"
+                       data-xiti-action="fil-discussion::11897992::pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle,A"
+                    >
+                        Suivre ce fil
+                    </a>
+                </div>
+                        <section class="u-mb-15 hide" rel="js-comment-authenticated">
+                <div class="u-section-header">
+                    <span class="u-section-title mod-react">Réagir</span>
+                </div>
+                <div class="react">
+                    <div class="row">
+                        <div class="col m12 react-comments-limit" rel="js-comments-limit">
+                            Vous avez droit à 3 commentaires par jour. Pour contribuer en illimité, abonnez vous.
+                            <a href="https://abonnement.midilibre.fr/"
+                               target="_blank"
+                               class="btn btn--sub"
+                               data-href-tracking="#at_medium=Sites&amp;src_editeur=mdl&amp;src_contexte=article_gratuit_standard&amp;src_position=bloc_commentaires&amp;src_point_d_entree=pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle::11897992"
+                               data-funnel-entry="comment-block"
+                               data-xiti-action="thema-sante::commentaires::abonnement::sabonner,N"
+                            >
+                                <i class="icon-sub-marker"></i> S'abonner
+                            </a>
+                        </div>
+                        <div class="col m2 hide-on-small-and-down">
+                            <img src="https://assets.midilibre.fr/img/icons/no-profil.png?f895e5f0" class="react-img circle left u-mb-15" rel="js-user-avatar">
+                        </div>
+                        <div class="col s12 m10">
+                            <div id="reagir-message" class="react-alert" hidden></div>
+                                                        <form id="reagir-form" action="https://www.midilibre.fr/api/sso/reagir/post" method="post" autocomplete="off">
+                                <textarea name="texte" class="js-comments-validate materialize-textarea" placeholder="Ajouter un commentaire" rel="js-comment-textarea"></textarea>
+                                <input type="hidden" name="info_id" class="js-comments-validate" value="11897992"/>
+                                <input type="hidden" name="parentcommentid" value="0">
+                                <input type="hidden" name="token" class="js-comments-validate" value="eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtb2RfZm9fYXBpLXJlYWdpciIsImV4cCI6MTc2MjYwMTA3Mi44MDI4NjU5ODIwNTU2NjQwNjI1LCJzaXRlX2NvZGUiOiJtZGwiLCJpbmZvX2lkIjoxMTg5Nzk5Mn0.QBDbUq8zzbE0z7Uz5txmzX1kmWeYdbADaDk08JzieAY"/>
+                                <input type="submit" name="post" value="Publier mon commentaire" id="post-btn" class="btn" data-xiti-action="article::commentaire::mdl-11897992::pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle,N">
+                                                                    <a href="https://www.midilibre.fr/page/charte-de-bonne-conduite" class="react-chart-link" target="_blank">Lire la charte de modération</a>
+                                                            </form>
+                        </div>
+                    </div>
+                    <div id="popin-follow-comment-thread" class="popin">
+                        <a href="#" rel="js-close-popin" class="close-button"><i class="icon-close"></i></a>
+                        <p class="popin__content">Souhaitez-vous recevoir une notification lors de la réponse d’un(e) internaute à votre commentaire ?</p>
+                        <div class="popin__choices">
+                            <a href="#" class="popin__btn-validate btn btn--light" rel="js-follow-comment-thread">Oui, je veux suivre les réponses</a>
+                            <a href="#" class="popin__btn-cancel btn btn--cancel" rel="js-close-popin">Non, ça ne m'intéresse pas</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        
+                    <section class="comments">
+                <div class="u-section-header">
+                    <span class="u-section-title mod-comments">Les commentaires (1)</span>
+                </div>
+                                        <div class="comment" data-id="23222832" rel="js-comments-comment">
+        <div class="comment--main">
+            <div class="comment__media">
+                <img data-src="https://profil.midilibre.fr/images/avatars/no_avatar.png" class="comment__avatar responsive-img">
+            </div>
+            <div class="comment__content">
+                <span class="comment__author">Emile Sabord</span>
+                <span class="comment__date" title="Le 18/04/2024 à 10:36">Il y a 1 année</span>
+                <span class="comment__exact-date">Le 18/04/2024 à 10:36</span>
+                <button class="comment__report btn-flat js-comments-report">Signaler un abus</button>
+                <p class="comment__message">De quoi faire taire les mauvaises langues qui disent que l&#039;école ne transmet plus rien !</p>
+            </div>
+        </div>
+                <button class="comment__reply btn-flat js-comments-reply" data-parentid="23222832" data-pseudo="Emile Sabord">Répondre</button>
+    </div>
+<div class="modal" id="comment-report">
+        <form id="report-form" action="https://www.midilibre.fr/api/sso/reagir/alerter" method="post" autocomplete="off">
+        <div class="modal-content">
+            <h3>Signaler un abus</h3>
+            <div id="comment-report-fields">
+                <textarea name="motivation_txt" class="validate materialize-textarea" placeholder="Veuillez préciser les motifs de votre alerte" rel="js-report-textarea" required></textarea>
+                <input type="hidden" name="info_id" class="validate" value="11897992"/>
+                <input type="hidden" name="comment_id" value="">
+                <input type="hidden" name="token" class="validate" value="eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtb2RfZm9fYXBpLXJlYWdpciIsImV4cCI6MTc2MjYwMTA3Mi44MDQwNDU5MTU2MDM2Mzc2OTUzMTI1LCJzaXRlX2NvZGUiOiJtZGwiLCJpbmZvX2lkIjoxMTg5Nzk5Mn0.95G7al0st2D1A_i9KSrSXCs7IFARc8LPpjeC7kYxrkA"/>
+            </div>
+            <blockquote id="comment-report-msg" class="hide"></blockquote>
+        </div>
+        <div class="modal-footer u-clearfix">
+            <input type="submit" name="post" value="Signaler ce commentaire" id="comment-report-btn" class="btn">
+            <input type="button" value="Fermer" id="comment-report-btn-close" class="btn hide">
+        </div>
+    </form>
+</div>                            </section>
+            </div>
+
+                                    </div>
+                            </div>
+                    </div>
+    </article>
+</main>
+
+                                    <!-- Pub DFP Position [mobile_droite_basse] -->
+
+    <div class="ad ad--mobile_droite_basse  center-align hide-on-large-only"
+         id="pub_dfp_mobile_droite_basse"
+                           data-iab-tag="pos_mobile_droite_basse"></div>
+            
+                        </div>
+                        <aside class="aside hide-on-med-and-down">
+                                        <div class="aside__item aside__item--striped aside-tops ">
+    <div class="aside__title">Les plus lus</div>
+            <ul class="tabs row">
+            <li class="tab col s6"><a href="#top-lus" class="active" data-xiti-action="detail-article::coldroite::tops-lus::onglet,N"><i class="icon-view"></i>Lus</a></li>
+            <li class="tab col s6"><a href="#top-comments" data-xiti-action="detail-article::coldroite::tops-commentes::onglet,N"><i class="icon-comment"></i>Commentés</a></li>
+        </ul>
+        <div id="top-lus">
+            
+    <ul class="aside-tops__items ">
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">1</span>
+                <a href="/2025/11/05/ca-me-semble-irreel-facteur-depuis-20-ans-gaetan-est-licencie-parce-quil-est-trop-souvent-en-arret-13034272.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-lus::article,N">
+                    <span class="aside-tops__topic">Emploi.</span>
+                    <span class="aside-tops__title-text">"Ça me semble irréel" : facteur depuis 20 ans, Gaëtan est licencié parce qu’il est trop souvent en arrêt</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">2</span>
+                <a href="/2025/11/01/sa-mere-etait-assise-a-cote-pour-surveiller-sa-conduite-un-adolescent-de-16-ans-en-conduite-accompagnee-flashe-a-147-kmh-au-lieu-de-90-13027784.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-lus::article,N">
+                    <span class="aside-tops__topic">Faits divers.</span>
+                    <span class="aside-tops__title-text">Sa mère était assise à côté pour "surveiller" sa conduite : un adolescent de 16 ans en conduite accompagnée flashé à 147 km/h au lieu de 90</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">3</span>
+                <a href="/2025/11/03/une-voiture-percute-violemment-un-arbre-cinq-adolescents-de-15-a-17-ans-a-bord-deux-dentre-eux-meurent-dans-le-choc-13029971.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-lus::article,N">
+                    <span class="aside-tops__topic">Faits divers.</span>
+                    <span class="aside-tops__title-text">Une voiture percute violemment un arbre : cinq adolescents de 15 à 17 ans à bord, deux d’entre eux meurent dans le choc</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">4</span>
+                <a href="/2025/11/05/virement-de-200-000-euros-dousmane-dembele-a-sa-mere-la-justice-estime-que-cette-somme-meritait-detre-taxee-13035624.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-lus::article,N">
+                    <span class="aside-tops__topic">Football.</span>
+                    <span class="aside-tops__title-text">Virement de 200 000 euros d’Ousmane Dembélé à sa mère : la justice estime que cette somme méritait d’être taxée</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">5</span>
+                <a href="/2025/11/04/soit-tu-restes-la-soit-tu-meurs-un-chasseur-retrouve-au-bord-dun-sentier-avoir-disparu-pendant-20-jours-en-pleine-foret-13032851.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-lus::article,N">
+                    <span class="aside-tops__topic">Faits divers.</span>
+                    <span class="aside-tops__title-text">"Si tu restes là, tu meurs" : un chasseur retrouvé au bord d’un sentier après avoir disparu pendant 20 jours en pleine forêt</span>
+                </a>
+            </li>
+            </ul>
+
+    
+    </div>
+            <div id="top-comments">
+                
+    <ul class="aside-tops__items ">
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">1</span>
+                <a href="/2025/11/07/le-compte-ny-est-pas-la-reponse-de-la-ministre-de-lagriculture-apres-la-declaration-demmanuel-macron-sur-le-mercosur-13039709.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-commentes::article,N">
+                    <span class="aside-tops__topic">Commerce.</span>
+                    <span class="aside-tops__title-text">"Le compte n’y est pas" : la réponse de la ministre de l’Agriculture après la déclaration d’Emmanuel Macron sur le Mercosur</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">2</span>
+                <a href="/2025/11/08/video-une-tornade-ravage-une-ville-de-14-000-habitants-au-moins-5-morts-130-blesses-et-une-nouvelle-tempete-redoutee-13040998.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-commentes::article,N">
+                    <span class="aside-tops__topic">Météo.</span>
+                    <span class="aside-tops__title-text">VIDÉO Une tornade ravage une ville de 14 000 habitants : au moins 5 morts, 130 blessés, et une nouvelle tempête redoutée</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">3</span>
+                <a href="/2025/11/07/le-vin-cest-cuit-la-truffe-nouvelle-locomotive-agricole-13037276.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-commentes::article,N">
+                    <span class="aside-tops__topic">Agriculture.</span>
+                    <span class="aside-tops__title-text">"Le vin, c’est cuit", la truffe nouvelle locomotive agricole ?</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">4</span>
+                <a href="/2025/11/01/nous-leur-devons-tout-nos-libertes-et-nos-droits-lhommage-rendu-aux-morts-pour-la-france-en-ce-jour-de-la-toussaint-13027432.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-commentes::article,N">
+                    <span class="aside-tops__topic">Société.</span>
+                    <span class="aside-tops__title-text">"Nous leur devons tout, nos libertés et nos droits" : l’hommage rendu aux morts pour la France, en ce jour de la Toussaint</span>
+                </a>
+            </li>
+            </ul>
+
+    
+        </div>
+    </div>
+        <div class="lg:ad-fixed">
+        <!-- Pub DFP Position [droite_haute] -->
+
+    <div class="ad ad--droite_haute  center-align"
+         id="pub_dfp_droite_haute"
+                     data-dfp-mobile="pub_dfp_mobile_droite_haute"
+                           data-iab-tag="pos_droite_haute"></div>
+    </div>
+                <div class="aside__item aside__item--striped aside-tops">
+                    <div class="aside__title">À lire aussi de Santé</div>
+            
+    <ul class="aside-tops__items ">
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">1</span>
+                <a href="/2025/11/06/plus-le-cancer-est-detecte-tot-plus-on-peut-agir-le-combat-de-maxence-3-ans-touche-par-le-syndrome-de-cowden-et-de-ses-parents-13036717.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-topic::article,N">
+                    <span class="aside-tops__topic">Santé.</span>
+                    <span class="aside-tops__title-text">Syndrome de Cowden : le combat de Maxence, 3 ans, et de ses parents, près de Nîmes</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">2</span>
+                <a href="/2025/11/01/selon-lars-occitanie-42-nouveaux-cas-de-chikungunya-ont-ete-detectes-dans-le-gard-sur-les-six-derniers-mois-13015795.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-topic::article,N">
+                    <span class="aside-tops__topic">Santé.</span>
+                    <span class="aside-tops__title-text">Selon l’ARS Occitanie, 42 nouveaux cas de Chikungunya ont été détectés dans le Gard sur les six derniers mois</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">3</span>
+                <a href="/2025/11/01/dans-le-bus-socio-esthetique-qui-sest-pose-a-nimes-je-me-trouve-plus-jolie-et-rajeunie-13026405.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-topic::article,N">
+                    <span class="aside-tops__topic">Santé.</span>
+                    <span class="aside-tops__title-text">Dans le bus socio-esthétique qui s’est posé à Nîmes : « Je me trouve plus jolie et rajeunie »</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">4</span>
+                <a href="/2025/10/29/au-chu-de-nimes-les-professionnels-hospitaliers-mobilises-sur-la-prevention-a-la-recidive-de-laccident-vasculaire-cerebral-et-ont-accueilli-le-public-13021647.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-topic::article,N">
+                    <span class="aside-tops__topic">Santé.</span>
+                    <span class="aside-tops__title-text">Au CHU de Nîmes, les professionnels hospitaliers mobilisés sur la prévention à la récidive de l’accident vasculaire cérébral et ont accueilli le public</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">5</span>
+                <a href="/2025/10/29/pour-remplacer-un-medecin-a-la-retraite-maintenant-il-en-faut-deux-ou-trois-montbazin-naura-bientot-plus-de-medecin-generaliste-la-commune-se-mobilise-12989048.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-topic::article,N">
+                    <span class="aside-tops__topic">Santé.</span>
+                    <span class="aside-tops__title-text">Déserts médicaux : "Pour remplacer un médecin à la retraite, maintenant il en faut deux ou trois"… Montbazin n’aura bientôt plus de généraliste</span>
+                </a>
+            </li>
+            </ul>
+
+            </div>
+            
+                        <div class="aside__item espace-comm">
+                <a href="https://abonnement.midilibre.fr/site/midilibrev2/default/fr/abonnement/boutique.html#at_medium=Sites&amp;at_contexte=home&amp;at_position=coldroite&amp;at_point_d_entree=col_droite_acces_boutique" target="_blank">
+                    <img data-src="/img/espacecomm/img_boutique.png" class="responsive-img espace-comm__img"/>
+                </a>
+            </div>
+                <!-- Pub DFP Position [droite_middle] -->
+
+    <div class="ad ad--droite_middle  center-align"
+         id="pub_dfp_droite_middle"
+                           data-iab-tag="pos_droite_middle"></div>
+                                    <div class="aside__item aside__item--striped aside-tops">
+                    <div class="aside__title">Aussi à la une</div>
+            
+    <ul class="aside-tops__items ">
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">1</span>
+                <a href="/2025/11/08/podcast-incroyables-destins-la-folle-vie-dalbertine-sarrazin-ecrivaine-en-cavale-et-amoureuse-passionnee-13039567.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-home::article,N">
+                    <span class="aside-tops__topic">Podcasts.</span>
+                    <span class="aside-tops__title-text">PODCAST. Incroyables destins : La folle vie d’Albertine Sarrazin, écrivaine en cavale et amoureuse passionnée</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">2</span>
+                <a href="/2025/11/08/les-gitans-ne-sont-pas-en-danger-a-la-mosson-des-montpellierains-du-quartier-refutent-les-affirmations-portees-par-les-squatteurs-13040004.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-home::article,N">
+                    <span class="aside-tops__topic">Société.</span>
+                    <span class="aside-tops__title-text">"Les gitans ne sont pas en danger à la Mosson" : des Montpelliérains du quartier réfutent les affirmations portées par les squatteurs</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">3</span>
+                <a href="/2025/11/08/mort-de-mathis-tue-par-un-chauffard-qui-avait-inhale-du-protoxyde-dazote-sa-famille-appelle-a-une-legislation-plus-severe-13041023.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-home::article,N">
+                    <span class="aside-tops__topic">Société.</span>
+                    <span class="aside-tops__title-text">Mort de Mathis, tué par un chauffard qui avait inhalé du protoxyde d’azote : sa famille appelle à une législation plus sévère</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">4</span>
+                <a href="/2025/11/08/cest-une-grande-cause-nationale-sans-moyen-financier-le-nombre-de-feminicide-en-hausse-les-associations-en-difficulte-13038826.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-home::article,N">
+                    <span class="aside-tops__topic">Société.</span>
+                    <span class="aside-tops__title-text">"C’est une grande cause nationale sans moyen financier" : le nombre de féminicides en hausse, les associations en difficulté</span>
+                </a>
+            </li>
+                    <li class="aside-tops__item">
+                <span class="aside-tops__number">5</span>
+                <a href="/2025/11/08/video-une-tornade-ravage-une-ville-de-14-000-habitants-au-moins-5-morts-130-blesses-et-une-nouvelle-tempete-redoutee-13040998.php" class="aside-tops__title"
+                   data-xiti-action="detail-article::coldroite::tops-rank-home::article,N">
+                    <span class="aside-tops__topic">Météo.</span>
+                    <span class="aside-tops__title-text">VIDÉO Une tornade ravage une ville de 14 000 habitants : au moins 5 morts, 130 blessés, et une nouvelle tempête redoutée</span>
+                </a>
+            </li>
+            </ul>
+
+            </div>
+                    <div id="taboola-below-article-thumbnails"></div>
+    <!-- Pub DFP Position [droite_basse] -->
+
+    <div class="ad ad--droite_basse  center-align"
+         id="pub_dfp_droite_basse"
+                     data-dfp-mobile="pub_dfp_mobile_droite_basse"
+                           data-iab-tag="pos_droite_basse"></div>
+                        </aside>
+                    </div>
+                            </div>
+                                        <!-- Pub DFP Position [banniere_basse] -->
+
+    <div class="ad ad--banniere_basse  center-align"
+         id="pub_dfp_banniere_basse"
+                           data-iab-tag="pos_banniere_basse"></div>
+                    </div>
+    </div>
+</div>
+                        <input id="side-nav-toggler" class="side-nav-toggler" type="checkbox">
+<div id="slide-out" class="side-nav">
+    <div class="menu">
+        <i class="icon-menu"></i>
+        Menu
+        <label class="icon-close" for="side-nav-toggler"></label>
+    </div>
+    <div class="side-nav__search">
+        <form action="https://www.midilibre.fr/recherche" method="get" rel="js-header-search-form">
+            <input name="q" type="text" class="side-nav__search-input" placeholder="Rechercher sur le site..."
+                   autocomplete="off">
+        </form>
+        <i class="side-nav__search-loupe icon-loupe"></i>
+    </div>
+    <a href="https://kiosque.midilibre.fr/"
+       data-xiti-action="thema-sante::header::transverse::journal,N"
+       class="newspaper hide-on-large-and-down" target="_blank">Journal<i class="nav-icon icon-newspaper"></i></a>
+                <a href="https://clubabonnes.midilibre.fr/#at_medium=Campagnes_fid_on_site&amp;at_campaign=fid_Clubabo&amp;at_objectif=fid_jeu&amp;at_dispositif=site_edito_cta_header&amp;at_action_date=2025-11-08&amp;at_operation=club_abo_mdl&amp;at_message=hp_club_abo"
+           data-xiti-action="thema-sante::header::transverse::club,N"
+           class="club-abo hide-on-large-and-down" target="_blank">Rejoindre le Club<i class="nav-icon icon-trophy"></i></a>
+        <div class="navbar-ajax__header hide-on-large-only">
+            <a class="navbar-ajax__newspaper-link"
+               href="https://app.adjust.com/ks9lus8?deeplink=milibris%2Bmidilibrejournal%3A%2F%2Fcatalog&amp;redirect_macos=https%3A%2F%2Fkiosque.midilibre.fr&amp;fallback=https%3A%2F%2Fkiosque.midilibre.fr%2F"
+               data-href-tracking="#at_medium=Campagnes_fid_on_site&amp;at_campaign=fid_Display&amp;at_objectif=fid_use&amp;at_dispositif=site_mobile&amp;at_date_action=2025-11-08&amp;at_operation=CTA_lire_mon_journal_menu_mobile&amp;at_message=kiosque"
+               data-xiti-action="thema-sante::header::transverse::journal,N"
+               target="_blank">Journal</a>
+            <div class="navbar-ajax__separator"></div>
+            <a class="navbar-ajax__club-link"
+               href="https://clubabonnes.midilibre.fr/#at_medium=Campagnes_fid_on_site&amp;at_campaign=fid_Clubabo&amp;at_objectif=fid_jeu&amp;at_dispositif=site_edito_menu_mobile&amp;at_action_date=2025-11-08&amp;at_operation=club_abo_mdl&amp;at_message=hp_club_abo"
+               data-xiti-action="thema-sante::header::transverse::club,N"
+               target="_blank">Le club</a>
+            <div class="navbar-ajax__separator"></div>
+            <a class="navbar-ajax__gaming-link"
+               href="https://clubabonnes.midilibre.fr/jeux/"
+               data-xiti-action="thema-sante::header::transverse::jeux,N"
+               target="_blank">Jeux</a>
+            <div class="navbar-ajax__separator"></div>
+            <a class="navbar-ajax__newsletters-link"
+               href="https://profil.midilibre.fr"
+               data-href-tracking="/newsletters/#at_medium=Sites&amp;src_editeur=mdl&amp;src_contexte=article_gratuit_standard&amp;src_position=menu_mobile&amp;src_point_d_entree=pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle::11897992"
+               data-xiti-action="thema-sante::header::transverse::newsletters,N"
+               target="_blank">Newsletters</a>
+        </div>
+                <a href="https://clubabonnes.midilibre.fr/jeux/"
+           data-xiti-action="thema-sante::header::transverse::jeux,N"
+           class="newsletters hide-on-large-and-down" target="_blank">Jeux<i class="nav-icon icon-dice"></i></a>
+            <a href="https://profil.midilibre.fr/newsletters/"
+       data-xiti-action="thema-sante::header::transverse::newsletters,N"
+       class="newsletters hide-on-large-and-down" target="_blank">Newsletters<i class="nav-icon icon-newsletters"></i></a>
+        <a class="subscription hide-on-large-and-down"
+       href="https://abonnement.midilibre.fr/"
+       data-href-tracking="#at_medium=Sites&amp;src_editeur=mdl&amp;src_contexte=article_gratuit_standard&amp;src_position=menu_mobile&amp;src_point_d_entree=pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle::11897992"
+       data-funnel-entry="slide-out"
+       data-subscriber-href="https://abonnement.midilibre.fr/site/midilibrev2/default/fr/compte3/mon-abonnement.html"
+       data-subscriber-text="Mon abonnement">Abonnez-vous<i class="nav-icon icon-sub-marker"></i></a>
+            <a class="accueil boutique" href="https://abonnement.midilibre.fr/site/midilibrev2/default/fr/abonnement/boutique.html"
+           data-href-tracking="#at_medium=Sites&amp;src_editeur=mdl&amp;src_contexte=article_gratuit_standard&amp;src_position=menu_mobile&amp;src_point_d_entree=pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle::11897992"
+           target="_blank">
+            Boutique<i class="nav-icon icon-shopping-cart"></i>
+        </a>
+        <a class="accueil" href="/">Accueil<i class="nav-icon icon-home"></i></a>
+        <div class="side-nav__menu" rel="js-menu-container">
+        <div class="d-flex justify-content-center align-items-center">
+            <span class="spinner"></span>
+        </div>
+    </div>
+            <a class="default" href="/podcasts/" data-xiti-action="thema-sante::header::transverse::podcasts,N">
+            Podcasts<i class="nav-icon icon-podcast"></i>
+        </a>
+                <ul class="collapsible child" data-collapsible="expandable">
+            <li>
+                <div class="collapsible-header">
+                    <a rel="js-no-collapse" class="truncate">Annonces légales</a>
+                    <i class="icon-triangle-bottom"></i>
+                </div>
+                <div class="collapsible-body">
+                    <ul>
+                                                    <li>
+                                <a href="/annonces/legales/aude" class="truncate">Aude</a>
+                            </li>
+                            <li>
+                                <a href="/annonces/legales/aveyron" class="truncate">Aveyron</a>
+                            </li>
+                            <li>
+                                <a href="/annonces/legales/bouches-du-rhone" class="truncate">Bouches-du-Rhône</a>
+                            </li>
+                            <li>
+                                <a href="/annonces/legales/gard" class="truncate">Gard</a>
+                            </li>
+                            <li>
+                                <a href="/annonces/legales/herault" class="truncate">Hérault</a>
+                            </li>
+                            <li>
+                                <a href="/annonces/legales/lozere" class="truncate">Lozère</a>
+                            </li>
+                            <li>
+                                <a href="/annonces/legales/pyrenees-orientales" class="truncate">Pyrénées-Orientales</a>
+                            </li>
+                            <li>
+                                <a href="/annonces/legales/vaucluse" class="truncate">Vaucluse</a>
+                            </li>
+                                            </ul>
+                </div>
+            </li>
+            <li>
+                                    <div class="collapsible-header">
+                        <a rel="js-no-collapse" href="https://avis-deces.midilibre.fr/" class="truncate">Avis de décès</a>
+                        <i class="icon-triangle-bottom"></i>
+                    </div>
+                                <div class="collapsible-body">
+                    <ul>
+                                                    <li>
+                                <a href="https://avis-deces.midilibre.fr/aveyron-12/" class="truncate">Avis de décès 12</a>
+                            </li>
+                            <li>
+                                <a href="https://avis-deces.midilibre.fr/gard-30/" class="truncate">Avis de décès 30</a>
+                            </li>
+                            <li>
+                                <a href="https://avis-deces.midilibre.fr/herault-34/" class="truncate">Avis de décès 34</a>
+                            </li>
+                            <li>
+                                <a href="https://avis-deces.midilibre.fr/lozere-48/" class="truncate">Avis de décès 48</a>
+                            </li>
+                                            </ul>
+                </div>
+            </li>
+            <li>
+                <div class="collapsible-header">
+                    <a href="/partenaire/" target="_blank">Nos dossiers locaux</a>
+                </div>
+            </li>
+            <li>
+                <div class="collapsible-header">
+                    <a href="https://www.diverto.tv/" target="_blank">Diverto</a>
+                </div>
+            </li>
+                            <li>
+                    <div class="collapsible-header">
+                        <a href="https://www.fondationgroupedepeche.fr/" target="_blank">Notre Fondation</a>
+                    </div>
+                </li>
+                                        </ul>
+    </div>
+<footer class="main-footer">
+                            <div class="grey">
+        <div class="container">
+            <div class="main-footer-top row">
+                <div class="col l8 m8 s12 main-footer-social">
+                    <div class="main-footer-social-title">Suivez-nous</div>
+                    <ul class="main-footer-social-items social-icons mod-round mod-large">
+                        <li class="social-icons-icon">
+                            <a href="https://www.facebook.com/midilibre/"
+                               data-xiti-action="thema-sante::footer::suiveznous::facebook,N"><i class="icon-facebook"></i></a>
+                        </li>
+                        <li class="social-icons-icon">
+                            <a href="https://twitter.com/Midilibre"
+                               data-xiti-action="thema-sante::footer::suiveznous::twitter,N"><i class="icon-twitter"></i></a>
+                        </li>
+                        <li class="social-icons-icon">
+                            <a href="https://www.instagram.com/midilibre/"
+                               data-xiti-action="thema-sante::footer::suiveznous::instagram,N"><i class="icon-instagram"></i></a>
+                        </li>
+                        <li class="social-icons-icon">
+                            <a href="/apps/"
+                               data-xiti-action="thema-sante::footer::suiveznous::application,N"><i class="icon-phone"></i></a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col l3 m6 s12">
+                    <div class="main-footer-title">Newsletters</div>
+                    <div class="main-footer-small">Découvrez l’ensemble des newsletters de Midi Libre</div>
+                    <a href="https://profil.midilibre.fr/newsletters/" class="btn sabonner w-100">Découvrir</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="grey darken-1">
+        <div class="container">
+            <div class="main-footer-middle">
+                <div class="row">
+                    <div class="col m4 s12">
+                        <div class="main-footer-title">Pratique</div>
+                        <div><a href="/videos/" target="_blank"
+                                data-xiti-action="thema-sante::footer::pratique::video,N">Vidéos</a>
+                        </div>
+                        <div><a href="https://avis-deces.midilibre.fr/" target="_blank"
+                                data-xiti-action="thema-sante::footer::pratique::carnet,N">Carnets</a></div>
+                        <div><a href="https://www.diverto.tv/" target="_blank"
+                                data-xiti-action="thema-sante::footer::pratique::programmetv,N">Programme tv</a></div>
+                        <div><a href="/services/horoscope/"
+                                data-xiti-action="thema-sante::footer::pratique::horoscope,N">Horoscope</a></div>
+                        <div><a href="/services/bourse/"
+                                data-xiti-action="thema-sante::footer::pratique::bourse,N">Bourse</a></div>
+                        <div><a href="/partenaire/" target="_blank"
+                               data-xiti-action="thema-sante::footer::sitesdugroupe::partenaires,N">Partenaires</a></div>
+                    </div>
+                    <div class="col m4 s12">
+                        <div class="main-footer-title">Journal et Services</div>
+                        <div>
+                            <a href="https://abonnement.midilibre.fr/" target="_blank"
+                               data-href-tracking="#at_medium=Sites&amp;src_editeur=mdl&amp;src_contexte=article_gratuit_standard&amp;src_position=footer&amp;src_point_d_entree=pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle::11897992"
+                               data-funnel-entry="footer"
+                               data-xiti-action="thema-sante::footer::journaletservices::sabonner,N">S'abonner</a>
+                        </div>
+                        <div>
+                            <a href="https://profil.midilibre.fr/account/" target="_blank"
+                                data-xiti-action="thema-sante::footer::journaletservices::gererabonnement,N">Gérer mon abonnement</a>
+                        </div>
+                        <div>
+                            <a href="/archives-journal/" target="_blank"
+                               data-xiti-action="thema-sante::footer::journaletservices::archives,N">Archives</a>
+                        </div>
+                        <div>
+                            <a href="https://abonnement.midilibre.fr/site/midilibrev2/default/fr/abonnement/boutique.html?catref=coup_de_coeur" target="_blank"
+                               data-xiti-action="thema-sante::footer::journaletservices::collections,N">Collections</a>
+                        </div>
+                        <div>
+                            <a href="/apps/" target="_blank"
+                               data-xiti-action="thema-sante::footer::journaletservices::application,N">Applications mobiles</a>
+                        </div>
+                        <div>
+                            <a href="/rss.xml" target="_blank"
+                               data-xiti-action="thema-sante::footer::apropos::rss,N">Rss</a>
+                        </div>
+                    </div>
+                    <div class="col m4 s12">
+                        <div class="main-footer-title">Les sites du groupe</div>
+<div class="main-footer-sites">
+            <div>
+            <a href="https://www.ladepeche.fr" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::depeche,N">La Dépêche</a>
+        </div>
+    
+    
+            <div>
+            <a href="https://www.nrpyrenees.fr" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::nrpyrenees,N">La NR des Pyrénées</a>
+        </div>
+    
+            <div>
+            <a href="https://www.lindependant.fr" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::lindependant,N">L'Indépendant</a>
+        </div>
+    
+            <div>
+            <a href="https://www.petitbleu.fr" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::petitbleu,N">Le Petit Bleu d'Agen</a>
+        </div>
+    
+            <div>
+            <a href="https://www.centrepresseaveyron.fr" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::centrepresseaveyron,N">Centre Presse Aveyron</a>
+        </div>
+    
+            <div>
+            <a href="https://www.toulouscope.fr" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::toulouscope,N">Toulouscope</a>
+        </div>
+    
+    <div>
+        <a href="https://www.ladepeche.fr/le-villefranchois/" target="_blank"
+           data-xiti-action="thema-sante::footer::sitesdugroupe::toulouscope,N">Le Villefranchois</a>
+    </div>
+
+            <div>
+            <a href="https://www.journaldemillau.fr" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::toulouscope,N">Le Journal de Millau</a>
+        </div>
+    
+    <div>
+        <a href="https://www.ladepeche.fr/la-gazette-du-comminges/" target="_blank"
+           data-xiti-action="thema-sante::footer::sitesdugroupe::toulouscope,N">La Gazette du Comminges</a>
+    </div>
+
+            <div>
+            <a href="https://www.rugbyrama.fr" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::toulouscope,N">Rugbyrama</a>
+        </div>
+    
+            <div>
+            <a href="https://annonces.midilibre.fr/" target="_blank"
+               data-xiti-action="thema-sante::footer::visitezaussi::midilibreannonces,N">Midi Libre annonces</a>
+        </div>
+    
+    <div>
+        <a href="https://www.evelyne.fr/" target="_blank"
+           data-xiti-action="thema-sante::footer::sitesdugroupe::evelyne,N">evelyne</a>
+    </div>
+
+            <div>
+            <a href="/partenaire/" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::partenaires,N">Partenaires</a>
+        </div>
+    
+            <div>
+            <a href="https://abonnement.midilibre.fr/site/midilibrev2/default/fr/abonnement/boutique.html" target="_blank"
+               data-xiti-action="thema-sante::footer::sitesdugroupe::boutique,N">Boutique Midi Libre</a>
+        </div>
+    
+    <div>
+        <a href="https://groupe.ladepeche.fr/" target="_blank"
+           data-xiti-action="thema-sante::footer::sitesdugroupe::groupe-la-depeche,N">Groupe La Dépêche</a>
+    </div>
+</div>
+                    </div>
+                </div>
+            </div>
+            <div class="center-align main-footer-align">
+                <a href="https://www.midilibre.fr/page/mentions-legales"
+                   data-xiti-action="thema-sante::footer::mentionslegales,N"
+                   class="main-footer-uppercase">Mentions légales</a>
+                <a href="https://www.midilibre.fr/page/charte-donnees-personnelles"
+                   data-xiti-action="thema-sante::footer::donneespersonnelles,N"
+                   class="main-footer-uppercase">Données personnelles</a>
+                <a href="https://www.midilibre.fr/page/utilisation-cookies"
+                   data-xiti-action="thema-sante::footer::cookies,N"
+                   class="main-footer-uppercase">Cookies</a>
+                <a href="https://www.lagencedecomm.fr/" target="_blank"
+                   data-xiti-action="thema-sante::footer::publicite,N"
+                    class="main-footer-uppercase">Publicité</a>
+                <a href="https://www.midilibre.fr/page/charte-de-bonne-conduite"
+                   data-xiti-action="thema-sante::footer::charte,N"
+                   class="main-footer-uppercase">Charte de modération</a>
+                <a href="https://www.midilibre.fr/page/contactez-nous"
+                   data-xiti-action="thema-sante::footer::contacteznous,N"
+                   target="_blank"
+                   class="main-footer-uppercase">Contactez-nous</a>
+                <a href="/plan-du-site/"
+                   data-xiti-action="thema-sante::footer::plandusite,N"
+                   class="main-footer-uppercase">Plan du site</a>
+                <a href="https://www.midilibre.fr/page/conditions-generales-d-utilisation"
+                   data-xiti-action="thema-sante::footer::conditions-generales-d-utilisation,N"
+                   class="main-footer-uppercase">CGU</a>
+            </div>
+        </div>
+    </div>
+    <div class="grey darken-3">
+        <div class="container">
+            <div class="main-footer-bottom">
+                <div class="main-footer-site-name">
+                    <a href="/">www.midilibre.fr</a> &copy; 2025
+                </div>
+                <img data-src="https://assets.midilibre.fr/img/logos/mobile.png?75deb8a2" alt="Logo Midi Libre"
+                     class="main-footer-logo">
+            </div>
+        </div>
+    </div>
+</footer>
+
+            
+
+    <script>
+var ldi_conf = {"general":{"url":"https:\/\/www.midilibre.fr","url_api":"https:\/\/apifo-prod-pulse.lindependant.fr","url_profil":"https:\/\/profil.midilibre.fr","url_assets":"https:\/\/assets.midilibre.fr\/","url_images":"https:\/\/images.midilibre.fr\/","url_carnet":"https:\/\/avis-deces.midilibre.fr\/","url_abo":"https:\/\/abonnement.midilibre.fr\/","url_abo_promo":"https:\/\/abonnement.lindependant.fr\/","url_abo_kiosque":"https:\/\/app.adjust.com\/ks9lus8?deeplink=milibris%2Bmidilibrejournal%3A%2F%2Fcatalog&redirect_macos=https%3A%2F%2Fkiosque.midilibre.fr&fallback=https%3A%2F%2Fkiosque.midilibre.fr%2F","url_abo_boutique":"site\/midilibrev2\/default\/fr\/abonnement\/boutique.html","url_abo_account":"site\/midilibrev2\/default\/fr\/compte3\/mon-abonnement.html","url_abo_bancaire":"site\/midilibrev2\/default\/fr\/compte3\/paiement-factures.html","expiration_sepa_operation":"cb2rib","url_passclub":"https:\/\/clubabonnes.midilibre.fr\/","url_kiosque":"https:\/\/kiosque.midilibre.fr\/","url_libreserviceweb":"https:\/\/midilibre.libreserviceweb.fr","sitename":"midilibre.fr","sitelabel":"Midi Libre","title":"Actualit\u00e9s et infos de Montpellier et sa r\u00e9gion - \u00c0 la une","archive_start":2011,"teads_pid":66522,"insee_default":null,"limits":{"comm":{"hot":30,"warm":10},"share":{"hot":30,"warm":10},"resume":150}},"mail":{"header-bg":"#ed1c24","topic-fg":"#ed1c24","topic-fg-eco":"#01528C","topic-fg-sante":"#1FB2AC","title-fg":"#050505","link-fg":"#ed1c24","link-fg-eco":"#01528C","publi-info-bg":"#ffe0e4","abo-text":"Votre journal et ses suppl\u00e9ments + le site premium et ses appli en illimit\u00e9 + les avantages, r\u00e9ductions et invitations du Club Abonn\u00e9s"},"maps":{"mainCity":"Montpellier","mainGpsLat":"43.6100787","mainGpsLong":"3.8390562","gmapKey":"AIzaSyDDgp07TtGpN_X7E_elqpKXZ9JfPBVkZOc"},"social":{"facebook":{"app-id":"207707432590302"},"pages":{"facebook":"https:\/\/www.facebook.com\/midilibre\/","twitter":"https:\/\/twitter.com\/Midilibre","youtube":"https:\/\/www.youtube.com\/@midilibre7852","instagram":"https:\/\/www.instagram.com\/midilibre\/"},"apps":{"app-edito-ios-id":"443410419","app-edito-ios-name":"midi-libre","app-kiosk-ios-id":"1469540374","app-kiosk-ios-name":"midi-libre-le-journal","app-edito-android":"com.midilibre.android","app-kiosk-android":"com.midilibre.android.ejournal","universal-link":"https:\/\/app.adjust.com\/3gfxilw?deeplink=midilibre%3A%2F%2Fhome&fallback=https%3A%2F%2Fwww.midilibre.fr%2F"}},"idalgo":{"script":"\/idalgo\/r\/jlu"},"colors":{"main-color":"#ed1c24","msapplication":"#b41a20"}};
+var swg_active = false;
+var gaa_active = false;
+var gaa_dejavu = false;
+var swg_dejavu = false;
+var gsi_client_id = "850834893894-8utgo0k03bj08mj23s1q3g7u832ag7lq.apps.googleusercontent.com";
+var gsi_sso_context = "https://www.midilibre.fr/2024/04/18/pres-de-24-enfants-sont-concernes-ils-mangent-a-la-cantine-de-leur-ecole-et-finissent-contamines-a-la-salmonelle-11897992.php";
+</script>
+
+<script src="https://assets.midilibre.fr/js/vendors~script.js?85246d56"></script>
+<script src="https://assets.midilibre.fr/js/script.js?0cdd564c"></script>
+</body>
+</html>
